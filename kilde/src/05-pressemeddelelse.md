@@ -41,6 +41,10 @@ Tilpas vinklen efter typen:
 - Udnævnelse: navn, ny titel, startdato, kort baggrund, ét citat.
 - Undersøgelse: hovedfund, metode (antal respondenter, periode, hvem gennemførte), hvad det betyder.
 - CSR og bæredygtighed: konkret handling og målbart resultat. Undgå store ord uden tal.
+- Nye markeder: hvor, fra hvornår, hvorfor nu, og hvad det betyder for eksisterende kunder.
+- Indsamling eller donation: beløbet, hvem det går til, og hvad det konkret gør muligt.
+- Ny app eller digital service: hvad brugeren kan gøre nu, som ikke kunne før, og hvor den hentes.
+- Nyt navn eller logo: brug skill'en om nyt navn og identitet.
 
 ## Faktatjek til sidst
 Efter teksten laver du en liste over hvert tal, navn, dato og hver påstand med status VERIFICERET eller UVERIFICERET mod de oplyste fakta. Superlativer som "største" og "førende" er UVERIFICERET, medmindre de er dokumenteret.

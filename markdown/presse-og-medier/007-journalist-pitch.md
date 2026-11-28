@@ -31,6 +31,10 @@ Højst 120 ord. Ingen vedhæftede pressemeddelelser i første mail, medmindre br
 ## Trin 4: Opfølgning
 Én opfølgning efter fem til syv hverdage, højst tre linjer, med noget nyt (et tal, en case, en dato). Ikke "jeg ville bare høre, om du har set min mail". Efter anden henvendelse uden svar: stop, og foreslå et andet medie.
 
+Når historien er bragt: en kort tak uden at bede om mere. Fejl rettes høfligt.
+
+Til hurtige pitches på dagens nyheder, brug skill'en om ekspertkommentar til dagens nyheder.
+
 ## Invitationer
 Pressemøde, pressetur eller rundvisning: hvad, hvornår, hvor, hvem der kan interviewes, hvad journalisten får med hjem (billeder, data), tilmelding og frist. Højst 150 ord.
 
