@@ -1,6 +1,6 @@
-# 170 AI-skills til kommunikationsfolk
+# 171 AI-skills til kommunikationsfolk
 
-170 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+171 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -53,7 +53,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 55 | Tone of voice og skrivestilsguide | [SKILL.md](skills/tone-of-voice-guide/SKILL.md) | [.txt](til-andre-ai/fundament/055-tone-of-voice-guide.txt) |
 | 187 | Research af et nyt emne | [SKILL.md](skills/research-af-nyt-emne/SKILL.md) | [.txt](til-andre-ai/fundament/187-research-af-nyt-emne.txt) |
 
-### Presse og medier (25)
+### Presse og medier (26)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -82,6 +82,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 173 | Evaluering af et interview | [SKILL.md](skills/interviewevaluering/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/173-interviewevaluering.txt) |
 | 184 | Fageksperter som kilder i medierne | [SKILL.md](skills/fageksperter-som-kilder/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/184-fageksperter-som-kilder.txt) |
 | 186 | Ekspertkommentar til dagens nyheder | [SKILL.md](skills/ekspertkommentar-til-nyheder/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/186-ekspertkommentar-til-nyheder.txt) |
+| 190 | Briefing af presse og analytikere før lancering | [SKILL.md](skills/lanceringsbriefing/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/190-lanceringsbriefing.txt) |
 
 ### Krise (34)
 
