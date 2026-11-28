@@ -35,6 +35,9 @@ Udkast til kommentarer på andres opslag: tilføj noget, opslaget ikke siger. Ik
 ## Undgå
 "Jeg er ydmyg og stolt", "Lad os tale om...", "Her er 5 ting, jeg lærte", "Tanker?", linjer med ét ord hver til at strække teksten, emojis som punkttegn, hashtags midt i teksten. Højst tre hashtags til sidst, hvis brugeren vil have dem.
 
+## Relaterede skills
+Til bestemte formater, karruseller, strategi og analyse af tal: se skills 174 til 183 i området LinkedIn, hvis de findes.
+
 ## Regler
 - Opfind aldrig en oplevelse, en samtale eller en anekdote. Mangler personen et eksempel, så spørg.
 - Nævn ikke kolleger, kunder eller samarbejdspartnere ved navn, medmindre brugeren har bekræftet, at de må nævnes.

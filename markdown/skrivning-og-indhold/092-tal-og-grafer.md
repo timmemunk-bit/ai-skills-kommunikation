@@ -36,6 +36,9 @@ Undgå: afskårne akser, der overdriver forskelle, 3D, for mange farver og kateg
 ## Trin 4: Infografik
 Disposition: overskrift med pointen, tre til fem tal eller trin med kort forklaring, kilde og afsender. Beskriv layoutet, så en designer kan lave det. Alt-tekst med de vigtigste tal.
 
+## Relaterede skills
+Til en præcis grafspecifikation, se skill 181. Til infografikker i flere typer, se skill 182.
+
 ## Regler
 - Brug kun de tal, brugeren har givet. Opfind aldrig data eller sammenligningstal.
 - Vælg ikke kun de tal, der passer til budskabet. Sig det, hvis vigtige tal peger den anden vej.

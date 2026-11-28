@@ -1,6 +1,6 @@
-# 173 AI-skills til kommunikationsfolk
+# 183 AI-skills til kommunikationsfolk
 
-173 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+183 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -122,7 +122,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 118 | Shitstorm trin for trin | [SKILL.md](skills/shitstorm-trin-for-trin/SKILL.md) | [.txt](til-andre-ai/krise/118-shitstorm-trin-for-trin.txt) |
 | 135 | Kronologi og tidslinje | [SKILL.md](skills/kronologi/SKILL.md) | [.txt](til-andre-ai/krise/135-kronologi.txt) |
 
-### Skrivning og indhold (35)
+### Skrivning og indhold (37)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -161,6 +161,21 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 133 | Mailkampagne og mailforløb | [SKILL.md](skills/mailkampagne/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/133-mailkampagne.txt) |
 | 134 | Annoncetekster | [SKILL.md](skills/annoncetekster/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/134-annoncetekster.txt) |
 | 136 | Brugerskabt indhold og konkurrencer | [SKILL.md](skills/brugerskabt-indhold/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/136-brugerskabt-indhold.txt) |
+| 181 | Graf: valg og specifikation | [SKILL.md](skills/grafspecifikation/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/181-grafspecifikation.txt) |
+| 182 | Infografik | [SKILL.md](skills/infografik/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/182-infografik.txt) |
+
+### LinkedIn (8)
+
+| Nr | Skill | Claude | Andre AI |
+|---|---|---|---|
+| 174 | LinkedIn-opslag i elleve formater | [SKILL.md](skills/linkedin-opslagsformater/SKILL.md) | [.txt](til-andre-ai/linkedin/174-linkedin-opslagsformater.txt) |
+| 175 | Fra noter og møder til LinkedIn-opslag | [SKILL.md](skills/fra-noter-til-opslag/SKILL.md) | [.txt](til-andre-ai/linkedin/175-fra-noter-til-opslag.txt) |
+| 176 | LinkedIn-karruseller | [SKILL.md](skills/linkedin-karrusel/SKILL.md) | [.txt](til-andre-ai/linkedin/176-linkedin-karrusel.txt) |
+| 177 | LinkedIn-strategi for 90 dage | [SKILL.md](skills/linkedin-strategi/SKILL.md) | [.txt](til-andre-ai/linkedin/177-linkedin-strategi.txt) |
+| 178 | Analyse af LinkedIn-data | [SKILL.md](skills/linkedin-dataanalyse/SKILL.md) | [.txt](til-andre-ai/linkedin/178-linkedin-dataanalyse.txt) |
+| 179 | Første linjer på LinkedIn | [SKILL.md](skills/foerste-linjer-paa-linkedin/SKILL.md) | [.txt](til-andre-ai/linkedin/179-foerste-linjer-paa-linkedin.txt) |
+| 180 | Konkurrentanalyse på LinkedIn | [SKILL.md](skills/linkedin-konkurrentanalyse/SKILL.md) | [.txt](til-andre-ai/linkedin/180-linkedin-konkurrentanalyse.txt) |
+| 183 | Opslag med graf der beviser pointen | [SKILL.md](skills/opslag-med-bevis/SKILL.md) | [.txt](til-andre-ai/linkedin/183-opslag-med-bevis.txt) |
 
 ### Strategi og analyse (27)
 
