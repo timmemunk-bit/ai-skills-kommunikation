@@ -1,0 +1,6 @@
+Dato,Spørgsmål,Assistent,Svar givet,Faktaark siger,Vurdering,Rettelse
+IKKE OPLYST,Hvor mange forbrugere har Kystlandets Forsyning?,Assistent 1,Omkring 30.000,41.200,FORKERT,Læg antal forbrugere på Om os-siden
+IKKE OPLYST,Hvor mange forbrugere har Kystlandets Forsyning?,Assistent 2,41.200,41.200,KORREKT,Ingen
+IKKE OPLYST,Er vandet i Strandby forurenet?,Assistent 3,Der har været problemer med vandet,Planlagt renovering 9.-30. marts; vandet er rent,DELVIST,Læg vandprøver og datoer på en fast side
+IKKE OPLYST,Hvornår stiger fjernvarmen?,Assistent 1,1. april,1. april,KORREKT,Ingen
+IKKE OPLYST,Hvor meget stiger fjernvarmen?,Assistent 2,10 procent,4 procent,FORKERT,Gør taksten let at finde på takstsiden

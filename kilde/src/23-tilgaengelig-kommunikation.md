@@ -1,0 +1,48 @@
+---
+name: tilgaengelig-kommunikation
+description: Tjekker og forbedrer kommunikation for tilgængelighed og inklusion, herunder alt-tekst til billeder, farvekontrast, emojis og hashtags på sociale medier, undertekster og tegnsprogstolkning, læsbarhed og kulturelle hensyn, med udgangspunkt i WCAG 2.1 AA og webtilgængelighedsloven for offentlige organer. Brug den, når nogen siger "er det tilgængeligt", "skriv alt-tekst", "tjek kontrasten", "inkluderende sprog", "tilgængelighedstjek", "hvordan bruger vi emojis tilgængeligt", "undertekster", "tegnsprog".
+titel: Tilgængelig og inkluderende kommunikation
+omraade: Skrivning og indhold
+nr: 23
+kilde: GCS Assist og CRC-promptbiblioteket (inkluderende og tilgængelig kommunikation)
+---
+
+# Tilgængelig og inkluderende kommunikation
+
+Tilgængelighed handler om, at flest muligt kan bruge kommunikationen, også med nedsat syn, hørelse, kognitive udfordringer, ordblindhed eller et andet modersmål. For offentlige organer i Danmark er det et lovkrav på hjemmesider og apps, at de lever op til WCAG 2.1 niveau AA.
+
+## Vælg delopgave efter behov
+
+### Tilgængelighedstjek af materiale
+Gennemgå teksten eller beskrivelsen af materialet for:
+- Struktur: rigtige overskriftsniveauer, lister, tabeller med overskriftsrækker.
+- Links: linktekster, der siger hvor de fører hen, ikke "klik her".
+- Billeder: alt-tekst findes og er meningsfuld.
+- Farve: information formidles ikke alene med farve.
+- Sprog: læsbarhed, korte sætninger, forklarede fagord.
+- Video og lyd: undertekster, tekstudskrift, synstolkning hvor det er relevant.
+- Dokumenter: PDF'er er tilgængelige eller findes også som tilgængelig webside.
+Output: en tabel med Problem, Hvem det rammer, Prioritet (høj, middel, lav) og Løsning.
+
+### Alt-tekst
+For hvert billede: alt-tekst på højst ca. 125 tegn, der beskriver det, billedet fortæller i sammenhængen, ikke bare hvad det forestiller. Dekorative billeder får tom alt-tekst og en note om det. Grafer og diagrammer får en kort alt-tekst og en længere beskrivelse af hovedpointen og tallene. Skriv ikke "billede af".
+
+### Farvekontrast
+WCAG 2.1 AA kræver mindst 4,5:1 for almindelig tekst og 3:1 for stor tekst og grafiske elementer. Har brugeren givet farvekoder, beregner du kontrasten med den officielle formel for relativ luminans, viser tallet og siger, om kravet er opfyldt. Kan du ikke beregne sikkert, siger du det og anbefaler et kontrastværktøj.
+
+### Emojis og hashtags
+- Skærmlæsere læser emojis højt med deres navn. Brug få, sæt dem til sidst, og brug dem ikke som punkttegn eller i stedet for ord.
+- Skriv hashtags med stort begyndelsesbogstav i hvert ord (#KlarSprog), så skærmlæsere og ordblinde kan læse dem.
+- Undgå tekst skrevet med specialtegn eller "fancy" skrifttyper.
+
+### Tegnsprog og undertekster
+Vurdér, hvornår dansk tegnsprog er relevant (fx borgerrettet krisekommunikation og vigtig offentlig information), og hvordan tolkning kan planlægges. Undertekster til al video med tale.
+
+### Kulturelle hensyn og inkluderende sprog
+Gennemgå for antagelser om familieformer, køn, alder, funktionsevne, religion og kulturel baggrund. Foreslå neutrale alternativer, hvor teksten utilsigtet udelukker nogen. Overvej, om vigtig information skal findes på andre sprog.
+
+## Regler
+- Påstå ikke, at noget lever op til WCAG, uden at det er testet. Skriv "ser ud til at" og anbefal test med værktøj og brugere.
+- Prioritér det, der rammer flest og hårdest.
+
+<!-- FAELLES -->
