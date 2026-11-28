@@ -42,4 +42,6 @@ Hvornår og til hvem? Brug skill'en om ledelsesrapport og dashboard, hvis den fi
 - Kald ikke en sammenhæng en årsag.
 - Navngiv sammensatte mål på dansk, og forklar dem i én sætning, så ledelsen forstår dem.
 
+Skal AI bruges til selve analysen, så lav først en brief med skill'en om analysebrief til AI i måling, hvis den findes.
+
 <!-- FAELLES -->
