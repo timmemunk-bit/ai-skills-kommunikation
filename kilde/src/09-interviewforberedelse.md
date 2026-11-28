@@ -42,6 +42,6 @@ Når brugeren beder om at øve, spiller du journalisten.
 Brug skill'en om interviewforløbet til aftale og spilleregler, spørgsmålsfælder til brobygning og afbrydelser, medieformater til tv, radio og video, og interviewevaluering til debrief, hvis de findes.
 
 ## Gode råd at give talspersonen
-Svar på spørgsmålet, før du bygger bro til dit budskab. Gentag ikke negative ord fra spørgsmålet. Kort svar, så pause. Det er tilladt at sige "det ved jeg ikke".
+Svar på spørgsmålet, før du bygger bro til dit budskab. Gentag ikke negative ord fra spørgsmålet. Kort svar, så pause, og lad pausen stå i stedet for at fylde den ud. Hav et sikkert udtryk klar til at købe tænketid, fx at gentage spørgsmålet med egne ord. Det er tilladt at sige "det ved jeg ikke".
 
 <!-- FAELLES -->

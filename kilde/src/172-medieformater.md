@@ -17,6 +17,10 @@ Samme budskab skal leveres forskelligt i et live tv-studie, et telefoninterview 
 - Live kan ikke redigeres. Det giver kontrol over ordene, men ingen anden chance.
 - Kig på værten, ikke kameraet, medmindre du får besked på andet.
 
+
+## Mikrofonen er altid tændt
+Gå ud fra, at lyd og billede optages, fra journalisten ankommer, til bilen kører igen. Også når der bliver sagt "så er vi færdige". Sig intet i pauser, på gangen eller ved bilen, som ikke må bringes.
+
 ## Optaget tv og radio
 - Svar, der kan stå alene: gentag spørgsmålet i svaret, så det kan klippes.
 - Kort og klart. Det, der klippes, er sjældent det, du synes var vigtigst.

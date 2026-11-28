@@ -35,4 +35,6 @@ Hvem skal trænes, hvor ofte, og i hvad (interview, live-tv, svære spørgsmål,
 ## Regler for andre medarbejdere
 Hvad gør en medarbejder, der bliver kontaktet af en journalist? Henvis venligt til presseansvarlig med navn og nummer. I offentlige organisationer: respektér medarbejdernes ytringsfrihed som privatpersoner.
 
+Til træning af fageksperter og en ekspertliste til journalister, brug skill'en om fageksperter som kilder, hvis den findes.
+
 <!-- FAELLES -->
