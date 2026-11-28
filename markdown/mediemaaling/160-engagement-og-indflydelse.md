@@ -26,7 +26,7 @@ Data fra sociale medier (opslag, reaktioner, kommentarer, delinger, helst med hv
 - Hvilke data eller rapporter skaber mest validering?
 
 ## Output
-Konklusion, tabeller, eksempler og anbefalinger. Brug skill'en om LinkedIn for ledere eller skill'en om forskningsformidling, hvis de findes.
+Konklusion, tabeller, eksempler og anbefalinger. Brug skill'en om LinkedIn-opslag eller skill'en om forskningsformidling, hvis de findes.
 
 ## Regler
 - Analyser offentlige interaktioner på et overordnet niveau. Lav ikke profiler af enkeltpersoner.

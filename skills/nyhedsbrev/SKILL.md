@@ -1,6 +1,6 @@
 ---
 name: nyhedsbrev
-description: Planlægger og skriver nyhedsbreve til medlemmer, kunder, borgere, medarbejdere eller fagfolk, fra fast struktur og emnelinje til korte indgange, kuraterede links og opfølgning på åbnings- og klikrater. Brug den, når nogen siger "skriv vores nyhedsbrev", "lav et nyhedsbrev om ...", "emnelinje", "kuratér ugens links", "nyhedsmail til medlemmer", "intern nyhedsmail", eller vil lave en fast skabelon til et tilbagevendende nyhedsbrev.
+description: Planlægger og skriver nyhedsbreve til medlemmer, kunder, borgere, medarbejdere eller fagfolk, fra fast struktur og emnelinje til korte indgange, kuraterede links og opfølgning på åbnings- og klikrater. Brug den, når nogen siger "skriv vores nyhedsbrev", "lav et nyhedsbrev om ...", "emnelinje", "kuratér ugens links", "nyhedsmail til medlemmer", "intern nyhedsmail", eller vil lave en fast skabelon til et tilbagevendende nyhedsbrev. Til automatiske forløb og kampagnemails, brug mailkampagne.
 ---
 
 # Nyhedsbrev

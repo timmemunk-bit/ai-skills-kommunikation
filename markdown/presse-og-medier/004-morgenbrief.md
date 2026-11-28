@@ -1,6 +1,6 @@
 # Morgenbrief fra medieklip
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Laver en morgenbrief på én side ud fra dagens medieklip, fx en eksport fra Infomedia, Retriever eller anden medieovervågning, med fast layout, optællinger og de spørgsmål, organisationen kan forvente at få. Brug den til daglig eller ugentlig medieovervågning, når nogen siger "lav dagens mediebrief", "hvad skriver medierne om os", "opsummer klippene", "hvilke spørgsmål kan vi få i morgen", eller indsætter en stak artikler eller links med omtale.
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Laver en morgenbrief på én side ud fra dagens medieklip, fx en eksport fra Infomedia, Retriever eller anden medieovervågning, med fast layout, optællinger og de spørgsmål, organisationen kan forvente at få. Brug den til daglig eller ugentlig medieovervågning, når nogen siger "lav dagens mediebrief", "hvad skriver medierne om os", "opsummer klippene", "hvilke spørgsmål kan vi få i morgen", eller indsætter en stak artikler eller links med omtale. Til at sætte overvågningen op, brug tidlig varsling.
 
 ---
 

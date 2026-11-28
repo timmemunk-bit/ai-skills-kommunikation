@@ -1,9 +1,9 @@
 ---
 name: ledelsesrapport
-description: Gør ugens eller månedens kommunikationstal til en rapport på én side, som ledelsen faktisk læser, hvor hvert tal får en linje om, hvad det betyder, og hvad det ikke kan fortælle, uden at påstå årsager tallene ikke viser. Brug den, når nogen siger "lav ugerapporten", "rapport til direktionen", "månedsrapport for kommunikation", "hvad betyder tallene", "dashboard til ledelsen", "status til ledelsen", eller indsætter tal fra medieovervågning, sociale medier, web eller kundeservice.
+description: Gør ugens eller månedens kommunikationstal til en rapport på én side og et dashboard, som ledelsen faktisk læser, hvor hvert tal får en linje om, hvad det betyder, og hvad det ikke kan fortælle, med tre nøgletal øverst, udvikling over tid, share of voice, tone, budskabsgennemslag og effekt på søgning og trafik, uden at påstå årsager tallene ikke viser. Brug den, når nogen siger "lav ugerapporten", "rapport til direktionen", "månedsrapport for kommunikation", "PR-dashboard", "medie-dashboard til ledelsen", "hvad betyder tallene", "status til ledelsen", eller indsætter tal fra medieovervågning, sociale medier, web eller kundeservice.
 ---
 
-# Ledelsesrapport
+# Ledelsesrapport og dashboard
 
 Ledere vil ikke have tal. De vil vide, hvad der skete, hvad det betød, og hvad der sker nu. Hvert tal i rapporten skal derfor have en grund til at være der.
 
@@ -26,10 +26,15 @@ Hvert tal har en linje om betydning ved siden af sig. Ingen tal uden betydning. 
 ## Trin 3: Fast form
 Foreslå en fast skabelon, så rapporten ser ens ud hver uge eller måned, og sendes på samme tidspunkt. Foreslå tre til fem faste nøgletal, der knytter sig til organisationens mål, og som vises med udvikling over tid.
 
+## Trin 4: Dashboard
+Skal tallene vises som dashboard, så følg layoutet i `dashboard-layout.md`: konklusion i én sætning, tre nøgletal med udvikling og mål, hovedgraf over 12 måneder, share of voice, budskabsgennemslag, effekt uden for medierne, de tre vigtigste historier, hvad vi gør, og en note om metode. Til PR-KPI'er, brug skill'en om PR-KPI'er og måleramme. Til graferne, brug skill'en om tal og grafer. Skal det bygges, så beskriv datafelter og beregninger til regneark, BI-værktøj eller side, og spørg om værktøj.
+
 ## Regler
+- Kun tal fra data. Eksempeldata i en skabelon markeres tydeligt.
 - Annonceværdi (AVE) bruges ikke som mål for værdi.
 - Rækkevidde er ikke det samme som antal, der har læst.
 - Engagement er ikke det samme som holdning.
+- Sammenhæng mellem PR og søgning eller trafik vises som samtidighed, ikke årsag.
 - Brug egne tal (henvendelser, salg, tilmeldinger) sammen med medietal, når de findes.
 - Sig det, når tallene ikke viser noget interessant. Det er også en oplysning.
 

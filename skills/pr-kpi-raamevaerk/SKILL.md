@@ -1,6 +1,6 @@
 ---
 name: pr-kpi-raamevaerk
-description: Vælger og definerer et sæt PR- og medie-KPI'er for organisationen, fra basale mål som volumen, share of voice, tone og budskabsgennemslag til sammensatte 2026-mål som autoritetsvægtet effekt, dækningsspredning, følelsesvægtet tone, narrativ hastighed og AI-synlighed, med åbne formler, datakilder og forbehold. Brug den, når nogen siger "hvilke KPI'er skal vi måle PR på", "medie-KPI'er", "PR-måling 2026", "share of voice og sentiment", "hvordan måler vi medieomtale", "lav et målesystem for presse".
+description: Vælger og definerer et sæt PR- og medie-KPI'er for organisationen, fra basale mål som volumen, share of voice, tone og budskabsgennemslag til sammensatte 2026-mål som autoritetsvægtet effekt, dækningsspredning, følelsesvægtet tone, narrativ hastighed og AI-synlighed, med åbne formler, datakilder og forbehold. Brug den, når nogen siger "hvilke KPI'er skal vi måle PR på", "medie-KPI'er", "PR-måling 2026", "share of voice og sentiment", "hvordan måler vi medieomtale", "lav et målesystem for presse". Til effektmåling af kommunikation og kampagner generelt, brug effektmåling.
 ---
 
 # PR-KPI'er og måleramme
@@ -30,7 +30,7 @@ For mål, der kræver vurdering (tone, budskab, prominens): skriv kodningsregler
 Afklar hvilke data medieovervågning, sociale medier, webanalyse og søgeværktøjer leverer. Claude kan analysere og beregne ud fra data, brugeren indsætter, men kan ikke selv måle søgevolumen, trafik eller hvad AI-modeller svarer.
 
 ## Trin 5: Rapportering
-Hvornår og til hvem? Brug skill'en om PR-dashboard, hvis den findes.
+Hvornår og til hvem? Brug skill'en om ledelsesrapport og dashboard, hvis den findes.
 
 ## Regler
 - Annonceværdi (AVE) bruges ikke.

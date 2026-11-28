@@ -2,7 +2,7 @@ NYHEDSBREV
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Planlægger og skriver nyhedsbreve til medlemmer, kunder, borgere, medarbejdere eller fagfolk, fra fast struktur og emnelinje til korte indgange, kuraterede links og opfølgning på åbnings- og klikrater. Brug den, når nogen siger "skriv vores nyhedsbrev", "lav et nyhedsbrev om ...", "emnelinje", "kuratér ugens links", "nyhedsmail til medlemmer", "intern nyhedsmail", eller vil lave en fast skabelon til et tilbagevendende nyhedsbrev.
+Hvad den gør, og hvornår den bruges: Planlægger og skriver nyhedsbreve til medlemmer, kunder, borgere, medarbejdere eller fagfolk, fra fast struktur og emnelinje til korte indgange, kuraterede links og opfølgning på åbnings- og klikrater. Brug den, når nogen siger "skriv vores nyhedsbrev", "lav et nyhedsbrev om ...", "emnelinje", "kuratér ugens links", "nyhedsmail til medlemmer", "intern nyhedsmail", eller vil lave en fast skabelon til et tilbagevendende nyhedsbrev. Til automatiske forløb og kampagnemails, brug mailkampagne.
 
 ----------------------------------------
 

@@ -2,7 +2,7 @@ MAILKAMPAGNE OG MAILFORLØB
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Planlægger og skriver mailkampagner og automatiske mailforløb, fx velkomstforløb, tilmelding til events, kampagner, påmindelser og genaktivering, med emnelinjer, indhold, rækkefølge, segmentering, test og regler for samtykke og afmelding. Brug den, når nogen siger "mailkampagne", "e-mailmarketing", "velkomstmails", "automatisk mailforløb", "nurture flow", "påmindelsesmails", "skriv en serie mails", "mail til vores kunder om tilbuddet".
+Hvad den gør, og hvornår den bruges: Planlægger og skriver mailkampagner og automatiske mailforløb, fx velkomstforløb, tilmelding til events, kampagner, påmindelser og genaktivering, med emnelinjer, indhold, rækkefølge, segmentering, test og regler for samtykke og afmelding. Brug den, når nogen siger "mailkampagne", "e-mailmarketing", "velkomstmails", "automatisk mailforløb", "nurture flow", "påmindelsesmails", "skriv en serie mails", "mail til vores kunder om tilbuddet". Til det faste nyhedsbrev, brug nyhedsbrev.
 
 ----------------------------------------
 

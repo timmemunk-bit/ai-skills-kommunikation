@@ -1,6 +1,6 @@
 # Genopretning efter krise
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Lægger en plan for at genopbygge tillid efter en krise over 30, 60 og 90 dage og skriver statusrapport til bestyrelse, kommunikation til investorer, lokalsamfund, samarbejdspartnere, medarbejdere og fagforeninger. Brug den, når den akutte fase er ovre, og nogen siger "hvordan genopretter vi tilliden", "hvad nu efter krisen", "lav en 30-60-90-plan", "skriv til bestyrelsen om forløbet", "omdømmet er ramt", "hvordan kommer vi videre".
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Lægger en plan for at genopbygge tillid efter en krise over 30, 60 og 90 dage og skriver statusrapport til bestyrelse, kommunikation til investorer, lokalsamfund, samarbejdspartnere, medarbejdere og fagforeninger. Brug den, når den akutte fase er ovre, og nogen siger "hvordan genopretter vi tilliden", "hvad nu efter krisen", "lav en 30-60-90-plan", "skriv til bestyrelsen om forløbet", "omdømmet er ramt", "hvordan kommer vi videre". Til hvornår markedsføring og humor kan genoptages, brug brand efter krise.
 
 ---
 

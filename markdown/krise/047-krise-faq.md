@@ -1,6 +1,6 @@
 # Krise-FAQ og chatbotsvar
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Laver spørgsmål og svar-sider til hjemmesiden under en krise eller større ændring, og svar til chatbot, kontaktformular og autosvar, bygget kun på bekræftede fakta, med dato på hvert svar og en plan for løbende opdatering. Brug den, når nogen siger "lav en FAQ om sagen", "spørgsmål og svar til hjemmesiden", "Q&A til borgerne", "hvad skal chatbotten svare", "autosvar under krisen", "opdatér vores FAQ", eller når de samme spørgsmål kommer igen og igen.
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Laver spørgsmål og svar-sider til hjemmesiden under en krise eller større ændring, og svar til chatbot, kontaktformular og autosvar, bygget kun på bekræftede fakta, med dato på hvert svar og en plan for løbende opdatering. Brug den, når nogen siger "lav en FAQ om sagen", "spørgsmål og svar til hjemmesiden", "Q&A til borgerne", "hvad skal chatbotten svare", "autosvar under krisen", "opdatér vores FAQ", eller når de samme spørgsmål kommer igen og igen. Til talepunkter for frontlinjen, brug kundeservice under krise.
 
 ---
 

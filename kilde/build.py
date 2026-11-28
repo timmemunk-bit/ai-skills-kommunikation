@@ -129,8 +129,9 @@ def main():
 
     katalog.sort(key=lambda k: k["nr"])
     nrs = [k["nr"] for k in katalog]
-    if nrs != list(range(1, len(nrs) + 1)):
-        sys.exit(f"Numre er ikke fortløbende: {nrs}")
+    # Numre beholdes efter sammenlægninger, så der kan være huller. De skal bare være unikke.
+    if len(set(nrs)) != len(nrs):
+        sys.exit(f"Dobbelte numre: {sorted(n for n in nrs if nrs.count(n) > 1)}")
     (DIST / "katalog.json").write_text(json.dumps(katalog, ensure_ascii=False, indent=1), encoding="utf-8")
 
     groups = {}

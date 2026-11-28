@@ -1,47 +1,53 @@
-INTERESSENTANALYSE
+INTERESSENTANALYSE OG STAKEHOLDER MAPPING
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Kortlægger og prioriterer interessenter for et projekt, en sag, en forandring eller en krise efter indflydelse og interesse, med deres holdning, behov, hvad de kan gøre, og hvordan de skal inddrages og kommunikeres med. Brug den, når nogen siger "interessentanalyse", "stakeholder mapping", "hvem skal vi tale med", "hvem kan stoppe projektet", "interessentkort", "lav en kommunikationsplan pr. interessent", eller før en svær sag skal i gang.
+Hvad den gør, og hvornår den bruges: Kortlægger og prioriterer interessenter, stakeholders, for et projekt, en sag, en forandring eller en krise, fra bred brainstorm med kategorier og navne over magt og interesse-matrix med begrundelse til holdning, behov, hvad de kan gøre, og en kort plan for hvem der skal tales med først, inklusive dem der opfatter sig selv som påvirkede. Brug den, når nogen siger "interessentanalyse", "stakeholder mapping", "hvem er mine stakeholders", "magt og interesse-matrix", "hvem skal vi tale med", "hvem kan stoppe projektet", "prioritér vores interessenter", "interessentkort", eller før en svær sag skal i gang.
 
 ----------------------------------------
 
-Interessentanalyse
+Interessentanalyse og stakeholder mapping
 
-En interessentanalyse er nyttig, når den ender i konkrete handlinger: hvem taler med hvem, hvornår og om hvad.
+En interessent er enhver, der kan påvirke, bliver påvirket af, eller opfatter sig selv som påvirket af en sag. Den sidste gruppe glemmes ofte, og det er tit dem, der skaber overraskelser. Analysen er først nyttig, når den ender i handling: hvem taler med hvem, hvornår og om hvad.
 
-Trin 1: Find interessenterne
-Find mindst ti ud fra sagen, fordelt på kategorier som:
-- Internt: ledelse, medarbejdere, medarbejderrepræsentanter, bestyrelse.
-- Kunder, brugere, borgere, medlemmer.
+Trin 1: Find dem bredt
+Mindst ti, navngivet hvor brugeren kan. Brug kategorierne som tjekliste:
+- Ledelse: chef, direktion, bestyrelse, ledelseskolleger.
+- Internt: medarbejdere, tillidsvalgte, interne samarbejdspartnere.
+- Kunder, brugere, borgere, medlemmer, potentielle kunder.
 - Myndigheder, politikere, kommuner.
-- Samarbejdspartnere, leverandører, investorer.
+- Samarbejdspartnere, leverandører, banker, investorer.
 - Interesseorganisationer, NGO'er, fagforeninger, brancheorganisationer.
 - Medier, meningsdannere, eksperter.
 - Lokalsamfund og naboer.
-Brug navne, hvor brugeren har givet dem. Ellers grupper eller roller. Opfind ikke navngivne personer.
+- Fremtidige medarbejdere.
+Spørg: hvem mangler? Hvem føler sig berørt uden at være det formelt?
 
-Trin 2: Vurdér hver interessent
-- Indflydelse på sagen (høj, middel, lav).
-- Interesse eller berørthed (høj, middel, lav).
-- Nuværende holdning (støtter, neutral, kritisk, ukendt).
+Trin 2: Vurdér hver
+- Magt: kan de blokere eller fremme sagen? 1 til 5.
+- Interesse eller berørthed: 1 til 5.
+- Nuværende holdning: støtter, neutral, kritisk, ukendt.
 - Hvad de har brug for at vide, og hvad de bekymrer sig om.
 - Hvad de kan gøre: hjælpe, forsinke, stoppe, gå til medierne.
-Hver vurdering bygger på brugerens viden. Gæt markeres ANTAGELSE.
+Vurderingerne bygger på brugerens viden. Gæt markeres ANTAGELSE.
 
-Trin 3: Placér i matrix
-Indflydelse mod interesse, med fire felter:
-- Høj indflydelse, høj interesse: inddrag tæt.
-- Høj indflydelse, lav interesse: hold tilfredse.
-- Lav indflydelse, høj interesse: hold informeret.
-- Lav indflydelse, lav interesse: hold øje.
-Vis det som en enkel tabel eller tekstmatrix.
+Trin 3: Matrix
+- Høj magt, høj interesse: inddrag tæt.
+- Høj magt, lav interesse: hold tilfredse.
+- Lav magt, høj interesse: hold informeret.
+- Lav magt, lav interesse: hold øje.
+Vis den som tabel eller tekstfigur med navne i felterne, og begrund hver placering i én linje.
 
-Trin 4: Handlingsplan
-For de vigtigste interessenter: mål med relationen, budskab, kanal (møde, telefon, brev, nyhedsbrev, høring), afsender, tidspunkt og ansvarlig. Rækkefølgen betyder noget: hvem skal vide det først, så ingen hører det fra medierne?
+Trin 4: Første handlinger
+For de fem vigtigste: mål med relationen, budskab, kanal, afsender, tidspunkt og ansvarlig. Rækkefølgen betyder noget: hvem skal vide det først, så ingen hører det fra medierne? Hvilke interessenter taler sammen, så det, man siger til den ene, når den anden?
 
-Trin 5: Risici
-Hvem kan overraske, og hvordan forberedes det? Hvilke interessenter taler sammen, så det man siger til den ene, når den anden?
+Output
+Liste med kategori, matrix, de fem vigtigste og hvorfor, første handlinger, risici, og spørgsmål om dem der er svære at placere.
+Til dybere arbejde: vejledningen om stakeholderprofiler (trin 3) og vejledningen om stakeholder-handlingsplan (trin 4), hvis de findes.
+
+Regler
+- Opfind ikke navngivne personer. Brug roller, når navne mangler.
+- Personoplysninger om interessenter: kun det, der er nødvendigt for arbejdet. Ingen vurderinger af privatliv.
 
 Faste regler for alt, du laver med denne vejledning
 

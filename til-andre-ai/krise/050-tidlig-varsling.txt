@@ -2,7 +2,7 @@ MEDIEOVERVÅGNING OG TIDLIG VARSLING
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Sætter medieovervågning og tidlig varsling op for en organisation, med søgeord, kilder, risikoemner, tærskler for alarm og en fast rutine for at læse signaler, så teamet opdager en sag, før den bliver stor. Brug den, når nogen siger "hvad skal vi overvåge", "søgeord til medieovervågning", "opsæt monitorering", "tidlig varsling", "social listening", "hvordan opdager vi en krise i tide", "hvornår skal alarmen gå".
+Hvad den gør, og hvornår den bruges: Sætter medieovervågning og tidlig varsling op for en organisation, med søgeord, kilder, risikoemner, tærskler for alarm og en fast rutine for at læse signaler, så teamet opdager en sag, før den bliver stor. Brug den, når nogen siger "hvad skal vi overvåge", "søgeord til medieovervågning", "opsæt monitorering", "tidlig varsling", "social listening", "hvordan opdager vi en krise i tide", "hvornår skal alarmen gå". Til den daglige brief ud fra klippene, brug morgenbrief.
 
 ----------------------------------------
 

@@ -2,7 +2,7 @@ KRISE-FAQ OG CHATBOTSVAR
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Laver spørgsmål og svar-sider til hjemmesiden under en krise eller større ændring, og svar til chatbot, kontaktformular og autosvar, bygget kun på bekræftede fakta, med dato på hvert svar og en plan for løbende opdatering. Brug den, når nogen siger "lav en FAQ om sagen", "spørgsmål og svar til hjemmesiden", "Q&A til borgerne", "hvad skal chatbotten svare", "autosvar under krisen", "opdatér vores FAQ", eller når de samme spørgsmål kommer igen og igen.
+Hvad den gør, og hvornår den bruges: Laver spørgsmål og svar-sider til hjemmesiden under en krise eller større ændring, og svar til chatbot, kontaktformular og autosvar, bygget kun på bekræftede fakta, med dato på hvert svar og en plan for løbende opdatering. Brug den, når nogen siger "lav en FAQ om sagen", "spørgsmål og svar til hjemmesiden", "Q&A til borgerne", "hvad skal chatbotten svare", "autosvar under krisen", "opdatér vores FAQ", eller når de samme spørgsmål kommer igen og igen. Til talepunkter for frontlinjen, brug kundeservice under krise.
 
 ----------------------------------------
 

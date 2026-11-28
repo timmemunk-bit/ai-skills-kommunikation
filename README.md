@@ -1,6 +1,6 @@
-# 183 AI-skills til kommunikationsfolk
+# 164 AI-skills til kommunikationsfolk
 
-183 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+164 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -52,7 +52,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 54 | AI-retningslinjer for kommunikationsteamet | [SKILL.md](skills/ai-retningslinjer/SKILL.md) | [.txt](til-andre-ai/fundament/054-ai-retningslinjer.txt) |
 | 55 | Tone of voice og skrivestilsguide | [SKILL.md](skills/tone-of-voice-guide/SKILL.md) | [.txt](til-andre-ai/fundament/055-tone-of-voice-guide.txt) |
 
-### Presse og medier (24)
+### Presse og medier (23)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -74,14 +74,13 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 125 | Internationale medier | [SKILL.md](skills/internationale-medier/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/125-internationale-medier.txt) |
 | 137 | Pressebesøg og presseture | [SKILL.md](skills/pressebesoeg/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/137-pressebesoeg.txt) |
 | 167 | Interviewforløbet fra henvendelse til opfølgning | [SKILL.md](skills/interviewforloeb/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/167-interviewforloeb.txt) |
-| 168 | Interviewtyper: troværdighed, positionering og krise | [SKILL.md](skills/interviewtyper/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/168-interviewtyper.txt) |
 | 169 | Spørgsmålsfælder, brobygning og afbrydelser | [SKILL.md](skills/spoergsmaalsfaelder-og-brobygning/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/169-spoergsmaalsfaelder-og-brobygning.txt) |
 | 170 | Gæst i en podcast | [SKILL.md](skills/gaest-i-podcast/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/170-gaest-i-podcast.txt) |
 | 171 | Interview der bliver til omtale | [SKILL.md](skills/interview-der-giver-omtale/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/171-interview-der-giver-omtale.txt) |
 | 172 | Medieformater: tv, radio, video og telefon | [SKILL.md](skills/medieformater/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/172-medieformater.txt) |
 | 173 | Evaluering af et interview | [SKILL.md](skills/interviewevaluering/SKILL.md) | [.txt](til-andre-ai/presse-og-medier/173-interviewevaluering.txt) |
 
-### Krise (36)
+### Krise (34)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -89,10 +88,10 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 12 | Krisescenarier og holdingstatements | [SKILL.md](skills/krisescenarier/SKILL.md) | [.txt](til-andre-ai/krise/012-krisescenarier.txt) |
 | 13 | Kriseudmelding og undskyldning | [SKILL.md](skills/kriseudmelding/SKILL.md) | [.txt](til-andre-ai/krise/013-kriseudmelding.txt) |
 | 14 | De første 72 timer | [SKILL.md](skills/krise-72-timer/SKILL.md) | [.txt](til-andre-ai/krise/014-krise-72-timer.txt) |
-| 15 | Er stormen reel? | [SKILL.md](skills/er-stormen-reel/SKILL.md) | [.txt](til-andre-ai/krise/015-er-stormen-reel.txt) |
+| 15 | Shitstorm: vurdering og håndtering | [SKILL.md](skills/shitstorm/SKILL.md) | [.txt](til-andre-ai/krise/015-shitstorm.txt) |
 | 16 | Svarregler og kommentarer | [SKILL.md](skills/svar-paa-sociale-medier/SKILL.md) | [.txt](til-andre-ai/krise/016-svar-paa-sociale-medier.txt) |
 | 17 | Genopretning efter krise | [SKILL.md](skills/genopretning-efter-krise/SKILL.md) | [.txt](til-andre-ai/krise/017-genopretning-efter-krise.txt) |
-| 18 | Kriseøvelse og evaluering | [SKILL.md](skills/kriseoevelse/SKILL.md) | [.txt](til-andre-ai/krise/018-kriseoevelse.txt) |
+| 18 | Kriseøvelser, evaluering og træning | [SKILL.md](skills/kriseoevelse-og-traening/SKILL.md) | [.txt](til-andre-ai/krise/018-kriseoevelse-og-traening.txt) |
 | 47 | Krise-FAQ og chatbotsvar | [SKILL.md](skills/krise-faq/SKILL.md) | [.txt](til-andre-ai/krise/047-krise-faq.txt) |
 | 48 | Talepunkter til kundeservice og frontlinje | [SKILL.md](skills/kundeservice-under-krise/SKILL.md) | [.txt](til-andre-ai/krise/048-kundeservice-under-krise.txt) |
 | 49 | Kriseorganisation og standardprocedurer | [SKILL.md](skills/kriseorganisation/SKILL.md) | [.txt](til-andre-ai/krise/049-kriseorganisation.txt) |
@@ -117,17 +116,14 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 111 | Krise i forsyningskæden | [SKILL.md](skills/forsyningskaede-krise/SKILL.md) | [.txt](til-andre-ai/krise/111-forsyningskaede-krise.txt) |
 | 112 | Læk af interne oplysninger | [SKILL.md](skills/laek-af-interne-oplysninger/SKILL.md) | [.txt](til-andre-ai/krise/112-laek-af-interne-oplysninger.txt) |
 | 113 | Dialog med myndigheder under en krise | [SKILL.md](skills/myndighedsdialog-i-krise/SKILL.md) | [.txt](til-andre-ai/krise/113-myndighedsdialog-i-krise.txt) |
-| 115 | Træningsplan for kriseteamet | [SKILL.md](skills/traening-af-kriseteam/SKILL.md) | [.txt](til-andre-ai/krise/115-traening-af-kriseteam.txt) |
 | 117 | Hurtigt kriseskema til de første 15 minutter | [SKILL.md](skills/hurtigt-kriseskema/SKILL.md) | [.txt](til-andre-ai/krise/117-hurtigt-kriseskema.txt) |
-| 118 | Shitstorm trin for trin | [SKILL.md](skills/shitstorm-trin-for-trin/SKILL.md) | [.txt](til-andre-ai/krise/118-shitstorm-trin-for-trin.txt) |
 | 135 | Kronologi og tidslinje | [SKILL.md](skills/kronologi/SKILL.md) | [.txt](til-andre-ai/krise/135-kronologi.txt) |
 
-### Skrivning og indhold (37)
+### Skrivning og indhold (35)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
 | 19 | Kronik og debatindlæg | [SKILL.md](skills/kronik-debatindlaeg/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/019-kronik-debatindlaeg.txt) |
-| 20 | LinkedIn for ledere og fagpersoner | [SKILL.md](skills/linkedin-for-ledere/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/020-linkedin-for-ledere.txt) |
 | 21 | Redaktørens gennemgang | [SKILL.md](skills/redaktoer-gennemgang/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/021-redaktoer-gennemgang.txt) |
 | 22 | Klarsprog og stilguide | [SKILL.md](skills/klarsprog-og-stilguide/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/022-klarsprog-og-stilguide.txt) |
 | 23 | Tilgængelig og inkluderende kommunikation | [SKILL.md](skills/tilgaengelig-kommunikation/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/023-tilgaengelig-kommunikation.txt) |
@@ -149,7 +145,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 89 | Hjemmesidetekster og webstruktur | [SKILL.md](skills/hjemmesidetekster/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/089-hjemmesidetekster.txt) |
 | 90 | Videomanuskript og drejebog | [SKILL.md](skills/videomanuskript/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/090-videomanuskript.txt) |
 | 91 | Billedbrief, billedvalg og billedtekster | [SKILL.md](skills/billedbrief/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/091-billedbrief.txt) |
-| 92 | Tal, grafer og infografikker | [SKILL.md](skills/tal-og-grafer/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/092-tal-og-grafer.txt) |
+| 92 | Tal og grafer | [SKILL.md](skills/tal-og-grafer/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/092-tal-og-grafer.txt) |
 | 93 | Driftsinformation og varsling af afbrud | [SKILL.md](skills/driftsinformation/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/093-driftsinformation.txt) |
 | 94 | Breve med dårlige nyheder | [SKILL.md](skills/breve-med-daarlige-nyheder/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/094-breve-med-daarlige-nyheder.txt) |
 | 95 | Forskningsformidling | [SKILL.md](skills/forskningsformidling/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/095-forskningsformidling.txt) |
@@ -161,34 +157,32 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 133 | Mailkampagne og mailforløb | [SKILL.md](skills/mailkampagne/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/133-mailkampagne.txt) |
 | 134 | Annoncetekster | [SKILL.md](skills/annoncetekster/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/134-annoncetekster.txt) |
 | 136 | Brugerskabt indhold og konkurrencer | [SKILL.md](skills/brugerskabt-indhold/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/136-brugerskabt-indhold.txt) |
-| 181 | Graf: valg og specifikation | [SKILL.md](skills/grafspecifikation/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/181-grafspecifikation.txt) |
 | 182 | Infografik | [SKILL.md](skills/infografik/SKILL.md) | [.txt](til-andre-ai/skrivning-og-indhold/182-infografik.txt) |
 
-### LinkedIn (8)
+### LinkedIn (7)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 174 | LinkedIn-opslag i elleve formater | [SKILL.md](skills/linkedin-opslagsformater/SKILL.md) | [.txt](til-andre-ai/linkedin/174-linkedin-opslagsformater.txt) |
+| 20 | LinkedIn-opslag | [SKILL.md](skills/linkedin-opslag/SKILL.md) | [.txt](til-andre-ai/linkedin/020-linkedin-opslag.txt) |
 | 175 | Fra noter og møder til LinkedIn-opslag | [SKILL.md](skills/fra-noter-til-opslag/SKILL.md) | [.txt](til-andre-ai/linkedin/175-fra-noter-til-opslag.txt) |
 | 176 | LinkedIn-karruseller | [SKILL.md](skills/linkedin-karrusel/SKILL.md) | [.txt](til-andre-ai/linkedin/176-linkedin-karrusel.txt) |
 | 177 | LinkedIn-strategi for 90 dage | [SKILL.md](skills/linkedin-strategi/SKILL.md) | [.txt](til-andre-ai/linkedin/177-linkedin-strategi.txt) |
 | 178 | Analyse af LinkedIn-data | [SKILL.md](skills/linkedin-dataanalyse/SKILL.md) | [.txt](til-andre-ai/linkedin/178-linkedin-dataanalyse.txt) |
-| 179 | Første linjer på LinkedIn | [SKILL.md](skills/foerste-linjer-paa-linkedin/SKILL.md) | [.txt](til-andre-ai/linkedin/179-foerste-linjer-paa-linkedin.txt) |
 | 180 | Konkurrentanalyse på LinkedIn | [SKILL.md](skills/linkedin-konkurrentanalyse/SKILL.md) | [.txt](til-andre-ai/linkedin/180-linkedin-konkurrentanalyse.txt) |
 | 183 | Opslag med graf der beviser pointen | [SKILL.md](skills/opslag-med-bevis/SKILL.md) | [.txt](til-andre-ai/linkedin/183-opslag-med-bevis.txt) |
 
-### Strategi og analyse (27)
+### Strategi og analyse (26)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
 | 28 | Kommunikationsplan efter OASIS | [SKILL.md](skills/oasis-kommunikationsplan/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/028-oasis-kommunikationsplan.txt) |
 | 29 | Adfærdsanalyse med COM-B | [SKILL.md](skills/com-b-analyse/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/029-com-b-analyse.txt) |
 | 30 | Målgrupper og personas | [SKILL.md](skills/personas/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/030-personas.txt) |
-| 31 | Interessentanalyse | [SKILL.md](skills/interessentanalyse/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/031-interessentanalyse.txt) |
+| 31 | Interessentanalyse og stakeholder mapping | [SKILL.md](skills/interessentanalyse/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/031-interessentanalyse.txt) |
 | 32 | Budskabshus, narrativ og budskabstest | [SKILL.md](skills/budskabshus-og-narrativ/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/032-budskabshus-og-narrativ.txt) |
 | 33 | Red team af plan eller kampagne | [SKILL.md](skills/red-team/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/033-red-team.txt) |
 | 34 | Effektmåling og evaluering | [SKILL.md](skills/effektmaaling/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/034-effektmaaling.txt) |
-| 35 | Ledelsesrapport | [SKILL.md](skills/ledelsesrapport/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/035-ledelsesrapport.txt) |
+| 35 | Ledelsesrapport og dashboard | [SKILL.md](skills/ledelsesrapport/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/035-ledelsesrapport.txt) |
 | 36 | Spørgeskema og fokusgruppe | [SKILL.md](skills/spoergeskema-fokusgruppe/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/036-spoergeskema-fokusgruppe.txt) |
 | 37 | Idéudvikling | [SKILL.md](skills/ideudvikling/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/037-ideudvikling.txt) |
 | 45 | Budskabstilpasning til målgruppe, kanal og medie | [SKILL.md](skills/budskabstilpasning/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/045-budskabstilpasning.txt) |
@@ -204,7 +198,6 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 120 | Dilemmaanalyse til ledelsen | [SKILL.md](skills/dilemmaanalyse/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/120-dilemmaanalyse.txt) |
 | 127 | Kommunikation til partnere og forhandlere | [SKILL.md](skills/partnerkommunikation/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/127-partnerkommunikation.txt) |
 | 129 | Retorisk analyse og overbevisende argumentation | [SKILL.md](skills/retorisk-analyse/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/129-retorisk-analyse.txt) |
-| 163 | Stakeholder mapping: identificér og prioritér | [SKILL.md](skills/stakeholder-identifikation/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/163-stakeholder-identifikation.txt) |
 | 164 | Stakeholderprofiler: forstå de primære | [SKILL.md](skills/stakeholderprofil/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/164-stakeholderprofil.txt) |
 | 165 | Stakeholder-handlingsplan og tracker | [SKILL.md](skills/stakeholder-handlingsplan/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/165-stakeholder-handlingsplan.txt) |
 | 166 | Workshop i stakeholder management | [SKILL.md](skills/stakeholder-workshop/SKILL.md) | [.txt](til-andre-ai/strategi-og-analyse/166-stakeholder-workshop.txt) |
@@ -235,40 +228,28 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 124 | Tillidsvalgte og fagforeninger | [SKILL.md](skills/tillidsvalgte-og-fagforeninger/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/124-tillidsvalgte-og-fagforeninger.txt) |
 | 131 | Dagsorden og referat | [SKILL.md](skills/dagsorden-og-referat/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/131-dagsorden-og-referat.txt) |
 
-### Smart Brevity (13)
+### Smart Brevity (3)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 138 | Smart Brevity: grundformat og omskrivning | [SKILL.md](skills/smart-brevity-grundformat/SKILL.md) | [.txt](til-andre-ai/smart-brevity/138-smart-brevity-grundformat.txt) |
-| 139 | Smart Brevity: nyhed og artikel | [SKILL.md](skills/smart-brevity-nyhed/SKILL.md) | [.txt](til-andre-ai/smart-brevity/139-smart-brevity-nyhed.txt) |
-| 140 | Smart Brevity: nyhedsbrev | [SKILL.md](skills/smart-brevity-nyhedsbrev/SKILL.md) | [.txt](til-andre-ai/smart-brevity/140-smart-brevity-nyhedsbrev.txt) |
-| 141 | Smart Brevity: ledelsesopdatering | [SKILL.md](skills/smart-brevity-ledelsesopdatering/SKILL.md) | [.txt](til-andre-ai/smart-brevity/141-smart-brevity-ledelsesopdatering.txt) |
-| 142 | Smart Brevity: projektstatus og beslutningsreferat | [SKILL.md](skills/smart-brevity-projektstatus/SKILL.md) | [.txt](til-andre-ai/smart-brevity/142-smart-brevity-projektstatus.txt) |
-| 143 | Smart Brevity: forandringsbesked | [SKILL.md](skills/smart-brevity-forandringsbesked/SKILL.md) | [.txt](til-andre-ai/smart-brevity/143-smart-brevity-forandringsbesked.txt) |
-| 144 | Smart Brevity: Slack og Teams | [SKILL.md](skills/smart-brevity-slack-teams/SKILL.md) | [.txt](til-andre-ai/smart-brevity/144-smart-brevity-slack-teams.txt) |
-| 145 | Smart Brevity: mail, henvendelse og pitch | [SKILL.md](skills/smart-brevity-mail/SKILL.md) | [.txt](til-andre-ai/smart-brevity/145-smart-brevity-mail.txt) |
-| 146 | Smart Brevity: LinkedIn-opslag | [SKILL.md](skills/smart-brevity-linkedin/SKILL.md) | [.txt](til-andre-ai/smart-brevity/146-smart-brevity-linkedin.txt) |
-| 147 | Smart Brevity: beslutningsoplæg og briefing | [SKILL.md](skills/smart-brevity-beslutningsoplaeg/SKILL.md) | [.txt](til-andre-ai/smart-brevity/147-smart-brevity-beslutningsoplaeg.txt) |
-| 148 | Smart Brevity: tale og præsentation | [SKILL.md](skills/smart-brevity-tale-og-praesentation/SKILL.md) | [.txt](til-andre-ai/smart-brevity/148-smart-brevity-tale-og-praesentation.txt) |
+| 138 | Smart Brevity: format og genrer | [SKILL.md](skills/smart-brevity-grundformat/SKILL.md) | [.txt](til-andre-ai/smart-brevity/138-smart-brevity-grundformat.txt) |
 | 149 | Smart Brevity: kriseopdatering | [SKILL.md](skills/smart-brevity-krisebesked/SKILL.md) | [.txt](til-andre-ai/smart-brevity/149-smart-brevity-krisebesked.txt) |
 | 150 | Smart Brevity som husstil | [SKILL.md](skills/smart-brevity-husstil/SKILL.md) | [.txt](til-andre-ai/smart-brevity/150-smart-brevity-husstil.txt) |
 
-### Mediemåling (12)
+### Mediemåling (10)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
 | 151 | PR-KPI'er og måleramme | [SKILL.md](skills/pr-kpi-raamevaerk/SKILL.md) | [.txt](til-andre-ai/mediemaaling/151-pr-kpi-raamevaerk.txt) |
-| 152 | Volumen og share of voice | [SKILL.md](skills/share-of-voice/SKILL.md) | [.txt](til-andre-ai/mediemaaling/152-share-of-voice.txt) |
+| 152 | Share of voice, prominens og spredning | [SKILL.md](skills/share-of-voice-og-prominens/SKILL.md) | [.txt](til-andre-ai/mediemaaling/152-share-of-voice-og-prominens.txt) |
 | 153 | Tone, følelser og framing | [SKILL.md](skills/tone-og-framing/SKILL.md) | [.txt](til-andre-ai/mediemaaling/153-tone-og-framing.txt) |
 | 154 | Budskabsgennemslag og talspersoner | [SKILL.md](skills/budskabsgennemslag/SKILL.md) | [.txt](til-andre-ai/mediemaaling/154-budskabsgennemslag.txt) |
 | 155 | Temaer, dagsorden og ejerskab af emner | [SKILL.md](skills/temaer-og-dagsorden/SKILL.md) | [.txt](til-andre-ai/mediemaaling/155-temaer-og-dagsorden.txt) |
 | 156 | Journalister og proaktiv presseindsats | [SKILL.md](skills/journalistanalyse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/156-journalistanalyse.txt) |
 | 157 | Omdømmerisici i mediebilledet | [SKILL.md](skills/omdoemmerisici-i-medierne/SKILL.md) | [.txt](til-andre-ai/mediemaaling/157-omdoemmerisici-i-medierne.txt) |
-| 158 | Prominens, autoritet og dækningsspredning | [SKILL.md](skills/prominens-og-spredning/SKILL.md) | [.txt](til-andre-ai/mediemaaling/158-prominens-og-spredning.txt) |
 | 159 | PR-effekt på trafik, søgning og AI-svar | [SKILL.md](skills/pr-trafik-og-soegning/SKILL.md) | [.txt](til-andre-ai/mediemaaling/159-pr-trafik-og-soegning.txt) |
 | 160 | Engagement, indflydelse og tredjepartsvalidering | [SKILL.md](skills/engagement-og-indflydelse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/160-engagement-og-indflydelse.txt) |
 | 161 | Narrativ hastighed og spredning | [SKILL.md](skills/narrativ-hastighed/SKILL.md) | [.txt](til-andre-ai/mediemaaling/161-narrativ-hastighed.txt) |
-| 162 | PR-dashboard til ledelsen | [SKILL.md](skills/pr-dashboard/SKILL.md) | [.txt](til-andre-ai/mediemaaling/162-pr-dashboard.txt) |
 
 ## Kilder og licens
 

@@ -12,10 +12,10 @@ Afsenderens rolle, målgruppe, mål, emne og egne data eller erfaringer. Uden da
 
 ## Arbejdsgang
 1. Kernebudskab i én sætning og de tre til fem datapunkter, der bærer det. Tjek tallene og vis regnestykket.
-2. Fem første linjer i forskellige typer. Brug skill'en om første linjer på LinkedIn, hvis den findes.
-3. Det bedste opslag, højst 180 ord, i et format fra skill'en om LinkedIn-opslag i elleve formater, hvis den findes.
+2. Fem første linjer i forskellige typer. Brug skill'en om LinkedIn-opslag, hvis den findes.
+3. Det bedste opslag, højst 180 ord, i et af formaterne fra skill'en om LinkedIn-opslag, hvis den findes.
 4. Tre datapunkter, der kan vises, og den bedste graftype med begrundelse.
-5. Grafspecifikation: akser, sortering, farver, fremhævning, titel, kilde, format. Brug skill'en om grafspecifikation, hvis den findes.
+5. Grafspecifikation: akser, sortering, farver, fremhævning, titel, kilde, format. Brug skill'en om tal og grafer, hvis den findes.
 6. Plan for en infografik: overskrift, fire sektioner, tekst og visualisering pr. sektion. Brug skill'en om infografik, hvis den findes.
 7. Tre måder at gøre indholdet mere konkret og anderledes end det, andre poster.
 

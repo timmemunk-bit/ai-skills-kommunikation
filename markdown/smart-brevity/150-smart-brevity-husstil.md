@@ -17,7 +17,7 @@ Gennemgå organisationens faste tekster: ledelsesopdateringer, nyhedsbreve, intr
 - Vores axiomer på dansk, fx Hvorfor det betyder noget, I tal, Hvad sker der nu, Din handling.
 - Regler for sprog: aktiv form, korte sætninger, ét afsnit én idé, slet halvdelen.
 - Hvornår formatet ikke bruges.
-- Skabeloner til de fem til seks vigtigste genrer. Brug de øvrige Smart Brevity-skills, hvis de findes.
+- Skabeloner til de fem til seks vigtigste genrer. Brug genreskabelonerne i skill'en Smart Brevity: format og genrer, hvis den findes.
 
 ## Trin 3: Før og efter
 Tag tre til fem af organisationens egne tekster og vis originalen og Smart Brevity-versionen side om side med ordantal og forklaring. Det overbeviser mere end principper.

@@ -1,13 +1,13 @@
 ---
 name: smart-brevity-grundformat
-description: Skriver og omskriver enhver tekst i Smart Brevity-formatet fra Axios, med stærk overskrift, én åbningssætning, fede axiom-overskrifter som Hvorfor det betyder noget og I tal, korte afsnit og mindst halvdelen af ordene slettet, og forklarer formatet. Brug den, når nogen siger "Smart Brevity", "skriv som Axios", "skær det ind til benet", "gør det kortere og skarpere", "make this punchier", "skimmelig tekst", "omskriv til Smart Brevity", og når ingen af de mere specifikke Smart Brevity-skills passer.
-titel: Smart Brevity: grundformat og omskrivning
+description: Skriver og omskriver tekster i Smart Brevity-formatet fra Axios, med stærk overskrift, én åbningssætning, fede axiom-overskrifter som Hvorfor det betyder noget og I tal, korte afsnit og mindst halvdelen af ordene slettet, og har skabeloner til ti genrer, nyhed, nyhedsbrev, ledelsesopdatering, projektstatus, forandringsbesked, Slack og Teams, mail og pitch, LinkedIn, beslutningsoplæg på én side og tale. Brug den, når nogen siger "Smart Brevity", "skriv som Axios", "skær det ind til benet", "gør det kortere og skarpere", "skimmelig tekst", "omskriv til Smart Brevity", "all hands-mail kort", "one-pager til direktionen", "statusopdatering på projektet", "kort besked i Teams", "mail der bliver læst", "nyhedsbrev i Axios-stil".
+titel: Smart Brevity: format og genrer
 omraade: Smart Brevity
 nr: 138
 kilde: Smart Brevity (Axios), byggende på CRC's egen Smart Brevity-skill
 ---
 
-# Smart Brevity: grundformat og omskrivning
+# Smart Brevity: format og genrer
 
 Smart Brevity går ud fra, at læseren scanner. Skribenten er derfor redaktør og skal sortere for læseren. Kort betyder ikke overfladisk. Det betyder, at det væsentlige står forrest, og resten er væk.
 
@@ -24,6 +24,20 @@ Formatet organiserer en tanke, men erstatter den ikke. Find pointen først. Kan 
 3. Kontekst: korte afsnit, hver med en fed axiom-overskrift og én til to sætninger.
 4. Gå dybere: valgfrit, kun reelle henvisninger.
 Axiomerne og en tjekliste står i `axiomer.md`. Vælg kun dem, der er stof til. En tom sektion er værre end ingen.
+
+## Genrer
+Passer opgaven til en af genrerne, så slå skabelonen op og følg den:
+- Nyhed og artikel: `genre-nyhed.md`
+- Nyhedsbrev: `genre-nyhedsbrev.md`
+- Ledelsesopdatering og all hands: `genre-ledelsesopdatering.md`
+- Projektstatus og beslutningsreferat: `genre-projektstatus.md`
+- Forandringsbesked med handling og deadline: `genre-forandringsbesked.md`
+- Slack og Teams: `genre-slack-teams.md`
+- Mail, henvendelse og pitch: `genre-mail.md`
+- LinkedIn-opslag: `genre-linkedin.md`
+- Beslutningsoplæg og briefing på én side: `genre-beslutningsoplaeg.md`
+- Tale og præsentation: `genre-tale-og-praesentation.md`
+Kriseopdateringer har deres egen skill, Smart Brevity: kriseopdatering. Indførelse som husstil i en organisation har også sin egen.
 
 ## Sprog
 - Ét afsnit, én idé.

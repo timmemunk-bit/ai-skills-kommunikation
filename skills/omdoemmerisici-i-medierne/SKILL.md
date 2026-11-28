@@ -28,7 +28,7 @@ For hvert: tegn i dækningen (med eksempler), hvem der driver det, og hvad der k
 Tabel med Risiko, Tegn i medierne, Sandsynlighed, Konsekvens og Hvad vi kan gøre nu. Sortér efter sandsynlighed gange konsekvens.
 
 ## Trin 4: Evaluering af en tidligere sag
-Hvis brugeren beder om det: hvad virkede, hvad virkede ikke, og hvad kan vi lære? Brug skill'en om kriseøvelse og evaluering og skill'en om medieanalyse, hvis de findes.
+Hvis brugeren beder om det: hvad virkede, hvad virkede ikke, og hvad kan vi lære? Brug skill'en om kriseøvelser, evaluering og træning og skill'en om medieanalyse, hvis de findes.
 
 ## Output
 Konklusion, risikotabel, og anbefalinger: hvilke holdingstatements, budskaber og relationer skal forberedes? Brug skill'en om krisescenarier, hvis den findes.

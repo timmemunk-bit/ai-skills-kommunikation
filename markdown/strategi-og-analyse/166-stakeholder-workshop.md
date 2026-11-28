@@ -28,7 +28,7 @@ Tilpas tiderne til brugerens ramme, og læg luft ind.
 
 ## Materialer
 - Slides i stikord: definition, de fire trin, kategorier til brainstorm, matrixen, nøglespørgsmål, eksempel på konkret indsats. Brug skill'en om præsentation, hvis den findes.
-- Arbejdsark: liste, matrix, profilskema og handlingsplan. Brug skills om stakeholder-identifikation, stakeholderprofil og stakeholder-handlingsplan, hvis de findes.
+- Arbejdsark: liste, matrix, profilskema og handlingsplan. Brug skillene om interessentanalyse, stakeholderprofiler og stakeholder-handlingsplan, hvis de findes.
 - Instruktion til break-outs på tre linjer, så grupperne kan arbejde selv.
 
 ## Facilitatorens noter

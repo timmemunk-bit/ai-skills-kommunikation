@@ -28,7 +28,7 @@ Udskrift, optagelse skrevet ud, eller den bragte artikel. Gerne talspersonens bu
 - Til egen talsperson: skriv feedbacken, så den kan gives direkte, og start med det, der virkede.
 
 ## Til medietræning
-Ud fra flere interviews: fælles mønstre, gode og dårlige eksempler, og øvelser. Brug skill'en om undervisningsforløb eller træningsplan for kriseteamet, hvis de findes.
+Ud fra flere interviews: fælles mønstre, gode og dårlige eksempler, og øvelser. Brug skill'en om undervisningsforløb eller skill'en om kriseøvelser, evaluering og træning, hvis de findes.
 
 ## Regler
 - Citér kort. Gengiv ikke lange udskrifter.

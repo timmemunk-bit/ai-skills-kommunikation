@@ -1,6 +1,6 @@
 ---
 name: mailkampagne
-description: Planlægger og skriver mailkampagner og automatiske mailforløb, fx velkomstforløb, tilmelding til events, kampagner, påmindelser og genaktivering, med emnelinjer, indhold, rækkefølge, segmentering, test og regler for samtykke og afmelding. Brug den, når nogen siger "mailkampagne", "e-mailmarketing", "velkomstmails", "automatisk mailforløb", "nurture flow", "påmindelsesmails", "skriv en serie mails", "mail til vores kunder om tilbuddet".
+description: Planlægger og skriver mailkampagner og automatiske mailforløb, fx velkomstforløb, tilmelding til events, kampagner, påmindelser og genaktivering, med emnelinjer, indhold, rækkefølge, segmentering, test og regler for samtykke og afmelding. Brug den, når nogen siger "mailkampagne", "e-mailmarketing", "velkomstmails", "automatisk mailforløb", "nurture flow", "påmindelsesmails", "skriv en serie mails", "mail til vores kunder om tilbuddet". Til det faste nyhedsbrev, brug nyhedsbrev.
 ---
 
 # Mailkampagne og mailforløb

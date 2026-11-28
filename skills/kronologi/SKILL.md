@@ -26,7 +26,7 @@ Tabel med kolonnerne Dato, Klokkeslæt, Hændelse, Involverede, Kendt af, Kilde,
 
 ## Regler
 - Brug kun kilderne. Udfyld aldrig huller med sandsynlige gæt.
-- Gengiv hvad der skete, ikke vurderinger af det. Vurderinger hører til evalueringen. Brug skill'en om kriseøvelse og evaluering, hvis den findes.
+- Gengiv hvad der skete, ikke vurderinger af det. Vurderinger hører til evalueringen. Brug skill'en om kriseøvelser, evaluering og træning, hvis den findes.
 - Personnavne kun hvor det er nødvendigt, og efter organisationens regler.
 - En kronologi kan blive omfattet af aktindsigt eller bruges i en retssag. Skriv derefter.
 

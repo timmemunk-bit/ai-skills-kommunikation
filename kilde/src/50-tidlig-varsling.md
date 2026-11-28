@@ -1,6 +1,6 @@
 ---
 name: tidlig-varsling
-description: Sætter medieovervågning og tidlig varsling op for en organisation, med søgeord, kilder, risikoemner, tærskler for alarm og en fast rutine for at læse signaler, så teamet opdager en sag, før den bliver stor. Brug den, når nogen siger "hvad skal vi overvåge", "søgeord til medieovervågning", "opsæt monitorering", "tidlig varsling", "social listening", "hvordan opdager vi en krise i tide", "hvornår skal alarmen gå".
+description: Sætter medieovervågning og tidlig varsling op for en organisation, med søgeord, kilder, risikoemner, tærskler for alarm og en fast rutine for at læse signaler, så teamet opdager en sag, før den bliver stor. Brug den, når nogen siger "hvad skal vi overvåge", "søgeord til medieovervågning", "opsæt monitorering", "tidlig varsling", "social listening", "hvordan opdager vi en krise i tide", "hvornår skal alarmen gå". Til den daglige brief ud fra klippene, brug morgenbrief.
 titel: Medieovervågning og tidlig varsling
 omraade: Krise
 nr: 50

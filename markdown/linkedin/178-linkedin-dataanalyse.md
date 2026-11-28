@@ -1,6 +1,6 @@
 # Analyse af LinkedIn-data
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Analyserer data fra LinkedIn for en person eller side, typisk de seneste 90 dage, og finder hvilke emner, formater, første linjer, længder og tidspunkter der giver kommentarer, profilbesøg og henvendelser, de fem bedste opslag og hvad de har til fælles, svage punkter, og en prioriteret plan for de næste 30 dage, uden at overfortolke små tal. Brug den, når nogen siger "analyser mine LinkedIn-tal", "hvad virker på min LinkedIn", "min personlige algoritme", "find mine bedste opslag", "LinkedIn analytics", "hvorfor får mine opslag ingen kommentarer", "eksport fra LinkedIn".
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Analyserer data fra LinkedIn for en person eller side, typisk de seneste 90 dage, og finder hvilke emner, formater, første linjer, længder og tidspunkter der giver kommentarer, profilbesøg og henvendelser, de fem bedste opslag og hvad de har til fælles, svage punkter, og en prioriteret plan for de næste 30 dage, uden at overfortolke små tal. Brug den, når nogen siger "analyser mine LinkedIn-tal", "hvad virker på min LinkedIn", "min personlige algoritme", "find mine bedste opslag", "LinkedIn analytics", "hvorfor får mine opslag ingen kommentarer", "eksport fra LinkedIn", "hvilke hooks virker for mig".
 
 ---
 
@@ -24,6 +24,9 @@ Antal opslag, periode, huller og mærkelige værdier. Under ca. 20 opslag er mø
 7. Svage punkter: visninger uden kommentarer, engagement uden profilbesøg, gentagne pointer.
 Brug engagementsrate (reaktioner, kommentarer og delinger delt med visninger) ved siden af rå tal, så store opslag ikke dominerer. Vis regnestykket.
 
+## Første linjer
+Har data første linjer med, så sortér hver i en type: tal eller resultat, påstand, spørgsmål, historie, fejl eller advarsel, liste, kontrast, overraskende indsigt. Vis resultater pr. type med antal og gennemsnit, de tre bedste og de tre svageste typer, og ti nye første linjer efter de bedste mønstre.
+
 ## Output
 Tabel: Indsigt | Bevis i data | Anbefaling | Forventet effekt | Sådan måles det.
 Derefter: mere af, mindre af, stop med. Og fem eksperimenter for de næste 30 dage, prioriteret efter forventet effekt.
@@ -32,7 +35,6 @@ Derefter: mere af, mindre af, stop med. Og fem eksperimenter for de næste 30 da
 - Brug kun tallene i data. Opfind ikke benchmarks for branchen.
 - Et mønster i få opslag er en hypotese, ikke en regel. Skriv antallet bag hver indsigt.
 - Sammenhæng er ikke årsag. Et emne kan klare sig godt på grund af tidspunktet.
-- Til første linjer i dybden, brug skill'en om første linjer på LinkedIn, hvis den findes.
 
 ## Faste regler for alt, du laver med denne skill
 

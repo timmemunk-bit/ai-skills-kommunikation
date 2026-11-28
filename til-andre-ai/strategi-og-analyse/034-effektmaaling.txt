@@ -2,7 +2,7 @@ EFFEKTMÅLING OG EVALUERING
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Designer effektmåling og evaluering af kommunikation og kampagner med KPI'er fordelt på output, outtakes og outcomes, forandringsteori og logikmodel, efter Barcelona-principperne og GCS' evalueringstilgang, og hjælper med at tolke resultater ærligt. Brug den, når nogen siger "hvordan måler vi effekten", "foreslå KPI'er", "evaluér kampagnen", "forandringsteori", "theory of change", "logikmodel", "outtakes og outcomes", "Barcelona-principperne", "hvad har kommunikationen betydet".
+Hvad den gør, og hvornår den bruges: Designer effektmåling og evaluering af kommunikation og kampagner med KPI'er fordelt på output, outtakes og outcomes, forandringsteori og logikmodel, efter Barcelona-principperne og GCS' evalueringstilgang, og hjælper med at tolke resultater ærligt. Brug den, når nogen siger "hvordan måler vi effekten", "foreslå KPI'er", "evaluér kampagnen", "forandringsteori", "theory of change", "logikmodel", "outtakes og outcomes", "Barcelona-principperne", "hvad har kommunikationen betydet". Til mål for presse og medier specifikt, brug PR-KPI'er.
 
 ----------------------------------------
 

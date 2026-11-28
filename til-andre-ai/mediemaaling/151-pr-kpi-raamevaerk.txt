@@ -2,7 +2,7 @@ PR-KPI'ER OG MÅLERAMME
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Vælger og definerer et sæt PR- og medie-KPI'er for organisationen, fra basale mål som volumen, share of voice, tone og budskabsgennemslag til sammensatte 2026-mål som autoritetsvægtet effekt, dækningsspredning, følelsesvægtet tone, narrativ hastighed og AI-synlighed, med åbne formler, datakilder og forbehold. Brug den, når nogen siger "hvilke KPI'er skal vi måle PR på", "medie-KPI'er", "PR-måling 2026", "share of voice og sentiment", "hvordan måler vi medieomtale", "lav et målesystem for presse".
+Hvad den gør, og hvornår den bruges: Vælger og definerer et sæt PR- og medie-KPI'er for organisationen, fra basale mål som volumen, share of voice, tone og budskabsgennemslag til sammensatte 2026-mål som autoritetsvægtet effekt, dækningsspredning, følelsesvægtet tone, narrativ hastighed og AI-synlighed, med åbne formler, datakilder og forbehold. Brug den, når nogen siger "hvilke KPI'er skal vi måle PR på", "medie-KPI'er", "PR-måling 2026", "share of voice og sentiment", "hvordan måler vi medieomtale", "lav et målesystem for presse". Til effektmåling af kommunikation og kampagner generelt, brug effektmåling.
 
 ----------------------------------------
 
@@ -33,7 +33,7 @@ Trin 4: Hvad værktøjerne kan og ikke kan
 Afklar hvilke data medieovervågning, sociale medier, webanalyse og søgeværktøjer leverer. AI-assistenten kan analysere og beregne ud fra data, brugeren indsætter, men kan ikke selv måle søgevolumen, trafik eller hvad AI-modeller svarer.
 
 Trin 5: Rapportering
-Hvornår og til hvem? Brug vejledningen om PR-dashboard, hvis den findes.
+Hvornår og til hvem? Brug vejledningen om ledelsesrapport og dashboard, hvis den findes.
 
 Regler
 - Annonceværdi (AVE) bruges ikke.

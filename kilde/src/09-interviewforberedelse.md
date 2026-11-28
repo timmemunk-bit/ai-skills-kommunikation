@@ -1,20 +1,26 @@
 ---
 name: interviewforberedelse
-description: Forbereder en talsperson til interview, pressemøde, debat eller live-tv ved at finde de svære spørgsmål, bygge svar og øve med Claude i rollen som kritisk journalist med feedback bagefter. Brug den, når nogen siger "forbered mig til interview", "medietræning", "spil journalist", "hvad kan de spørge om", "vi skal holde pressemøde", "jeg skal i Deadline", "øv svære spørgsmål", eller når en leder skal møde pressen.
+description: Forbereder en talsperson til interview, pressemøde, debat eller live-tv ud fra typen af interview, troværdighed, positionering eller krise, med ankerbudskab, eksempler, de svære spørgsmål og svar, og øvelse med Claude i rollen som kritisk journalist med feedback bagefter. Brug den, når nogen siger "forbered mig til interview", "medietræning", "spil journalist", "hvad kan de spørge om", "vi skal holde pressemøde", "jeg skal i Deadline", "øv svære spørgsmål", "ny direktør skal i sit første interview", "profilinterview", "ankerbudskab", eller når en leder skal møde pressen.
 titel: Forberedelse til interview og pressemøde
 omraade: Presse og medier
 nr: 9
-kilde: Ny, CRC kriseprompts (rollespil og pressemøde)
+kilde: CRC kriseprompts (rollespil og pressemøde), Forberedelse af medieinterviewet (interviewtyper)
 ---
 
 # Forberedelse til interview og pressemøde
 
 En talsperson, der har hørt det værste spørgsmål før, svarer roligere, når det kommer. Skill'en har tre dele, som kan bruges hver for sig.
 
+## Først: hvilken type interview?
+- Troværdighed, "Hvorfor dig?": nyudnævnte eller nyligt synlige ledere. Risikoen er at blive undervurderet.
+- Positionering, "Hvor er I på vej hen?": strategi og retning. Risikoen er en fortælling, der ikke hænger sammen.
+- Krise, "Kan vi stole på jer?": når noget er gået galt. Risikoen er at miste tillid.
+Typen afgør ankerbudskabet og de svære spørgsmål. Se `interviewtyper.md` for hvordan hver type forberedes. Er typen uklar, så spørg.
+
 ## Del 1: Forberedelsesark
 Ud fra sagen, faktaark og medie/format:
 - Formatet: live eller optaget, længde, studie eller telefon, hvem interviewer, er der en modpart.
-- Hovedbudskab: én sætning, talspersonen skal have sagt, uanset hvad.
+- Ankerbudskab: én sætning, talspersonen skal have sagt, uanset hvad, og som alle svar fortolkes igennem.
 - To støttebudskaber med et konkret bevis hver (tal, eksempel, handling).
 - De ti sandsynlige spørgsmål, sorteret fra det mest sandsynlige til det mindst sandsynlige, og de tre sværeste markeret for sig.
 - Til hvert: et kort svar fra fakta. INTET SVAR, hvor fakta ikke rækker, og forslag til, hvad man så siger ("det ved jeg ikke endnu, men jeg vender tilbage i dag").
@@ -33,7 +39,7 @@ Når brugeren beder om at øve, spiller du journalisten.
 - Vær kritisk som en journalist, men opfind ikke fakta om sagen. Brug kun det, brugeren har givet, og ting en journalist realistisk kunne vide.
 
 ## Relaterede skills
-Brug skill'en om interviewforløbet til aftale og spilleregler, interviewtyper til ankerbudskabet, spørgsmålsfælder til brobygning og afbrydelser, medieformater til tv, radio og video, og interviewevaluering til debrief, hvis de findes.
+Brug skill'en om interviewforløbet til aftale og spilleregler, spørgsmålsfælder til brobygning og afbrydelser, medieformater til tv, radio og video, og interviewevaluering til debrief, hvis de findes.
 
 ## Gode råd at give talspersonen
 Svar på spørgsmålet, før du bygger bro til dit budskab. Gentag ikke negative ord fra spørgsmålet. Kort svar, så pause. Det er tilladt at sige "det ved jeg ikke".

@@ -21,7 +21,7 @@ Data, rapport, undersøgelse eller metode. Målgruppe, hovedbudskab, format (108
 ## Pr. sektion
 - Overskrift, højst 6 ord.
 - Tekst, højst 25 ord.
-- Visualisering: graftype, ikon eller stort tal. Brug skill'en om grafspecifikation, hvis den findes.
+- Visualisering: graftype, ikon eller stort tal. Brug skill'en om tal og grafer.
 - Data og kilde.
 
 ## Designvejledning

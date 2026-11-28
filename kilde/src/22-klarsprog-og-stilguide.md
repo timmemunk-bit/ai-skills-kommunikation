@@ -1,6 +1,6 @@
 ---
 name: klarsprog-og-stilguide
-description: Omskriver tekster til klart dansk efter klarsprogsprincipperne og tjekker dem mod Retskrivningsordbogen og organisationens egen stilguide, så borgere, kunder og medarbejdere forstår dem første gang, især breve, afgørelser, vejledninger og hjemmesidetekster fra myndigheder og virksomheder. Brug den, når nogen siger "skriv det i klarsprog", "gør det forståeligt", "det er for tungt", "omskriv brevet til borgeren", "tjek mod vores stilguide", "sprogtjek", "korrektur", "simplificér teksten".
+description: Omskriver tekster til klart dansk efter klarsprogsprincipperne og tjekker dem mod Retskrivningsordbogen og organisationens egen stilguide, så borgere, kunder og medarbejdere forstår dem første gang, især breve, afgørelser, vejledninger og hjemmesidetekster fra myndigheder og virksomheder. Brug den, når nogen siger "skriv det i klarsprog", "gør det forståeligt", "det er for tungt", "omskriv brevet til borgeren", "tjek mod vores stilguide", "sprogtjek", "korrektur", "simplificér teksten". Til at udvikle organisationens stemme, brug tone of voice-guiden.
 titel: Klarsprog og stilguide
 omraade: Skrivning og indhold
 nr: 22

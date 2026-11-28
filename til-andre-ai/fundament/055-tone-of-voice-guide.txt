@@ -2,7 +2,7 @@ TONE OF VOICE OG SKRIVESTILSGUIDE
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os".
+Hvad den gør, og hvornår den bruges: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os". Til at rette en konkret tekst til klart sprog, brug klarsprog.
 
 ----------------------------------------
 

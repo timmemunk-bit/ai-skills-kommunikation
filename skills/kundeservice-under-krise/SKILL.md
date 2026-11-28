@@ -1,6 +1,6 @@
 ---
 name: kundeservice-under-krise
-description: Klæder kundeservice, omstilling, butikker, receptioner og andre medarbejdere med kundekontakt på under en krise eller større ændring med talepunkter, svar på de svære spørgsmål, regler for hvad de må og ikke må sige, og hvornår en henvendelse skal sendes videre. Brug den, når nogen siger "hvad skal kundeservice sige", "talepunkter til omstillingen", "script til telefonerne", "frontlinjen skal vide hvad de skal svare", "medarbejderne i butikkerne bliver spurgt", "eskaleringsregler".
+description: Klæder kundeservice, omstilling, butikker, receptioner og andre medarbejdere med kundekontakt på under en krise eller større ændring med talepunkter, svar på de svære spørgsmål, regler for hvad de må og ikke må sige, og hvornår en henvendelse skal sendes videre. Brug den, når nogen siger "hvad skal kundeservice sige", "talepunkter til omstillingen", "script til telefonerne", "frontlinjen skal vide hvad de skal svare", "medarbejderne i butikkerne bliver spurgt", "eskaleringsregler". Til FAQ på hjemmesiden og chatbot, brug krise-FAQ.
 ---
 
 # Talepunkter til kundeservice og frontlinje

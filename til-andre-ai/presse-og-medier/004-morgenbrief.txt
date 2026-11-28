@@ -2,7 +2,7 @@ MORGENBRIEF FRA MEDIEKLIP
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Laver en morgenbrief på én side ud fra dagens medieklip, fx en eksport fra Infomedia, Retriever eller anden medieovervågning, med fast layout, optællinger og de spørgsmål, organisationen kan forvente at få. Brug den til daglig eller ugentlig medieovervågning, når nogen siger "lav dagens mediebrief", "hvad skriver medierne om os", "opsummer klippene", "hvilke spørgsmål kan vi få i morgen", eller indsætter en stak artikler eller links med omtale.
+Hvad den gør, og hvornår den bruges: Laver en morgenbrief på én side ud fra dagens medieklip, fx en eksport fra Infomedia, Retriever eller anden medieovervågning, med fast layout, optællinger og de spørgsmål, organisationen kan forvente at få. Brug den til daglig eller ugentlig medieovervågning, når nogen siger "lav dagens mediebrief", "hvad skriver medierne om os", "opsummer klippene", "hvilke spørgsmål kan vi få i morgen", eller indsætter en stak artikler eller links med omtale. Til at sætte overvågningen op, brug tidlig varsling.
 
 ----------------------------------------
 

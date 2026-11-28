@@ -10,7 +10,7 @@ En korrektion kan sprede et rygte til flere, end der nogensinde havde hørt det.
 ## Trin 1: Vurdér rygtet
 - Hvad påstås præcist? Skriv det i én sætning.
 - Er det forkert, delvist rigtigt eller rigtigt? Tjek mod fakta. Ofte er der en kerne af sandhed, fx en lukning, der er midlertidig.
-- Hvor spreder det sig, og hvor hurtigt? Brug skill'en "Er stormen reel?", hvis den findes.
+- Hvor spreder det sig, og hvor hurtigt? Brug vurderingen i skill'en om shitstorm, hvis den findes.
 - Når det egne folk: kunder, medarbejdere, kundeservice?
 - Kan det skade nogen, fx få folk til at gøre noget farligt eller skade en person?
 

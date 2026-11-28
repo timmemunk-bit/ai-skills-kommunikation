@@ -31,7 +31,7 @@ Hvor ofte optræder organisationens egne formuleringer, tal eller metaforer i an
 
 ## Trin 5: Læring
 - For egne udspil: hvad fik historien til at rejse, og hvad standsede den?
-- For kriser: hvornår burde vi have reageret? Brug skill'en "Er stormen reel?", hvis den findes.
+- For kriser: hvornår burde vi have reageret? Brug skill'en om shitstorm, hvis den findes.
 
 ## Regler
 - Det er sjældent muligt at se hele spredningen. Lukkede grupper og private beskeder er usynlige. Sig det.

@@ -11,6 +11,8 @@ kilde: Gudea-guiden kap. 9, CRC kriseprompts (72-timers tidslinje, under krisen)
 
 De første tre døgn afgør, hvordan historien ender. Planen bygges omkring det tidspunkt, sagen blev set første gang. Det er time 0.
 
+Er der kun gået få minutter, og ingen plan er åben endnu, så start med skill'en om hurtigt kriseskema til de første 15 minutter, hvis den findes, og fortsæt her bagefter.
+
 ## Del 1: Plan time for time
 Input: hvad er sket, fakta, holdingstatement hvis det findes, tidspunkt for første observation, roller.
 Lav tjekpunkter ved time 0, 2, 6, 24, 48 og 72 med klokkeslæt og ugedag. Ved hvert:

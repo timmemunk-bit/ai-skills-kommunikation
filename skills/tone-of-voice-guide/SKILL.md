@@ -1,6 +1,6 @@
 ---
 name: tone-of-voice-guide
-description: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os".
+description: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os". Til at rette en konkret tekst til klart sprog, brug klarsprog.
 ---
 
 # Tone of voice og skrivestilsguide

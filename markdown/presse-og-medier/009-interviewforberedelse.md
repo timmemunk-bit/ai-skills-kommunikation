@@ -1,6 +1,6 @@
 # Forberedelse til interview og pressemøde
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Forbereder en talsperson til interview, pressemøde, debat eller live-tv ved at finde de svære spørgsmål, bygge svar og øve med Claude i rollen som kritisk journalist med feedback bagefter. Brug den, når nogen siger "forbered mig til interview", "medietræning", "spil journalist", "hvad kan de spørge om", "vi skal holde pressemøde", "jeg skal i Deadline", "øv svære spørgsmål", eller når en leder skal møde pressen.
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Forbereder en talsperson til interview, pressemøde, debat eller live-tv ud fra typen af interview, troværdighed, positionering eller krise, med ankerbudskab, eksempler, de svære spørgsmål og svar, og øvelse med Claude i rollen som kritisk journalist med feedback bagefter. Brug den, når nogen siger "forbered mig til interview", "medietræning", "spil journalist", "hvad kan de spørge om", "vi skal holde pressemøde", "jeg skal i Deadline", "øv svære spørgsmål", "ny direktør skal i sit første interview", "profilinterview", "ankerbudskab", eller når en leder skal møde pressen.
 
 ---
 
@@ -8,10 +8,16 @@ Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt d
 
 En talsperson, der har hørt det værste spørgsmål før, svarer roligere, når det kommer. Skill'en har tre dele, som kan bruges hver for sig.
 
+## Først: hvilken type interview?
+- Troværdighed, "Hvorfor dig?": nyudnævnte eller nyligt synlige ledere. Risikoen er at blive undervurderet.
+- Positionering, "Hvor er I på vej hen?": strategi og retning. Risikoen er en fortælling, der ikke hænger sammen.
+- Krise, "Kan vi stole på jer?": når noget er gået galt. Risikoen er at miste tillid.
+Typen afgør ankerbudskabet og de svære spørgsmål. Se `interviewtyper.md` for hvordan hver type forberedes. Er typen uklar, så spørg.
+
 ## Del 1: Forberedelsesark
 Ud fra sagen, faktaark og medie/format:
 - Formatet: live eller optaget, længde, studie eller telefon, hvem interviewer, er der en modpart.
-- Hovedbudskab: én sætning, talspersonen skal have sagt, uanset hvad.
+- Ankerbudskab: én sætning, talspersonen skal have sagt, uanset hvad, og som alle svar fortolkes igennem.
 - To støttebudskaber med et konkret bevis hver (tal, eksempel, handling).
 - De ti sandsynlige spørgsmål, sorteret fra det mest sandsynlige til det mindst sandsynlige, og de tre sværeste markeret for sig.
 - Til hvert: et kort svar fra fakta. INTET SVAR, hvor fakta ikke rækker, og forslag til, hvad man så siger ("det ved jeg ikke endnu, men jeg vender tilbage i dag").
@@ -30,7 +36,7 @@ Når brugeren beder om at øve, spiller du journalisten.
 - Vær kritisk som en journalist, men opfind ikke fakta om sagen. Brug kun det, brugeren har givet, og ting en journalist realistisk kunne vide.
 
 ## Relaterede skills
-Brug skill'en om interviewforløbet til aftale og spilleregler, interviewtyper til ankerbudskabet, spørgsmålsfælder til brobygning og afbrydelser, medieformater til tv, radio og video, og interviewevaluering til debrief, hvis de findes.
+Brug skill'en om interviewforløbet til aftale og spilleregler, spørgsmålsfælder til brobygning og afbrydelser, medieformater til tv, radio og video, og interviewevaluering til debrief, hvis de findes.
 
 ## Gode råd at give talspersonen
 Svar på spørgsmålet, før du bygger bro til dit budskab. Gentag ikke negative ord fra spørgsmålet. Kort svar, så pause. Det er tilladt at sige "det ved jeg ikke".
@@ -50,3 +56,30 @@ Skriv dansk, sådan som en erfaren kommunikatør skriver: konkret, med aktive ve
 Persondata: brug kun de personoplysninger, opgaven kræver. Helbred, fagforening, politisk eller religiøst ståsted og lignende følsomme oplysninger nævner du kun, hvis brugeren selv har givet dem, og opgaven kræver det.
 
 Afslut med afsnittet "Svagheder og huller" med to til fem punkter: hvad der mangler, hvilke antagelser du har gjort, og hvad et menneske bør tjekke, før det bruges.
+
+
+Skabeloner, som hører til (findes i zip-filen): interviewtyper.md
+
+
+---
+
+## Bilag: interviewtyper.md
+
+# Tre typer interview
+
+Mange ledere forbereder for mange talepunkter og for lidt dømmekraft: evnen til under pres at vælge, hvad der skal fremhæves, hvad der skal udelades, og hvordan sagen rammes ind. Typen afgør, hvad der testes.
+
+## Troværdighed, "Hvorfor dig?"
+1. Ankerbudskabet. Spørg: Hvad vil jeg have, at folk forstår om min rolle? Hvilket perspektiv skal mine svar forstærke? Hvad er den ene ting, de skal tage med?
+2. To til fire konkrete eksempler, der viser ankeret i praksis og understøtter organisationens prioriteter, ikke kun lederens egen ekspertise. Tjek dem mod organisationens øvrige kommunikation.
+3. De svære spørgsmål om fejl og svære valg, fx "Hvor er I kommet til kort?". Øv at skifte mellem fagsprog og hverdagssprog.
+
+## Positionering, "Hvor er I på vej hen?"
+1. Skiftet: forskellen på, hvordan organisationen ses i dag, og hvordan den skal ses. Én bærende indsigt.
+2. Bevis udadtil: få resultater, som omverdenen kan se, der viser at skiftet er i gang.
+3. Det store billede: kobl retningen til de kræfter, der former sektoren, som regulering, teknologi, marked og geopolitik. Undgå idéer, der ikke er besluttet.
+
+## Krise, "Kan vi stole på jer?"
+Tillid frem for forsvar: hvad er sket, hvad tager vi ansvar for, hvad gør vi, hvad ved vi ikke endnu. Brug skill'en om kriseudmelding og undskyldning, hvis den findes. Lov ikke det umulige, fx "det sker aldrig igen".
+
+Markér linjer, der ikke lyder som lederen, med TJEK.

@@ -23,7 +23,7 @@ Typerne
 Pr. sektion
 - Overskrift, højst 6 ord.
 - Tekst, højst 25 ord.
-- Visualisering: graftype, ikon eller stort tal. Brug vejledningen om grafspecifikation, hvis den findes.
+- Visualisering: graftype, ikon eller stort tal. Brug vejledningen om tal og grafer.
 - Data og kilde.
 
 Designvejledning

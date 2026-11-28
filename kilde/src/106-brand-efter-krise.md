@@ -1,6 +1,6 @@
 ---
 name: brand-efter-krise
-description: Vurderer hvornår og hvordan markedsføring, kampagner, humor og almindelig kommunikation kan genoptages under og efter en krise, med pause af planlagt indhold, tone, brug af erfaringerne i brand og positionering, og hvornår humor er forkert. Brug den, når nogen siger "skal vi stoppe kampagnen", "hvornår kan vi markedsføre igen", "kan vi bruge humor nu", "planlagte opslag under krisen", "skal vi ændre positionering efter sagen", "brug erfaringerne i markedsføringen".
+description: Vurderer hvornår og hvordan markedsføring, kampagner, humor og almindelig kommunikation kan genoptages under og efter en krise, med pause af planlagt indhold, tone, brug af erfaringerne i brand og positionering, og hvornår humor er forkert. Brug den, når nogen siger "skal vi stoppe kampagnen", "hvornår kan vi markedsføre igen", "kan vi bruge humor nu", "planlagte opslag under krisen", "skal vi ændre positionering efter sagen", "brug erfaringerne i markedsføringen". Til genopbygning af tillid hos interessenter, brug genopretning efter krise.
 titel: Brand og markedsføring under og efter krise
 omraade: Krise
 nr: 106

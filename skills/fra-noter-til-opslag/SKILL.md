@@ -24,7 +24,7 @@ De tre til fem stærkeste pointer. For hver:
 - om den egner sig bedst til tekst, graf eller karrusel
 
 ## Trin 4: Skriv
-Fuldt udkast til den bedste idé, højst 180 ord, i et format fra skill'en om LinkedIn-opslag i elleve formater, hvis den findes. De andre idéer gemmes som en kort liste til senere opslag.
+Fuldt udkast til den bedste idé, højst 180 ord, i et af formaterne fra skill'en om LinkedIn-opslag, hvis den findes. De andre idéer gemmes som en kort liste til senere opslag.
 
 ## Regler
 - Skriv intet, der ikke kan underbygges af materialet. Angiv kilden i materialet for hver pointe.

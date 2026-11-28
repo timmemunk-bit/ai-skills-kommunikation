@@ -1,6 +1,6 @@
 ---
 name: effektmaaling
-description: Designer effektmåling og evaluering af kommunikation og kampagner med KPI'er fordelt på output, outtakes og outcomes, forandringsteori og logikmodel, efter Barcelona-principperne og GCS' evalueringstilgang, og hjælper med at tolke resultater ærligt. Brug den, når nogen siger "hvordan måler vi effekten", "foreslå KPI'er", "evaluér kampagnen", "forandringsteori", "theory of change", "logikmodel", "outtakes og outcomes", "Barcelona-principperne", "hvad har kommunikationen betydet".
+description: Designer effektmåling og evaluering af kommunikation og kampagner med KPI'er fordelt på output, outtakes og outcomes, forandringsteori og logikmodel, efter Barcelona-principperne og GCS' evalueringstilgang, og hjælper med at tolke resultater ærligt. Brug den, når nogen siger "hvordan måler vi effekten", "foreslå KPI'er", "evaluér kampagnen", "forandringsteori", "theory of change", "logikmodel", "outtakes og outcomes", "Barcelona-principperne", "hvad har kommunikationen betydet". Til mål for presse og medier specifikt, brug PR-KPI'er.
 ---
 
 # Effektmåling og evaluering

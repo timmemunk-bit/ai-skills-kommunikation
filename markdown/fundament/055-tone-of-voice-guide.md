@@ -1,6 +1,6 @@
 # Tone of voice og skrivestilsguide
 
-Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os".
+Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt den først i en chat. Den bruges, når: Udvikler en tone of voice- og skrivestilsguide for en organisation ud fra dens egne tekster, med stemmens kendetegn, gør og undgå-eksempler, ordvalg og ordliste, tilpasning til kanaler og situationer, og en tjekliste til skribenter, og kan tjekke tekster mod guiden. Brug den, når nogen siger "lav en tone of voice", "skrivestilsguide", "sprogpolitik", "hvordan lyder vi", "stilguide til hjemmesiden", "vores stemme", "brand voice", "tjek om teksten lyder som os". Til at rette en konkret tekst til klart sprog, brug klarsprog.
 
 ---
 

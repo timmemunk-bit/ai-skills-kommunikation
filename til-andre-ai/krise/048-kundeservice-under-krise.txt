@@ -2,7 +2,7 @@ TALEPUNKTER TIL KUNDESERVICE OG FRONTLINJE
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Klæder kundeservice, omstilling, butikker, receptioner og andre medarbejdere med kundekontakt på under en krise eller større ændring med talepunkter, svar på de svære spørgsmål, regler for hvad de må og ikke må sige, og hvornår en henvendelse skal sendes videre. Brug den, når nogen siger "hvad skal kundeservice sige", "talepunkter til omstillingen", "script til telefonerne", "frontlinjen skal vide hvad de skal svare", "medarbejderne i butikkerne bliver spurgt", "eskaleringsregler".
+Hvad den gør, og hvornår den bruges: Klæder kundeservice, omstilling, butikker, receptioner og andre medarbejdere med kundekontakt på under en krise eller større ændring med talepunkter, svar på de svære spørgsmål, regler for hvad de må og ikke må sige, og hvornår en henvendelse skal sendes videre. Brug den, når nogen siger "hvad skal kundeservice sige", "talepunkter til omstillingen", "script til telefonerne", "frontlinjen skal vide hvad de skal svare", "medarbejderne i butikkerne bliver spurgt", "eskaleringsregler". Til FAQ på hjemmesiden og chatbot, brug krise-FAQ.
 
 ----------------------------------------
 

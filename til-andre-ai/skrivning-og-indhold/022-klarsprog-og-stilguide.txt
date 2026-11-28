@@ -2,7 +2,7 @@ KLARSPROG OG STILGUIDE
 
 Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden eller indsætte teksten først i en chat og skrive din opgave under.
 
-Hvad den gør, og hvornår den bruges: Omskriver tekster til klart dansk efter klarsprogsprincipperne og tjekker dem mod Retskrivningsordbogen og organisationens egen stilguide, så borgere, kunder og medarbejdere forstår dem første gang, især breve, afgørelser, vejledninger og hjemmesidetekster fra myndigheder og virksomheder. Brug den, når nogen siger "skriv det i klarsprog", "gør det forståeligt", "det er for tungt", "omskriv brevet til borgeren", "tjek mod vores stilguide", "sprogtjek", "korrektur", "simplificér teksten".
+Hvad den gør, og hvornår den bruges: Omskriver tekster til klart dansk efter klarsprogsprincipperne og tjekker dem mod Retskrivningsordbogen og organisationens egen stilguide, så borgere, kunder og medarbejdere forstår dem første gang, især breve, afgørelser, vejledninger og hjemmesidetekster fra myndigheder og virksomheder. Brug den, når nogen siger "skriv det i klarsprog", "gør det forståeligt", "det er for tungt", "omskriv brevet til borgeren", "tjek mod vores stilguide", "sprogtjek", "korrektur", "simplificér teksten". Til at udvikle organisationens stemme, brug tone of voice-guiden.
 
 ----------------------------------------
 
