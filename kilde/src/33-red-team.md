@@ -1,6 +1,6 @@
 ---
 name: red-team
-description: Udfordrer en plan, kampagne, strategi, udmelding eller beslutning som modstander, red team, og finder risici, utilsigtede konsekvenser, angrebsflader og måder det kan gå galt, før det sker, med en prioriteret liste over hvad der bør ændres. Brug den, når nogen siger "red team vores plan", "hvad kan gå galt", "hvordan kan det her blive misforstået", "spil djævelens advokat", "risikoanalyse af kampagnen", "hvordan vil kritikerne angribe det", "pre-mortem".
+description: Udfordrer en plan, kampagne, strategi, udmelding eller beslutning som modstander, red team, og finder risici, utilsigtede konsekvenser, angrebsflader og måder det kan gå galt, før det sker, med en prioriteret liste over hvad der bør ændres. Brug den, når nogen siger "red team vores plan", "hvad kan gå galt", "hvordan kan det her blive misforstået", "spil djævelens advokat", "risikoanalyse af kampagnen", "hvordan vil kritikerne angribe det", "pre-mortem", "hvordan vil modtageren læse det", "kan det her citeres ud af kontekst", "test teksten før vi sender".
 titel: Red team af plan eller kampagne
 omraade: Strategi og analyse
 nr: 33
@@ -33,6 +33,14 @@ Hvem vil være imod, og hvordan vil de angribe? For hver modpart (kritikere, kon
 
 ## Trin 4: Vurdering
 Tabel med Risiko, Sandsynlighed (høj, middel, lav), Konsekvens (høj, middel, lav) og Forebyggelse. Sortér efter sandsynlighed gange konsekvens.
+
+## Hurtig version for én tekst før udgivelse
+Til en næsten færdig tekst, mail eller udmelding:
+- Skjulte antagelser i teksten.
+- Tre måder den vigtigste modtager kan læse den på, ud fra modtagerens rolle og kendte bekymringer.
+- Sætninger, der kan misforstås eller citeres ud af kontekst, med forslag til ny formulering.
+- Skeptikerens stærkeste modargument og de blinde vinkler.
+- Risikoen ved at udgive, og ved ikke at gøre det.
 
 ## Trin 5: De fem vigtigste ændringer
 Konkrete ændringer i prioriteret rækkefølge, og hvad der bør forberedes, hvis man vælger at gå videre uændret (fx holdingstatements eller svar på de forventede angreb).

@@ -1,6 +1,6 @@
 ---
 name: redaktoer-gennemgang
-description: Giver en redaktørs gennemgang af andres tekster på tre niveauer, struktur og pointe, afsnit og argumentation, og linjeredigering, med konkret feedback til skribenten og en redigeret version, og kan omskrive afsnit for flow, præcision, overbevisning, tone eller længde. Brug den, når nogen siger "rediger denne tekst", "giv feedback på artiklen", "hvad synes du om mit udkast", "stram det op", "gør det kortere", "skriv afsnittet om", "line edit", eller skal kvalitetssikre et bidrag fra en kollega eller ekstern skribent.
+description: Giver en redaktørs gennemgang af andres tekster på tre niveauer, struktur og pointe, afsnit og argumentation, og linjeredigering, med konkret feedback til skribenten og en redigeret version, og kan omskrive afsnit for flow, præcision, overbevisning, tone eller længde. Brug den, når nogen siger "rediger denne tekst", "giv feedback på artiklen", "hvad synes du om mit udkast", "stram det op", "gør det kortere", "skriv afsnittet om", "line edit", eller skal kvalitetssikre et bidrag fra en kollega eller ekstern skribent, "giv mig ærlig kritik", "kun feedback, skriv det ikke om", "hænger mit udkast sammen".
 ---
 
 # Redaktørens gennemgang
@@ -11,6 +11,9 @@ En god redaktør gør teksten mere til skribentens egen, ikke mere til redaktør
 - Hurtig: tre vigtigste ting og en redigeret version.
 - Fuld: alle tre niveauer nedenfor.
 - Omskrivning: kun et afsnit eller en egenskab (kortere, skarpere, mere formel).
+- Kun feedback: anbefalinger til klarhed, længde, præcision og effekt, uden at omskrive teksten og uden eksempler. Bruges, når skribenten selv vil skrive.
+- Ærlig kritik: den hårdeste, men saglige vurdering af, om teksten virker, og hvorfor ikke.
+- Hænger det sammen?: til et råt udkast. Er der en rød tråd, springer argumentet, og hvad mangler, før det kan redigeres?
 Er det uklart, laver du den fulde.
 
 ## Niveau 1: Struktur og pointe

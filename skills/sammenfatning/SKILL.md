@@ -1,6 +1,6 @@
 ---
 name: sammenfatning
-description: Sammenfatter rapporter, undersøgelser, lovforslag, høringsmateriale, mødereferater og lange dokumenter til ledelsesresumeer, nøglepunkter og versioner til forskellige læsere, og omskriver eller forenkler tekst uden at ændre meningen. Brug den, når nogen siger "sammenfat rapporten", "lav et resume", "executive summary", "hvad står der i den her", "de vigtigste pointer", "kort version til ledelsen", "forenkl teksten", "parafraser".
+description: Sammenfatter rapporter, undersøgelser, lovforslag, høringsmateriale, mødereferater og lange dokumenter til ledelsesresumeer, nøglepunkter og versioner til forskellige læsere, og omskriver eller forenkler tekst uden at ændre meningen. Brug den, når nogen siger "sammenfat rapporten", "lav et resume", "executive summary", "hvad står der i den her", "de vigtigste pointer", "kort version til ledelsen", "forenkl teksten", "parafraser", "gør mine noter til en disposition", "saml mine tanker".
 ---
 
 # Sammenfatning og resume
@@ -28,6 +28,9 @@ Spørg, eller lav tre:
 - Fagfolk: metode og nuancer.
 - Offentligheden: klart sprog, konkrete eksempler.
 - Medarbejdere: hvad betyder det i hverdagen.
+
+## Fra rodede noter til disposition
+Når brugeren indsætter løse noter, tanker eller en talt udskrift: saml dem i en disposition med overskrifter og punkter, i en rækkefølge der giver mening. Bevar brugerens egne formuleringer, hvor det kan lade sig gøre. Vis til sidst, hvad der går igen, hvad der modsiger hinanden, og hvad der mangler.
 
 ## Forenkling og parafrase
 Når brugeren beder om at forenkle eller omformulere: bevar meningen, tal og forbehold præcist. Markér steder, hvor forenklingen kunne ændre meningen, med TJEK.
