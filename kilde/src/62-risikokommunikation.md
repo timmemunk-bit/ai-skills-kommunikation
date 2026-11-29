@@ -1,0 +1,46 @@
+---
+name: risikokommunikation
+description: Kommunikerer om risici, sikkerhed, sundhed og usikker viden, fx forurening, smitte, bivirkninger, ny teknologi eller farlige produkter, så modtagerne forstår risikoens størrelse, kan handle fornuftigt og bevarer tilliden, med korrekt brug af tal, absolut og relativ risiko og ærlig håndtering af usikkerhed. Brug den, når nogen siger "hvordan forklarer vi risikoen", "folk er bange", "risikokommunikation", "vi ved ikke alt endnu", "skal vi advare borgerne", "hvordan formidler vi usikkerhed", "er det farligt".
+titel: Risikokommunikation
+omraade: Krise
+nr: 62
+kilde: GCS Assist (STOP: borgernes behov og adfærd i krise), CRC kriseprompts
+---
+
+# Risikokommunikation
+
+Folk vurderer risiko med følelserne, ikke med statistikken. Risici, man ikke selv har valgt, som er ukendte, eller som rammer børn, opleves som større. Risikokommunikation skal tage frygten alvorligt og give folk noget, de kan gøre.
+
+## Input
+Risikoen, hvad der vides og ikke vides, hvem der er berørt, hvad folk bør gøre, og hvilken myndighed eller ekspert der står bag vurderingen.
+
+## Principper
+1. Vær først, også hvis du ikke ved alt. Den, der fylder tomrummet, sætter rammen.
+2. Sig, hvad der vides, hvad der ikke vides, og hvad der gøres for at finde ud af det.
+3. Giv konkrete handlinger: hvad skal folk gøre, og hvad skal de ikke gøre, og hvad de gør i stedet.
+4. Anerkend bekymringen uden at bekræfte overdreven frygt. "Det er forståeligt at være bekymret" frem for "Der er ingen grund til bekymring".
+5. Vær konsekvent. Skift ikke budskab uden at forklare hvorfor.
+6. Brug troværdige afsendere, fx sundhedsmyndigheder og fagfolk, ikke kun direktøren.
+
+## Tal og risiko
+- Brug absolutte tal: "1 ud af 10.000" frem for kun "dobbelt så stor risiko".
+- Giv relative risici sammen med de absolutte: "Risikoen stiger fra 1 til 2 ud af 10.000".
+- Sammenlign med noget kendt, men kun hvis det er retvisende.
+- Samme nævner gennem hele teksten.
+- Vis regnestykket. Brug kun tal fra kilden. Mangler de, skrives IKKE OPLYST.
+
+## Usikkerhed
+Sig det ligeud: "Vi ved endnu ikke, om ..." og "Vi forventer at vide mere [tidspunkt]". Lov ikke sikkerhed, der ikke findes. Forklar, hvis rådene ændrer sig, at det skyldes ny viden.
+
+## Output
+- Hovedbudskab i én sætning.
+- Udmelding til offentligheden (Krebs-format, se skill'en om kriseudmelding, hvis den findes).
+- Spørgsmål og svar med de ti spørgsmål, folk sandsynligvis stiller, især de bange.
+- Version til sårbare grupper og til dem, der er mest berørt.
+- Forslag til hvem der er afsender.
+
+## Regler
+- Nedton ikke en reel risiko for at berolige. Overdriv den heller ikke for at blive hørt.
+- Sundhedsråd skal komme fra eller være godkendt af sundhedsfaglige personer eller myndigheder. Markér dem TJEK FAGLIGT.
+
+<!-- FAELLES -->

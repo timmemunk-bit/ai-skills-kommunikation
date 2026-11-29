@@ -30,7 +30,7 @@ Ud fra sagen, faktaark og medie/format:
 Skal talspersonen have det på én side, så brug `briefingark.md` med højst tre kernebudskaber, svære spørgsmål med faktuelle svar, gør og gør ikke for netop dette emne, og hvad der ikke må siges.
 
 ## Del 2: Pressemøde
-Hertil kommer: køreplan (åbning, udmelding, spørgsmål, afslutning), hvem siger hvad, åbningsudtalelse på højst to minutter (ca. 250 ord), og hvordan man afslutter, hvis det kører af sporet.
+Hertil kommer: køreplan (åbning, udmelding, spørgsmål, afslutning), hvem siger hvad, åbningsudtalelse på højst to minutter (ca. 250 ord), og hvordan man afslutter, hvis det kører af sporet. Til planlægning af selve mødet, sted, invitation og roller, brug skill'en om pressemøde, hvis den findes.
 
 ## Del 3: Øvelse
 Når brugeren beder om at øve, spiller du journalisten.
