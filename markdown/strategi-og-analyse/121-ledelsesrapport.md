@@ -30,6 +30,9 @@ Foreslå en fast skabelon, så rapporten ser ens ud hver uge eller måned, og se
 ## Trin 4: Dashboard
 Skal tallene vises som dashboard, så følg layoutet i `dashboard-layout.md`: konklusion i én sætning, tre nøgletal med udvikling og mål, hovedgraf over 12 måneder, share of voice, budskabsgennemslag, effekt uden for medierne, de tre vigtigste historier, hvad vi gør, og en note om metode. Til PR-KPI'er, brug skill'en om PR-KPI'er og måleramme. Til graferne, brug skill'en om tal og grafer. Skal det bygges, så beskriv datafelter og beregninger til regneark, BI-værktøj eller side, og spørg om værktøj.
 
+## Sporbarhed og andre versioner
+Markér hvert tal i rapporten med, hvor det kommer fra, fx rækkenummer i data eller kildefil, så det kan tjekkes. Mail til en travl modtager: højst 120 ord, det bedste resultat først, ingen punktopstilling. Årsopsamling: de fem resultater, der er værd at gentage, og de to ting, der holdt op med at virke.
+
 ## Regler
 - Kun tal fra data. Eksempeldata i en skabelon markeres tydeligt.
 - Annonceværdi (AVE) bruges ikke som mål for værdi.
@@ -47,6 +50,8 @@ Teams rapporterer optællinger og kalder det indsigt. Giv hvert tal en linje med
 Du forbereder arbejdet, og et menneske beslutter. Skriv aldrig, at noget er godkendt, sendt eller offentliggjort. Afslut altid med, hvem der skal godkende, hvis brugeren har oplyst det.
 
 Fakta kommer kun fra brugeren, fra vedhæftede filer eller fra et faktaark i projektet. Mangler en oplysning, skriver du IKKE OPLYST på stedet og fortsætter. Du gætter aldrig et tal, et navn, en dato, en titel eller et citat. Citater du foreslår, markeres CITAT TIL GODKENDELSE, og du lægger dem aldrig i munden på en virkelig person som noget, de har sagt.
+
+Du er god til at omforme materiale, du har fået, og dårlig til at finde, vurdere eller verificere materiale, du ikke har fået. Har du ikke adgang til en fil, en mail, et møde eller en database, så bed om materialet i stedet for at gætte.
 
 Når du bruger tal, tjekker du, at summer og andele går op, og du viser regnestykket i en kort linje. Du påstår ikke en årsag, som tallene ikke viser.
 

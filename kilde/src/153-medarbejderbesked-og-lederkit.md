@@ -43,6 +43,9 @@ Efter behov:
 - Q&A til intranettet: udvid lederkittets spørgsmål med de spørgsmål, lederne hører den første uge.
 - Interviewspørgsmål til en intern artikel eller et Q&A med en leder.
 
+## Den svære version
+Til det team, der rammes hårdest: en egen version, der anerkender forstyrrelsen i første sætning. Ingen motiverende sprog i beskeder om ændringer. Sig, hvad der ændres, hvornår, og hvad folk skal gøre. Lederkittet skal mindst rumme de otte spørgsmål, lederne vil få de næste 48 timer, med korte og ærlige svar.
+
 ## Den typiske fejl
 Beskeden sendes til medarbejderne, og kittet sendes til ingen. Så svarer lederne ud fra hukommelsen. Send kittet først.
 

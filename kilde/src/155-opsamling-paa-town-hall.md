@@ -12,7 +12,7 @@ kilde: Timme Bisgaard Munk, Cheatsheet til opsamling på all hands town hall (Co
 Opfølgningen på de store fællesmøder bliver alt for ofte anekdotisk ("det gik da godt, ikke?") eller en standardmåling, der ikke fanger det, der skete på netop dette møde. Især halter det med handlingerne. Møder er kun så effektive, som de er handlingsorienterede, og det, der ikke dokumenteres, bliver ikke til handling.
 
 ## Input
-Så meget af følgende som muligt: agenda og slides, noter, optagelse eller udskrift, chat, spørgsmål stillet før og under mødet, resultater af afstemninger, deltagertal, og svar fra en kort evaluering. Mangler noget, så skriv IKKE OPLYST.
+Så meget af følgende som muligt: agenda og slides, noter, optagelse eller udskrift, chat, spørgsmål stillet før og under mødet, resultater af afstemninger, deltagertal, og svar fra en kort evaluering. Mangler noget, så skriv IKKE OPLYST. Uden optagelse, udskrift eller noter kan mødet ikke sammenfattes, og AI'en må ikke gætte på, hvad der blev sagt.
 
 ## Formålet med opsamlingen
 - Destillér de vigtigste temaer og pointer.

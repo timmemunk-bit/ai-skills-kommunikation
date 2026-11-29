@@ -43,6 +43,9 @@ Samme stemme, forskellig tone. Vis kort hvordan stemmen lyder i: nyhed, svar på
 ## Trin 5: Tjekliste
 Ti spørgsmål, en skribent kan stille til sin tekst, før den sendes.
 
+## Stemmen fra eksisterende tekster
+Til ghostwriting for en bestemt person: læs tre eller flere tekster, personen selv har skrevet, og skriv ti regler for, hvordan personen skriver, formuleret som instruktioner og ikke som tillægsord. Fx "Start med en konkret situation" frem for "personlig". AI-værktøjer husker ikke husstilen mellem samtaler. Læg guiden og to til tre eksempler ind som fast instruks i projektet eller agenten, eller indsæt dem hver gang.
+
 ## Tjek mod guiden
 Når brugeren indsætter en tekst og en guide: markér, hvor teksten afviger fra guiden, med henvisning til reglen og et forslag. Afslut med en samlet vurdering.
 

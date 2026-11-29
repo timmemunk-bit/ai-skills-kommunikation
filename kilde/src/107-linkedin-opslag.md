@@ -14,7 +14,7 @@ Et godt opslag lyder som personen og siger én ting, som andre i branchen ikke a
 ## Input
 - Hvem skriver, rolle og branche, og hvem skal læse det, så konkret som muligt.
 - Råmaterialet: en oplevelse, en holdning, et tal, en case, en artikel.
-- Gerne to til tre tidligere opslag, så stemmen kan rammes.
+- Gerne tre tidligere opslag, så stemmen kan rammes. Lav ud fra dem ti regler for, hvordan personen skriver, som instruktioner og ikke tillægsord.
 - Formål: indsigt, autoritet, leads, rekruttering, debat.
 Mangler en erfaring eller et tal, så spørg. Opfind dem ikke.
 

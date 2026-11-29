@@ -31,6 +31,9 @@ Input: noter, udskrift eller optagelse skrevet ud.
 5. Åbne spørgsmål og næste møde.
 Højst én side som udgangspunkt.
 
+## Mailtråde og møder uden referat
+Opsamling af en lang mailtråd: den beslutning der blev truffet, hvem der ejer hver handling, og hvad der stadig er uafklaret. Markér handlinger uden ejer. Opsamling af et møde kræver en optagelse, en udskrift eller noter. Uden dem kan der ikke samles op.
+
 ## Regler
 - Skriv kun beslutninger, der faktisk blev truffet. Er noget uklart i noterne, markér det UKLART og spørg.
 - Navngiv ikke personer i forbindelse med uenigheder, medmindre det er praksis i organisationen.

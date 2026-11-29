@@ -45,7 +45,10 @@ def ai_text(meta, desc, full, extra):
         f"{meta['titel'].upper()}\n\n"
         "Sådan bruger du teksten: Sæt den ind som instruktioner i en agent i Microsoft 365 Copilot, "
         "en custom GPT eller et projekt i ChatGPT, eller en Gem i Gemini. Du kan også uploade filen som viden "
-        "eller indsætte teksten først i en chat og skrive din opgave under.\n\n"
+        "eller indsætte teksten først i en chat og skrive din opgave under. Skriv opgaven med mål, kontekst, "
+        "kilde og forventninger: hvad du vil have, hvorfor og til hvem, hvilket materiale der skal bruges, og "
+        "længde, form og tone. Værktøjet husker ikke tidligere samtaler, og ikke alle versioner kan se dine filer "
+        "og mails, så indsæt eller henvis til materialet hver gang.\n\n"
         f"Hvad den gør, og hvornår den bruges: {neutral(desc)}\n\n" + "-" * 40 + "\n\n"
     )
     txt = head + body + "\n"

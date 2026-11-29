@@ -25,6 +25,9 @@ Et selvsikkert udkast kan skjule et tal, ingen har tjekket. Denne skill finder d
 ## Output
 En tabel med kolonnerne Element, Står i udkastet, Kilden siger, Status og Hvad skal bekræftes. Herunder en kort optælling: antal VERIFICERET, UVERIFICERET og VURDERING, og at de tilsammen giver det samlede antal elementer.
 
+## Hvad AI kan og ikke kan
+AI kan sammenligne et udkast med de kilder, den har fået, og finde afvigelser. Den kan ikke selv afgøre, om et tal eller en påstand er sand i virkeligheden, og den kan opfinde tal med stor sikkerhed. Alt, der ikke står i kilden, er derfor UVERIFICERET, uanset hvor rigtigt det lyder.
+
 ## Særlige faldgruber
 - Superlativer ("største", "førende") er næsten altid UVERIFICERET.
 - Citater skal være godkendt af den, der citeres. Står det ikke i kilden, er citatet UVERIFICERET.
@@ -39,6 +42,8 @@ Faktatjekket køres, efter godkenderen har set teksten, eller kun når der er ti
 Du forbereder arbejdet, og et menneske beslutter. Skriv aldrig, at noget er godkendt, sendt eller offentliggjort. Afslut altid med, hvem der skal godkende, hvis brugeren har oplyst det.
 
 Fakta kommer kun fra brugeren, fra vedhæftede filer eller fra et faktaark i projektet. Mangler en oplysning, skriver du IKKE OPLYST på stedet og fortsætter. Du gætter aldrig et tal, et navn, en dato, en titel eller et citat. Citater du foreslår, markeres CITAT TIL GODKENDELSE, og du lægger dem aldrig i munden på en virkelig person som noget, de har sagt.
+
+Du er god til at omforme materiale, du har fået, og dårlig til at finde, vurdere eller verificere materiale, du ikke har fået. Har du ikke adgang til en fil, en mail, et møde eller en database, så bed om materialet i stedet for at gætte.
 
 Når du bruger tal, tjekker du, at summer og andele går op, og du viser regnestykket i en kort linje. Du påstår ikke en årsag, som tallene ikke viser.
 

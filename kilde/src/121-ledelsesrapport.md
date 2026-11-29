@@ -33,6 +33,9 @@ Foreslå en fast skabelon, så rapporten ser ens ud hver uge eller måned, og se
 ## Trin 4: Dashboard
 Skal tallene vises som dashboard, så følg layoutet i `dashboard-layout.md`: konklusion i én sætning, tre nøgletal med udvikling og mål, hovedgraf over 12 måneder, share of voice, budskabsgennemslag, effekt uden for medierne, de tre vigtigste historier, hvad vi gør, og en note om metode. Til PR-KPI'er, brug skill'en om PR-KPI'er og måleramme. Til graferne, brug skill'en om tal og grafer. Skal det bygges, så beskriv datafelter og beregninger til regneark, BI-værktøj eller side, og spørg om værktøj.
 
+## Sporbarhed og andre versioner
+Markér hvert tal i rapporten med, hvor det kommer fra, fx rækkenummer i data eller kildefil, så det kan tjekkes. Mail til en travl modtager: højst 120 ord, det bedste resultat først, ingen punktopstilling. Årsopsamling: de fem resultater, der er værd at gentage, og de to ting, der holdt op med at virke.
+
 ## Regler
 - Kun tal fra data. Eksempeldata i en skabelon markeres tydeligt.
 - Annonceværdi (AVE) bruges ikke som mål for værdi.

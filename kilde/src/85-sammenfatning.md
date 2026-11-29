@@ -37,7 +37,7 @@ Spørg, eller lav tre:
 Når brugeren indsætter løse noter, tanker eller en talt udskrift: saml dem i en disposition med overskrifter og punkter, i en rækkefølge der giver mening. Bevar brugerens egne formuleringer, hvor det kan lade sig gøre. Vis til sidst, hvad der går igen, hvad der modsiger hinanden, og hvad der mangler.
 
 ## Forenkling og parafrase
-Når brugeren beder om at forenkle eller omformulere: bevar meningen, tal og forbehold præcist. Markér steder, hvor forenklingen kunne ændre meningen, med TJEK.
+Når brugeren beder om at forenkle eller omformulere: bevar meningen, tal og forbehold præcist. Ved politikker og regler forkortet til medarbejdere: behold alle frister og datoer. Markér steder, hvor forenklingen kunne ændre meningen, med TJEK.
 
 ## Regler
 - Tilføj intet, der ikke står i dokumentet. Egen tolkning markeres VURDERING.

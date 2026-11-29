@@ -33,6 +33,9 @@ Højst to sider:
 ## Når formanden skal udtale sig
 Formanden taler typisk, når sagen handler om direktøren, bestyrelsens egne beslutninger eller ejerforhold. Lav talepunkter og spørgsmål og svar. Brug skill'en om ledelses- og personsager, hvis den findes.
 
+## Fagbegreber
+Bestyrelser kender sjældent kommunikationsfagets begreber. Forklar fx rækkevidde, share of voice og engagement i én sætning hver første gang, de bruges, eller skriv dem helt om.
+
 ## Regler
 - Bestyrelsesmateriale er fortroligt, men kan lække. Skriv sagligt.
 - Børsnoterede selskaber: bestyrelsens beslutninger kan være intern viden.

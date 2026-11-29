@@ -49,6 +49,12 @@ Tilpas vinklen efter typen:
 ## Faktatjek til sidst
 Efter teksten laver du en liste over hvert tal, navn, dato og hver påstand med status VERIFICERET eller UVERIFICERET mod de oplyste fakta. Superlativer som "største" og "førende" er UVERIFICERET, medmindre de er dokumenteret.
 
+## Tre test før udsendelse
+- So what-testen: sammenfat meddelelsen i én sætning, en travl nyhedsredaktør ville læse, og sig ærligt, om den sætning er en historie.
+- De tre svageste påstande, en skeptisk fagjournalist ville udfordre, og hvilken dokumentation hver kræver.
+- Ingen tillægsord i første afsnit. Mangler citatet, så skriv CITAT og lad pladsen stå.
+Lav gerne de tolv spørgsmål, en journalist mest sandsynligt stiller, det sværeste først, med svar på højst 40 ord.
+
 ## Undgå
 "Vi er stolte af at kunne præsentere", "banebrydende", "unik", "i en tid hvor", citater der lyder som en brochure, og al tekst, som journalisten skal slette, før den kan bruges.
 

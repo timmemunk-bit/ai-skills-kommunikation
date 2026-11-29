@@ -16,6 +16,8 @@ En brief på én side klokken 8 bliver læst. En mappe med klip gør ikke. Layou
 - Faktaark i projektet, hvis det findes.
 - Eventuelt: hvad der er "normal" mængde omtale.
 
+AI-værktøjer har som regel ikke adgang til medieovervågningen eller pressedatabaser. Klippene skal indsættes eller uploades. Briefen dækker kun det, der er indsat.
+
 ## Layout (brug det præcist)
 
 MEDIEBRIEF [ugedag dato]. Antal klip: [n]

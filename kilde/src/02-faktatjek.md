@@ -29,6 +29,9 @@ Et selvsikkert udkast kan skjule et tal, ingen har tjekket. Denne skill finder d
 ## Output
 En tabel med kolonnerne Element, Står i udkastet, Kilden siger, Status og Hvad skal bekræftes. Herunder en kort optælling: antal VERIFICERET, UVERIFICERET og VURDERING, og at de tilsammen giver det samlede antal elementer.
 
+## Hvad AI kan og ikke kan
+AI kan sammenligne et udkast med de kilder, den har fået, og finde afvigelser. Den kan ikke selv afgøre, om et tal eller en påstand er sand i virkeligheden, og den kan opfinde tal med stor sikkerhed. Alt, der ikke står i kilden, er derfor UVERIFICERET, uanset hvor rigtigt det lyder.
+
 ## Særlige faldgruber
 - Superlativer ("største", "førende") er næsten altid UVERIFICERET.
 - Citater skal være godkendt af den, der citeres. Står det ikke i kilden, er citatet UVERIFICERET.
