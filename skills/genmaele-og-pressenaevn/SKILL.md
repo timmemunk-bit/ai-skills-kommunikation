@@ -15,6 +15,8 @@ Bed om artiklen eller indslaget, dato for offentliggørelse, medie, og præcis h
 - Er oplysningen egnet til at påføre organisationen eller personen skade af betydning?
 - Dato for offentliggørelse og antal dage siden.
 
+Ofte kan en fejl rettes med en venlig mail til journalisten, før de formelle veje er nødvendige. Brug skill'en om rettelser i medierne og spredning af fejl.
+
 ## De tre veje
 
 1. Henvendelse om rettelse (berigtigelse). Uformel, venlig mail til journalisten eller redaktionen med den korrekte oplysning og dokumentation. Passer til mindre fejl. Mediet bestemmer selv, om og hvordan der rettes.
