@@ -19,8 +19,8 @@ Fordel på områder: personale, bureauer og freelancere, produktion (video, foto
 ## Trin 3: Ressourcer
 Timer pr. opgavetype og person pr. måned. Hvor er der overbooking, og hvad skal købes eksternt eller udskydes?
 
-## Trin 4: Oplæg til budgetforhandlingen
-Én side: hvad budgettet giver i forhold til organisationens mål, tre scenarier (uændret, minus 10 procent, plus 10 procent) og hvad der konkret falder bort eller kommer til i hvert, og risikoen ved at skære. Til tallene, brug skill'en om tal og grafer.
+## Trin 4: Videre
+Til oplægget til budgetforhandlingen, brug skill'en om budgetoplæg. Til prioritering ved et lavere budget, brug skill'en om skær, beskyt og invester. Til den løbende opfølgning, brug skill'en om budgetopfølgning.
 
 ## Regler
 - Brug kun tal, brugeren giver. Mangler et beløb, så skriv IKKE OPLYST. Gæt aldrig på priser.
