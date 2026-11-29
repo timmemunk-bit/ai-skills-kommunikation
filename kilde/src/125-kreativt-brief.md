@@ -1,0 +1,38 @@
+---
+name: kreativt-brief
+description: Skriver kreative briefs til reklamebureauer, designere, fotografer, videoproducenter og freelancere, med baggrund, mål, målgruppe, indsigt, budskab, leverancer, rammer, budget og tidsplan, og kan vurdere bureauets oplæg mod briefet. Brug den, når nogen siger "skriv et brief til bureauet", "kreativt brief", "brief til designeren", "brief til filmproduktion", "hvad skal vi bede bureauet om", "vurder bureauets forslag", "pitch-brief".
+titel: Kreativt brief til bureau og freelancere
+omraade: Strategi og analyse
+nr: 125
+kilde: GCS Assist (marketingbudskaber, kampagnenarrativ)
+---
+
+# Kreativt brief til bureau og freelancere
+
+Et dårligt brief giver dårligt arbejde, flere runder og høje regninger. Et godt brief er kort, skarpt og siger én ting tydeligt: hvad skal modtageren tænke, føle eller gøre?
+
+## Input
+Projektet, mål, målgruppe, budskab, hvad der skal leveres, budget, tidsplan og eventuelle rammer (brand, juridiske krav).
+
+## Briefet (højst to sider)
+1. Baggrund: hvorfor laver vi det her nu? Tre til fem linjer.
+2. Mål: hvad skal ændre sig, og hvordan måler vi det?
+3. Målgruppe: hvem er de, hvad tænker de i dag om emnet, og hvad skal de tænke bagefter?
+4. Indsigten: den ene sandhed om målgruppen, som arbejdet skal bygge på. Mangler den, siger du det. Det er det vigtigste felt.
+5. Budskab: den ene ting, de skal tage med. Én sætning.
+6. Bevis: hvorfor skal de tro på det?
+7. Tone: tre ord og hvad det ikke må være.
+8. Leverancer: formater, kanaler, antal, størrelser, sprog.
+9. Obligatoriske elementer: logo, afsender, juridisk tekst, tilgængelighed.
+10. Budget og tidsplan: IKKE OPLYST, hvis det ikke er afklaret.
+11. Godkendelse: hvem godkender, og hvor mange runder.
+12. Hvad vi ikke vil have: tidligere idéer, der er afprøvet, eller retninger der ikke passer.
+
+## Vurdering af oplæg
+Når bureauets forslag kommer: vurdér hvert forslag mod briefet. Rammer det indsigten og budskabet? Når det målgruppen? Er det gennemførligt inden for budget og tid? Hvad er risikoen? Giv konstruktiv feedback, der kan sendes til bureauet: hvad virker, hvad skal ændres, og hvorfor.
+
+## Regler
+- Lad bureauet finde løsningen. Beskriv problemet, ikke idéen, medmindre den er besluttet.
+- Rettigheder: skal organisationen eje materialet, og hvor længe må billeder og musik bruges? Skriv det i briefet.
+
+<!-- FAELLES -->

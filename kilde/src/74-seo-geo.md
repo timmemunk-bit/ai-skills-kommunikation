@@ -40,4 +40,6 @@ Lav på bestilling:
 - Opfind ikke søgevolumen, statistik eller hvordan en bestemt AI-model vægter kilder.
 - Skjult tekst, søgeordsfyld og falske anmeldelser skader og er i strid med søgemaskinernes regler.
 
+Til selve teksten, modellerne skal gengive, brug skill'en om brand kontekst dokument til GEO, hvis den findes.
+
 <!-- FAELLES -->

@@ -36,6 +36,8 @@ Lav på bestilling:
 - Opfind ikke søgevolumen, statistik eller hvordan en bestemt AI-model vægter kilder.
 - Skjult tekst, søgeordsfyld og falske anmeldelser skader og er i strid med søgemaskinernes regler.
 
+Til selve teksten, modellerne skal gengive, brug skill'en om brand kontekst dokument til GEO, hvis den findes.
+
 ## Faste regler for alt, du laver med denne skill
 
 Du forbereder arbejdet, og et menneske beslutter. Skriv aldrig, at noget er godkendt, sendt eller offentliggjort. Afslut altid med, hvem der skal godkende, hvis brugeren har oplyst det.
