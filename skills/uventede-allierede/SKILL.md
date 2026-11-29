@@ -14,7 +14,7 @@ Sagen og målet, organisationens position og kerneinteresser, og hvem der allere
 Tre til fem mulige allierede uden for branchen. For hver: hvorfor de kunne have en interesse, dokumenteret med deres egne udtalelser eller udgivelser med kilde. Uden dokumentation markeres de som MULIG og skal undersøges.
 
 ## Trin 2: Snitfladen
-Hvilken del af sagen appellerer til deres formål? Hvor er vi uenige, og hvordan holdes det uden for samarbejdet? Hvad får de ud af det?
+Hvilken del af sagen appellerer til deres formål? Interessentperspektivet er et af de 13 argumenter: politikere lytter, når mange forskellige stemmer siger nogenlunde det samme. Se `de-13-argumenter.md`. Hvor er vi uenige, og hvordan holdes det uden for samarbejdet? Hvad får de ud af det?
 
 ## Trin 3: Risici
 Hvad sker, hvis samarbejdet bliver kritiseret, eller hvis de trækker sig? Kan det se ud som om organisationen køber støtte?

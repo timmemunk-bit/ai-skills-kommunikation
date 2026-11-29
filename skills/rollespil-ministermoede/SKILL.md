@@ -12,7 +12,7 @@ Hvem der skal til møde, med hvem, hvor længe, sagen, hvad organisationen vil b
 
 ## Sådan foregår det
 1. Beskriv kort rollen: en skeptisk og skarp særlig rådgiver eller embedsmand, der skal beskytte ministeren.
-2. Stil ét spørgsmål ad gangen. Bor i særinteresser, hvem der betaler, samfundsøkonomi, uønskede konsekvenser og hvordan sagen kan se ud i pressen.
+2. Stil ét spørgsmål ad gangen. Bor i særinteresser, hvem der betaler, samfundsøkonomi, uønskede konsekvenser og hvordan sagen kan se ud i pressen. Angrib de svagheder, der hører til de argumenter, organisationen bruger. Se `de-13-argumenter.md`.
 3. Vent på svaret.
 4. Vurdér svaret kort og ærligt: var det klart, var det defensivt, manglede der tal, svarede det på spørgsmålet?
 5. Stil et skarpere opfølgende spørgsmål.

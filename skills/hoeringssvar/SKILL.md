@@ -33,6 +33,9 @@ Højst to sider. En én-sides udgave til politikere og deres rådgivere.
 ## Henvendelse til politiker eller udvalg
 Kort mail eller brev: hvem I er, hvad sagen er, hvad I beder om (møde, ændringsforslag, spørgsmål til ministeren), og hvorfor det er relevant for netop denne politiker. Henvendelser til Folketingets udvalg bliver typisk offentlige. Skriv det til brugeren.
 
+## Argumenterne
+Vælg ét hovedargument og to til tre sekundære blandt de 13 i `de-13-argumenter.md`, med dokumentation til hvert. Til embedsværket vejer implementering, effektivitet og det juridiske tungest. Pak dem ind i et samfundshensyn, ikke kun organisationens egen interesse. Brug skill'en om argumentstrategi til at vælge.
+
 ## Regler
 - Tjek fristen og skriv den øverst. Mangler den, skrives IKKE OPLYST.
 - Henvis kun til bestemmelser, der står i materialet. Opfind aldrig paragraffer eller lovnumre.

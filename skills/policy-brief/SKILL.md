@@ -19,6 +19,9 @@ Mærkesagen eller forslaget, dokumentation og tal, hvilket ministerium eller hvi
 6. Tre næste skridt, ministeriet kan tage, gerne uden lovændring.
 7. Kontakt og bilag.
 
+## Argumenterne
+Embedsværket lytter især til implementeringsvinklen, effektivitetsargumentet og det juridiske perspektiv. Byg briefet på dem, med et samfundshensyn som ramme. Se `de-13-argumenter.md`.
+
 ## Tone
 Afmålt, saglig og teknisk præcis. Ingen superlativer, ingen følelsesladet retorik, ingen angreb på andre.
 

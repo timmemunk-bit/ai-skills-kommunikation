@@ -15,7 +15,7 @@ Der kommer flere høringer, end nogen organisation kan svare på. Screeningen af
 Lovforslaget, høringsbrevet eller EU-teksten, organisationens branche og forretning, og eventuelt tidligere positioner.
 
 ## Trin 1: Resume på fem linjer
-Formålet, hvem der står bag, hvad der ændres, og hvem der rammes.
+Formålet, hvem der står bag, hvad der ændres, og hvem der rammes. Notér hvilke af de 13 argumenter i `de-13-argumenter.md` lovforslagets egen begrundelse bygger på. Det er dem, et høringssvar skal forholde sig til.
 
 ## Trin 2: De tre mest kritiske bestemmelser
 For hver: paragraf og side, hvad den betyder i praksis for organisationen eller medlemmerne (drift, omkostninger, administrative byrder, forretningsmodel), og hvor sikker vurderingen er.

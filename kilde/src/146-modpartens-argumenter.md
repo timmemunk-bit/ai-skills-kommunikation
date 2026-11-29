@@ -4,7 +4,7 @@ description: Dekonstruerer en modparts høringssvar, positionspapir, udspil elle
 titel: Analyse af modpartens argumenter
 omraade: Public affairs
 nr: 146
-kilde: Promptsamling til public affairs (10 prompts), udbygget, Lock og Davidson, Argumentation strategies in lobbying (Journal of Communication Management, 2024)
+kilde: Promptsamling til public affairs, Lobbyismens DNA (CRC, 2024), Raknes og Ihlen (JCOM, 2025), Lock og Davidson (JCOM, 2024)
 ---
 
 # Analyse af modpartens argumenter
@@ -15,13 +15,13 @@ En modparts høringssvar er et kort over, hvordan de vil vinde sagen. Ved at se,
 Modpartens tekst (høringssvar, positionspapir, debatindlæg, udspil), organisationens egen position, og hvem modtageren er (embedsværk, ordførere, presse).
 
 ## Trin 1: Argumenterne
-Tabel med hvert bærende argument: type, præcist citat som dokumentation, og hvor tungt det vejer i teksten. Typer kan fx være fordele for samfundet, omkostninger og byrder, krise eller risiko ved passivitet, implementering og administration, ekspertkonsensus og forskning, retfærdighed og fordeling, og internationale sammenligninger. Bruger brugeren en bestemt typologi, fx Lock og Davidsons typologi over argumentationsstrategier i lobbyisme, så brug den.
+Tabel med hvert bærende argument: hvilket af de 13 argumenter i `de-13-argumenter.md` det er, præcist citat som dokumentation, og om det er hovedargument eller sekundært. Notér også, hvilke samfundshensyn modparten pakker sagen ind i, fx arbejdspladser, statens indtægter, miljø eller omkostninger. Et argument kan passe på flere typer. Sig det.
 
 ## Trin 2: Sårbarheder
-For hvert argument: er dokumentationen tynd, ensidig, gammel eller en antagelse? Er der modsigelser? Hvad udelader de? Hvilke interesser står bag?
+For hvert argument: brug svaghederne for den type i `de-13-argumenter.md`. Er dokumentationen tynd, ensidig, gammel eller en antagelse? Er der modsigelser? Hvad udelader de? Hvilke interesser står bag?
 
 ## Trin 3: Modtræk
-Tre konkrete modargumenter med dokumentation fra organisationens eget materiale, og hvordan de bedst fremføres over for embedsværket: sagligt og med tal. Hvor er modparten faktisk enig med os, og kan det bruges?
+Tre konkrete modargumenter med dokumentation fra organisationens eget materiale, gerne ved at vende modpartens argument (fx fordele mod uforudsete konsekvenser, krise mod forhastede beslutninger), og hvordan de bedst fremføres over for embedsværket: sagligt og med tal. Hvor er modparten faktisk enig med os, og kan det bruges?
 
 ## Output
 Tabellen, sårbarhedsanalysen og modargumenterne. Til eget høringssvar, brug skill'en om høringssvar og politiknotat.

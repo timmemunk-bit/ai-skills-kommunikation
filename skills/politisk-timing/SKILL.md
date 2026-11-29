@@ -20,7 +20,7 @@ Hvordan problemet formuleres, så det handler om samfundet og ikke kun om organi
 Kalender med de kommende begivenheder, der kan bruges: finanslov og forhandlinger, lovprogram, kommuneaftaler, EU-møder, rapporter fra kommissioner og råd, høringer, valg. For hver: hvad der skal være klar, og hvornår.
 
 ## Trin 4: Plan
-Anbefalet tidspunkt for lancering, rækkefølge (embedsværk, ordførere, presse, allierede) og hvad der gøres, hvis vinduet lukker. Brug skillsene om policy brief, ordførerkortlægning og ekspertkommentar til dagens nyheder.
+Vælg argumenter efter fasen: i den tidlige fase krise og etik, i udviklingsfasen implementering og effektivitet, i beslutningsfasen folkelig opbakning og ekspertkonsensus. Se `de-13-argumenter.md`. Anbefalet tidspunkt for lancering, rækkefølge (embedsværk, ordførere, presse, allierede) og hvad der gøres, hvis vinduet lukker. Brug skillsene om policy brief, ordførerkortlægning og ekspertkommentar til dagens nyheder.
 
 ## Regler
 - Aktuelle forhold og datoer kun med kilde. Uden kilde: IKKE OPLYST.

@@ -17,7 +17,7 @@ For hver ordfører eller hvert parti: holdning (støtter, imod, midt, ukendt), d
 Partier og ordførere på midten, hvad der kunne flytte dem, og hvad de har brug for at kunne forklare over for deres vælgere.
 
 ## Trin 3: Talepunkter
-Ét skræddersyet talepunkt pr. prioriteret parti eller ordfører, koblet til deres eget anker og med organisationens dokumentation. Samme fakta til alle, forskellig vinkel.
+Ét skræddersyet talepunkt pr. prioriteret parti eller ordfører, koblet til deres eget anker og med organisationens dokumentation. Samme fakta til alle, forskellig vinkel. Politikere reagerer især på folkelig opbakning og værdier. I et flerpartisystem skal flere partier overbevises: vis, hvordan forslaget indfrier flere samfundshensyn på én gang, så hvert parti kan se sit eget. Se `de-13-argumenter.md`.
 
 ## Trin 4: Plan
 Rækkefølge for møder og henvendelser, mulige alliancer med andre aktører, og hvem i organisationen tager hvilke kontakter. Brug skillsene om møde med politikere og uventede allierede.
