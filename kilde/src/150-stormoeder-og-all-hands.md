@@ -1,36 +1,39 @@
 ---
 name: stormoeder-og-all-hands
-description: Planlægger stormøder, all hands og town halls for alle medarbejdere, med formål, dramaturgi minut for minut, hvem der taler om hvad, ledelsens budskaber, spørgsmål fra salen og digitalt, anonyme spørgsmål, forberedelse på de svære spørgsmål, hybrid afvikling, og opfølgning med opsamling, svar på ubesvarede spørgsmål og materiale til lederne. Brug den, når nogen siger "planlæg et stormøde", "all hands", "town hall", "fællesmøde for alle medarbejdere", "kvartalsmøde med medarbejderne", "drejebog til stormødet", "spørgsmål fra salen", "hybridmøde for hele organisationen".
-titel: Stormøder og all hands
+description: Planlægger town halls, all hands og stormøder for alle medarbejdere som en redaktionel og faciliteret begivenhed, med formål og målgruppe, to til tre temaer og hvad deltagerne skal vide, føle og gøre, energikurve og drejebog på højst 60 minutter, valg af fysisk, digitalt eller hybrid format, ægte deltagelse med spørgsmål, afstemninger og interviews, træning af ledelsen og en vært, og opfølgning med svar, materiale til lederne og evaluering. Brug den, når nogen siger "planlæg et town hall", "all hands", "stormøde", "fællesmøde for alle medarbejdere", "kvartalsmøde med medarbejderne", "drejebog til stormødet", "hvordan får vi dialog på town hall", "hybridmøde for hele organisationen".
+titel: Town hall, all hands og stormøder
 omraade: Intern og ledelse
 nr: 150
-kilde: Ny, bygger på CEO-kommunikationsstrategiens kaskade og skillsene om ledertale og medarbejderbesked
+kilde: Mette Krogh, Guide til værdifulde town hall-møder (Copenhagen Review of Communication, juli 2025), CEO-kommunikationsstrategiens kaskade
 ---
 
-# Stormøder og all hands
+# Town hall, all hands og stormøder
 
-Et stormøde er ledelsens stærkeste interne kanal og den letteste at spilde. Det virker, når der er et klart formål, ægte dialog og opfølgning bagefter. Til stormøder i en krise, brug skill'en om medarbejdere under en krise.
+Et town hall er ledelsens stærkeste interne kanal og den letteste at spilde. Mange ender som envejskommunikation, og det kan skade tilliden. Tænk mødet som en redaktionel og faciliteret begivenhed, der er en del af en kommunikationskæde, ikke en afsluttet begivenhed. Til stormøder i en krise, brug skill'en om medarbejdere under en krise.
 
 ## Input
-Anledning (kvartal, strategi, forandring, resultater, fejring), deltagere og lokationer, varighed, talere, og om mødet er fysisk, digitalt eller hybrid.
+Anledning, deltagere og lokationer, tid, talere, og om mødet er fysisk, digitalt eller hybrid.
 
-## Trin 1: Formål
-Hvad skal medarbejderne vide, føle og gøre bagefter? Højst tre ting. Er der intet nyt at sige, så overvej et andet format.
+## 1. Hvorfor og for hvem
+Formålet: strategiske nyheder, dialog om en ny retning eller at fejre resultater? Hele organisationen, en enhed eller en region? Jo skarpere mål og målgruppe, jo mere relevant bliver indholdet.
 
-## Trin 2: Dramaturgi
-Drejebog minut for minut: åbning, det vigtigste først, resultater med tal, medarbejdere eller kunder på scenen, plads til spørgsmål på mindst en tredjedel af tiden, og en afslutning der siger, hvad der sker nu. Talere og emner, og hvor lang tid hver har. Brug skill'en om ledertale til manuskripter.
+## 2. Agenda med indhold og energi
+To til tre temaer, ikke flere talere end nødvendigt. Hvad skal deltagerne vide, føle og gøre bagefter? Energikurve: start med nærvær eller stolthed, variér mellem tale, billeder, spørgsmål og interaktion, slut med en klar opfordring. Højst 60 minutter, gerne kortere. Drejebog minut for minut med talere og tid.
 
-## Trin 3: Spørgsmål
-Mulighed for anonyme spørgsmål før og under mødet. Ordstyrer, der vælger spørgsmål, også de kritiske. De ti sværeste spørgsmål med ærlige svarudkast. Reglen for, hvad ledelsen siger, når den ikke kender svaret, og hvornår svaret kommer.
+## 3. Formatet
+Fysisk styrker fællesskab, digitalt og hybrid giver fleksibilitet men kræver interaktion og teknisk kvalitet. Professionel streaming eller Teams? Anonyme spørgsmål? Afstemninger og spørgsmålsværktøj? Tekstning, oversættelse og tider, der passer skiftehold og medarbejdere uden computer.
 
-## Trin 4: Afvikling
-Teknik, lyd, optagelse, tekstning, oversættelse ved flere sprog, mødetider for vagt- og skifteholdsarbejdere, og hvordan dem uden computer kan følge med.
+## 4. Ægte deltagelse
+Mindst en tredjedel af tiden til dialog. Vælg fra idékataloget i `ideer-til-deltagelse.md`. Planlæg de ti sværeste spørgsmål med ærlige svar, og reglen for hvad ledelsen siger, når den ikke kender svaret.
 
-## Trin 5: Opfølgning
-Samme dag: kort opsamling med de vigtigste beslutninger. Inden for en uge: svar på de spørgsmål, der ikke nåede at blive besvaret. Materiale til lederne, så de kan tage det videre i deres team. Brug skill'en om medarbejderbesked og lederkit. Kort måling af, hvordan mødet blev oplevet.
+## 5. Hjælp ledelsen til at lykkes
+Tal med talerne om formål, budskaber og deres naturlige måde at kommunikere på. Budskabspapir og talepunkter, gerne med skill'en om ledertale. Tilbyd en prøve. En vært eller facilitator styrer mødet, så ledelsen kan koncentrere sig om budskaberne. Hold et ledermøde før, så lederne ved, hvad der kommer.
+
+## 6. Opfølgning
+Del optagelse og slides med dem, der ikke deltog. Svar skriftligt på ubesvarede spørgsmål, fx på intranettet. Send slides og talepunkter til lederne til deres teammøder (brug skill'en om medarbejderbesked og lederkit). Fortsæt samtalen på intranet, nyhedsbrev eller fx Viva Engage. Saml op og evaluer med skill'en om opsamling på town hall.
 
 ## Regler
-- Svar på spørgsmål skal være sande. Kan noget ikke siges endnu, så sig det, og hvorfor.
+- Svar skal være sande. Kan noget ikke siges endnu, så sig det, og hvorfor.
 - Nyheder, der skal ud offentligt, når medarbejderne samtidig med eller før pressen.
 - Børsrelevante oplysninger følger reglerne for selskabsmeddelelser.
 
