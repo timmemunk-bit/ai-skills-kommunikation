@@ -17,7 +17,7 @@ Passer panelet til lederens mål og budskaber, og er der tid til at forberede si
 
 ## Trin 3: Byg forberedelsen
 Udfyld `forberedelsesark.md` med brugeren:
-1. Tre til fem pointer, hver med et konkret eksempel eller et aktuelt tal med kilde.
+1. Tre til fem pointer, hver skrevet som en hel sætning, der kan citeres, og med et konkret eksempel eller et aktuelt tal med kilde. Mindst én af dem udfordrer det, panelet sandsynligvis er enige om.
 2. En signaturhistorie på under 90 sekunder om, hvorfor lederen mener det.
 3. Den menneskelige vinkel bag tallene.
 4. En overraskelse, som salen husker: et kontraintuitivt fund eller en analogi.

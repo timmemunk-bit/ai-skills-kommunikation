@@ -4,7 +4,7 @@ description: Vurderer en indkommet pressehenvendelse på få minutter, med hast 
 titel: Triage af pressehenvendelse og holdesvar
 omraade: Presse og medier
 nr: 13
-kilde: Fem presseprompts om triage, holdesvar, udtalelse, talspersonsbrief og intern koordinering (henvisninger til prompt-architects.com og theailibrary.co), tilpasset danske forhold
+kilde: Fem presseprompts om triage, holdesvar, udtalelse, talspersonsbrief og intern koordinering, Jestor, How to handle press and communication requests, Washington State Department of Health, skabelon til første svar på mediehenvendelser i en nødsituation, tilpasset danske forhold
 ---
 
 # Triage af pressehenvendelse og holdesvar
@@ -20,7 +20,8 @@ Lav en kort tabel:
 - Medie, journalist, kanal og deadline. Er deadline urealistisk, så noter det.
 - Emne og hvad historien sandsynligvis handler om. Markér det som en vurdering, ikke et faktum.
 - Hast: LAV (rutine, faktaspørgsmål), MELLEM (kritisk vinkel, flere medier kan følge), HØJ og KRISE (sikkerhed, ulykke, lovbrud, persondata, ledelsens ansvar, børsrelevant viden, verserende sag).
-- Hvem i organisationen ejer sagen fagligt.
+- Hvem i organisationen ejer sagen fagligt, og hvilken vej emnet skal: godkendt materiale (faktuelle oplysninger), kommunikationsansvarlig (produkt og ydelse), ledelsen (økonomi og forretning), jura (tvister og verserende sager) eller kriseplanen.
+- Findes der en godkendt position, der kan bruges med det samme?
 - Kendte risici: præmisser i spørgsmålene, der kan være forkerte, og hvad der ikke må siges (persondata, tavshedspligt, intern viden efter markedsmisbrugsforordningen, verserende sager).
 
 ## Trin 2: Anbefaling
@@ -33,7 +34,7 @@ Vælg én og begrund den i to sætninger:
 Skriv de tre vigtigste spørgsmål, der skal afklares internt, fx om præmissen er korrekt, hvad vi kan dokumentere, og hvem der skal godkende. Brug skill'en om faktaindhentning og godkendelse til at sende dem til fagfolkene.
 
 ## Trin 4: Holdesvar
-Skriv et holdesvar efter `holdesvar.md`, når svaret ikke kan nå ud med det samme:
+Skriv et holdesvar efter `holdesvar.md`, når svaret ikke kan nå ud med det samme. Skabelonen har også replikker til telefonen og en første udmelding foran pressen ved en alvorlig hændelse. Giv aldrig efter for pres om at bekræfte noget, før fagfolk og den, der godkender, har bekræftet det.
 - Tak for henvendelsen, gentag emnet med journalistens egne ord og deadline.
 - Sig, hvornår journalisten hører fra os. Lov ikke et svar, et interview eller en bestemt talsperson, før det er afklaret.
 - Bekræft kun det, der er godkendt. Er intet godkendt, så bekræft intet om sagen.

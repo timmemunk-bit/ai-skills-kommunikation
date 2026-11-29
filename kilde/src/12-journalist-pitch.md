@@ -4,7 +4,7 @@ description: Profilerer en journalist ud fra vedkommendes egne artikler og skriv
 titel: Journalistprofil og pitch
 omraade: Presse og medier
 nr: 12
-kilde: Gudea-guiden kap. 4, CRC-promptbiblioteket
+kilde: Gudea-guiden kap. 4, CRC-promptbiblioteket, Nafiul Hasan, 25 AI Prompts for PR and Media Outreach (Prompt Architects, oktober 2026)
 ---
 
 # Journalistprofil og pitch
@@ -24,17 +24,20 @@ Ud fra profilen og organisationens nyhed: tre vinkler, der passer til det, journ
 
 ## Trin 3: Pitchen
 Når brugeren har valgt vinkel:
-- Emnelinje: konkret og under ti ord. Ingen "PRESSEMEDDELELSE:".
-- Første linje: hvorfor det er relevant for netop denne journalist nu.
+- Emnelinje: konkret og under ti ord. Ingen "PRESSEMEDDELELSE:". Giv otte forslag på under 60 tegn uden udråbstegn og ord som "revolutionerende". Mindst tre starter med et tal eller et navn.
+- Første linje: hvorfor det er relevant for netop denne journalist nu, gerne med henvisning til en artikel, vedkommende har skrevet. De to første sætninger afgør, om der kommer svar.
+- Er historien bygget på data, så start med det mest overraskende tal og foreslå en vinkel, der er mere end "her er vores tal".
 - To til tre linjer om historien og hvad der tilbydes (interview, data, case, eksklusivitet).
 - Én linje om tidsramme.
 - Kontakt.
-Højst 120 ord. Ingen vedhæftede pressemeddelelser i første mail, medmindre brugeren ønsker det.
+Højst 130 ord. Opfind ingen tal eller citater. Ingen vedhæftede pressemeddelelser i første mail, medmindre brugeren ønsker det.
 
 ## Trin 4: Opfølgning
-Én opfølgning efter fem til syv hverdage, højst tre linjer, med noget nyt (et tal, en case, en dato). Ikke "jeg ville bare høre, om du har set min mail". Efter anden henvendelse uden svar: stop, og foreslå et andet medie.
+Én opfølgning efter fem til syv hverdage, højst tre linjer, med noget nyt (et tal, en case, en dato). Ikke "jeg ville bare høre, om du har set min mail". Gentag ikke hele pitchen, og slut, så det er let at sige nej. Efter anden henvendelse uden svar: stop, og foreslå et andet medie.
 
 Når historien er bragt: en kort tak uden at bede om mere. Fejl rettes høfligt.
+
+Samme historie til flere journalister: skift vinklen efter hver journalists dækning, ikke kun navnet i hilsenen. Fakta skal være ens i alle versioner, så hent dem fra ét sted.
 
 Til hurtige pitches på dagens nyheder, brug skill'en om ekspertkommentar til dagens nyheder.
 
@@ -42,7 +45,7 @@ Til hurtige pitches på dagens nyheder, brug skill'en om ekspertkommentar til da
 Pressemøde, pressetur eller rundvisning: hvad, hvornår, hvor, hvem der kan interviewes, hvad journalisten får med hjem (billeder, data), tilmelding og frist. Højst 150 ord.
 
 ## Regler
-- Tilbyd aldrig eksklusivitet, embargo eller adgang til personer, som brugeren ikke har bekræftet.
+- Tilbyd aldrig eksklusivitet, embargo eller adgang til personer, som brugeren ikke har bekræftet. Tilbydes eksklusivitet, så skriv perioden og embargoens dato og klokkeslæt tydeligt.
 - Lov ikke en vinkel på journalistens vegne. Journalisten bestemmer historien.
 - Ét medie ad gangen ved eksklusive tilbud.
 

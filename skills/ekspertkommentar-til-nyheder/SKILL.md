@@ -23,7 +23,17 @@ Anbefal ja eller nej med begrundelse. Et menneske beslutter.
 Kort mail, højst 100 ord: emnelinje med nyheden og ekspertens vinkel, hvem eksperten er i én linje, to til tre ting eksperten kan forklare eller vurdere, hvornår eksperten kan stille op, og kontakt. Tilpas til mediets dækning. Brug skill'en om journalistprofil og pitch til at vælge modtagere.
 
 ## Trin 3: Ekspertens forberedelse
-Tre budskaber, de tre sværeste spørgsmål med svar, hvad eksperten ikke udtaler sig om, og ét citat på to til tre sætninger, som kan sendes til journalister, der kun skal bruge et citat. Markér citatet CITAT TIL GODKENDELSE.
+Tre budskaber, de tre sværeste spørgsmål med svar, hvad eksperten ikke udtaler sig om, og ét citat på to til tre sætninger, som kan sendes til journalister, der kun skal bruge et citat. Markér citatet CITAT TIL GODKENDELSE, og markér de dele, der skal tjekkes mod data, før det sendes.
+- Et citat skal lyde som en rigtig holdning, ikke som en gardering. "Det kommer an på" kan ikke citeres.
+- Bed brugeren vælge mellem tre citater med hver sin vinkel: støttende, skeptisk og nuanceret. Ikke den samme holdning skrevet om tre gange.
+- Spådomme skal være konkrete og kunne vise sig forkerte, med en sætning om hvorfor.
+- Svar på en konkurrent eller kritiker: afdæmpet, om substansen, uden at gå i forsvar eller affeje.
+
+## Når en journalist efterlyser kilder
+Journalister efterlyser ofte kilder på LinkedIn, X eller via kildetjenester. Brug kun en rigtig efterlysning, og opfind aldrig en.
+- Har eksperten reel viden om netop det, der spørges om? Er der flere efterlysninger, så ranger dem efter, hvor godt eksperten passer, ikke efter hvor let de er at svare på.
+- Svaret på 50 til 80 ord, med svaret i første sætning og ekspertens mest relevante kvalifikation i én linje. Ikke en lang biografi først.
+- Passer det ikke, så sig høfligt nej og foreslå, hvilken type kilde journalisten bør finde, uden at nævne en konkurrent.
 
 ## Trin 4: Efter
 Notér hvem der brugte eksperten. Send en kort tak, når omtalen er bragt, uden at bede om mere. Ret fejl høfligt.
