@@ -43,7 +43,7 @@ Skriv målet og budskabet i én sætning hver, og hvad publikum skal gøre eller
 - Kropssprog: nervøsitet, vrede og forsvar ses, også når svaret er rigtigt.
 
 ## Trin 6: I krisen
-Journalisterne spørger til seks ting: hvad der skete, hvem der har ansvaret, hvad det betyder for de berørte, hvad der gøres nu, om det kunne være undgået, og hvad der ændres. Forbered også "hvorfor først nu?" og rygter. Spekulér ikke i årsager eller tal, lov ikke noget om fremtiden for hurtigt, og indrøm ikke juridisk ansvar uden aftale med jura. Medfølelse er altid passende.
+Brug krisebriefet i `koereplan.md`. Afstem med politi, beredskab og andre myndigheder, så I siger det samme. Budskaberne: medfølelse med de berørte, anerkendelse af dem, der hjælper, og et løfte, I selv kan holde. Spekulér ikke, og indrøm ikke juridisk ansvar uden jura. Tal langsomt, og sig ærligt, hvad I ikke ved endnu.
 
 ## Trin 7: Bagefter
 Bliv til enkeltinterviews, og sig det under mødet. Send optagelse, billeder og materiale til dem, der ikke kom, og hav en kontaktperson klar til opfølgende spørgsmål. Ret fejl hurtigt. Hold en kort evaluering samme dag: kom budskaberne igennem, hvad blev ikke besvaret, og hvad gør vi bedre? Det er læring, ikke skyld.
@@ -124,6 +124,35 @@ Skabeloner, som hører til (findes i zip-filen): koereplan.md
 - Budskaber og Q&A godkendt af jura, HR og ledelse
 - Talerne har øvet de svære spørgsmål
 - Indskrivningsliste, navneskilte, vand
+
+## Krisebrief til talspersonen
+Afstemt med: intern krisestab, jura, ledelse og myndigheder (politi, beredskab, tilsyn): 
+Hvem udtaler sig om hvad, os eller myndighederne: 
+
+Fakta, kun bekræftede:
+- Hvad er der sket, hvor stort er det, og hvornår
+- Tidslinje
+- Følger for mennesker, miljø og drift
+- Hvad gøres lige nu, og af hvem
+- Næste skridt og næste opdatering
+- Det ved vi ikke endnu
+
+Tre budskaber:
+1. Medfølelse med dem, der er ramt, eller som føler sig ramt
+2. Anerkendelse af dem, der hjælper, fx medarbejdere, redningsfolk eller borgere, der greb ind
+3. Et løfte, vi selv har magt til at holde, fx en undersøgelse, en hotline eller en konkret indsats
+
+Svære spørgsmål med svar:
+- Hvad er årsagen?
+- Er der fare for sundhed eller miljø?
+- Hvem har ansvaret?
+- Får de ramte erstatning?
+- Hvad betyder det juridisk og over for myndighederne?
+- Hvorfor først nu?
+- Hvad siger I til rygtet om ...?
+- Kunne det være undgået, og hvad ændrer I?
+
+Fremførelse: tal langsomt, intet fagsprog, sig ærligt, hvad vi ikke ved endnu, og hvornår vi ved mere.
 
 ## Ordstyrerens sætninger
 - "Vi tager et spørgsmål ad gangen. Sig gerne navn og medie."

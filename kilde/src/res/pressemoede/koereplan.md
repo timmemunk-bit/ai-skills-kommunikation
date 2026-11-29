@@ -49,6 +49,35 @@
 - Talerne har øvet de svære spørgsmål
 - Indskrivningsliste, navneskilte, vand
 
+## Krisebrief til talspersonen
+Afstemt med: intern krisestab, jura, ledelse og myndigheder (politi, beredskab, tilsyn): 
+Hvem udtaler sig om hvad, os eller myndighederne: 
+
+Fakta, kun bekræftede:
+- Hvad er der sket, hvor stort er det, og hvornår
+- Tidslinje
+- Følger for mennesker, miljø og drift
+- Hvad gøres lige nu, og af hvem
+- Næste skridt og næste opdatering
+- Det ved vi ikke endnu
+
+Tre budskaber:
+1. Medfølelse med dem, der er ramt, eller som føler sig ramt
+2. Anerkendelse af dem, der hjælper, fx medarbejdere, redningsfolk eller borgere, der greb ind
+3. Et løfte, vi selv har magt til at holde, fx en undersøgelse, en hotline eller en konkret indsats
+
+Svære spørgsmål med svar:
+- Hvad er årsagen?
+- Er der fare for sundhed eller miljø?
+- Hvem har ansvaret?
+- Får de ramte erstatning?
+- Hvad betyder det juridisk og over for myndighederne?
+- Hvorfor først nu?
+- Hvad siger I til rygtet om ...?
+- Kunne det være undgået, og hvad ændrer I?
+
+Fremførelse: tal langsomt, intet fagsprog, sig ærligt, hvad vi ikke ved endnu, og hvornår vi ved mere.
+
 ## Ordstyrerens sætninger
 - "Vi tager et spørgsmål ad gangen. Sig gerne navn og medie."
 - "Det spørgsmål har vi svaret på. Lad os give ordet til en anden."

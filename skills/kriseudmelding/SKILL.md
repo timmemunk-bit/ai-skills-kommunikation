@@ -17,6 +17,7 @@ Krebs-metoden siger, at en kriseudmelding skal svare på fem ting. Brug dem som 
 Krav:
 - Klart dansk. Ingen indledende hilsen eller afsluttende hilsen.
 - Kan læses direkte af borgere og kunder og bruges af medier og samarbejdspartnere.
+- Tonen følger tre ting: medfølelse med de berørte, anerkendelse af dem, der hjælper, og kun løfter, organisationen selv har magt til at holde.
 - Mangler en oplysning, sættes IKKE OPLYST, og teksten skrives færdig alligevel.
 - Lav tre længder: hjemmeside (højst 200 ord), sociale medier (højst 60 ord), sms eller push (højst 160 tegn).
 - Gennemgå til sidst din egen udmelding: hvad kan misforstås, hvem er ikke tænkt med, hvad vil blive spurgt om bagefter.

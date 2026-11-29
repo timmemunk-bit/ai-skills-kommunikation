@@ -42,7 +42,7 @@ Skriv målet og budskabet i én sætning hver, og hvad publikum skal gøre eller
 - Kropssprog: nervøsitet, vrede og forsvar ses, også når svaret er rigtigt.
 
 ## Trin 6: I krisen
-Journalisterne spørger til seks ting: hvad der skete, hvem der har ansvaret, hvad det betyder for de berørte, hvad der gøres nu, om det kunne være undgået, og hvad der ændres. Forbered også "hvorfor først nu?" og rygter. Spekulér ikke i årsager eller tal, lov ikke noget om fremtiden for hurtigt, og indrøm ikke juridisk ansvar uden aftale med jura. Medfølelse er altid passende.
+Brug krisebriefet i `koereplan.md`. Afstem med politi, beredskab og andre myndigheder, så I siger det samme. Budskaberne: medfølelse med de berørte, anerkendelse af dem, der hjælper, og et løfte, I selv kan holde. Spekulér ikke, og indrøm ikke juridisk ansvar uden jura. Tal langsomt, og sig ærligt, hvad I ikke ved endnu.
 
 ## Trin 7: Bagefter
 Bliv til enkeltinterviews, og sig det under mødet. Send optagelse, billeder og materiale til dem, der ikke kom, og hav en kontaktperson klar til opfølgende spørgsmål. Ret fejl hurtigt. Hold en kort evaluering samme dag: kom budskaberne igennem, hvad blev ikke besvaret, og hvad gør vi bedre? Det er læring, ikke skyld.
