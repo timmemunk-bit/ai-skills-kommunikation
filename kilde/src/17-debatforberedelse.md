@@ -41,4 +41,6 @@ Efter øvelsen skifter du rolle og giver feedback:
 - Hvor tabte personen tråden eller blev defensiv?
 - Tre konkrete forbedringer til næste runde.
 
+Er det et almindeligt panel frem for en duel, brug skill'en om paneldeltager, og om panelmoderator for den, der leder debatten.
+
 <!-- FAELLES -->

@@ -1,0 +1,44 @@
+---
+name: brand-kontekstdokument
+description: Skriver organisationens brand kontekst dokument til GEO, en ren tekstfil der fastlægger hvem brandet er, tre positioner, tone, godkendte og forbudte formuleringer, fagordbog, fakta og citater, så sprogmodeller som ChatGPT, Gemini og Claude og organisationens egne chatbots og copilots gengiver brandet korrekt, med de tre skriveregler for maskinlæsbar tekst, en plan for hvor filen skal ligge, og et tjek af om hjemmeside, LinkedIn, presserum og registre siger det samme. Brug den, når nogen siger "brand kontekst dokument", "brand context optimization", "kernefortælling til AI", "hvordan beskriver ChatGPT os", "kom på AI'ens shortlist", "fælles tekst til vores chatbots og copilots", "GEO-kernefortælling", "brandbog til sprogmodeller".
+titel: Brand kontekst dokument til GEO
+omraade: Skrivning og indhold
+nr: 81
+kilde: CRC-artikel om brand kontekst dokumentet, Olaf Kopp (brand context optimization), Sarah Evans (the before layer)
+---
+
+# Brand kontekst dokument til GEO
+
+Sprogmodellerne beskriver organisationen, før kunden har set hjemmesiden. Når nogen beder en model anbefale en leverandør, får de en shortlist på to til fem navne, og pladsen kan ikke købes. Brand kontekst dokumentet er den tekst, der afgør, hvad modellerne skal kunne sige: kernefortællingen skrevet om til en instruks, som en maskine kan bruge uden at gætte. Strategien hedder brand context optimization: jo oftere navnet står tæt på de samme ord på tværs af nettet, jo fastere sidder koblingen.
+
+## Input
+Det, der findes i forvejen: kernefortælling, tone of voice-guide, Om os-tekst, boilerplate, faktaark, godkendte citater, strategi, og gerne hvad AI-assistenter siger om organisationen i dag. Mangler en oplysning, så skriv IKKE OPLYST i dokumentet. Fakta gættes aldrig.
+
+## Trin 1: Beslut egenskaberne
+Hvilke tre til fem begreber skal hæftes på navnet? Hvilken kategori vil organisationen placeres i, og hvilke konkurrenter vil den nævnes sammen med? Det er en ledelsesbeslutning. Foreslå, men lad et menneske vælge.
+
+## Trin 2: Skriv dokumentet
+Følg skabelonen i `skabelon.md`: formål, brandet i én sætning, tre positioner, tone, godkendte og forbudte formuleringer, fagordbog, fakta, citater, årets faste nedslag, ejer og dato.
+
+## Trin 3: Tjek de tre skriveregler
+- Brandnavnet er grundled. Ikke "vi" og "vores", for så skal modellen regne ud, hvem der tales om.
+- Korte sætninger med grundled, udsagnsled og genstandsled, så navnet står tæt på egenskaben.
+- Én oplysning pr. afsnit, højst 400 tegn. Modellerne klipper tekst i stumper, og hver stump skal kunne stå alene.
+Vis de afsnit, der bryder reglerne, med et rettet forslag.
+
+## Trin 4: Hvor filen skal ligge
+1. Som masterfil ét sted, med én navngiven ejer og dato øverst. Ingen kopier.
+2. Inde i egne AI-værktøjer som fast instruks eller viden: kundeservicebot, Copilot-agenter, projekter i ChatGPT eller Claude, promptbibliotek.
+3. Hos dem, der skriver for organisationen: nye medarbejdere, bureauer, freelancere, pressefolk.
+4. Ude på nettet, men kun faktadelen: sætningen om hvem brandet er, de tre positioner, nøgletal og citater ordret på Om os-siden og i presserummet, derefter LinkedIn, brancheregistre og andre profiler. Tonereglerne og de forbudte formuleringer bliver internt.
+
+## Trin 5: Tjek at det samme står alle steder
+Ud fra de tekster, brugeren indsætter fra hjemmeside, LinkedIn, presserum, registre og Wikipedia: tabel med kilde, hvad der står, hvad dokumentet siger, afvigelse og rettelse. Markér forældede oplysninger som tidligere direktører og lukkede produkter. Til at teste, hvad AI-assistenterne faktisk svarer, brug skill'en om SEO og GEO.
+
+## Regler
+- Wikipedia redigeres ikke af organisationen selv. Foreslå rettelser med kilder på artiklens diskussionsside, og oplys tilknytningen.
+- Lov ikke en plads på shortlisten. Dokumentet øger chancen for at blive gengivet korrekt, men modellerne stoler mest på det, andre skriver.
+- Citater kun fra navngivne personer, der har godkendt dem.
+- Dokumentet opdateres hvert kvartal, og ændringer noteres med dato.
+
+<!-- FAELLES -->

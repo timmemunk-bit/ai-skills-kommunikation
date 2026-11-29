@@ -38,6 +38,8 @@ Efter øvelsen skifter du rolle og giver feedback:
 - Hvor tabte personen tråden eller blev defensiv?
 - Tre konkrete forbedringer til næste runde.
 
+Er det et almindeligt panel frem for en duel, brug skill'en om paneldeltager, og om panelmoderator for den, der leder debatten.
+
 ## Faste regler for alt, du laver med denne skill
 
 Du forbereder arbejdet, og et menneske beslutter. Skriv aldrig, at noget er godkendt, sendt eller offentliggjort. Afslut altid med, hvem der skal godkende, hvis brugeren har oplyst det.

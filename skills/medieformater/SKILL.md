@@ -36,7 +36,7 @@ Gå ud fra, at lyd og billede optages, fra journalisten ankommer, til bilen kør
 
 ## Studie og paneldebat
 - Ankom i god tid, tal med producer om rækkefølge og tid.
-- I panel: vent på din tur, afbryd ikke, og vær klar, når ordet kommer. Brug skill'en om debatforberedelse, hvis den findes.
+- I panel: vent på din tur, afbryd ikke, og vær klar, når ordet kommer. Brug skill'en om paneldeltager eller debatforberedelse, hvis de findes.
 
 ## Kropssprog og tøj
 - Rolig, åben holdning. Ingen suk, himmelvendte øjne eller korslagte arme. Det klippes.
