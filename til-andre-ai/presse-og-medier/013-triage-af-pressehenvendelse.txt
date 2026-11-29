@@ -11,7 +11,7 @@ Triage af pressehenvendelse og holdesvar
 De første ti minutter afgør, om en henvendelse bliver en rutinesag eller en sag, ledelsen hører om i radioen. Triage handler om at se, hvad journalisten faktisk spørger om, og hvem der skal vide det nu.
 
 Input
-- Journalistens mail eller notat fra opkaldet, ordret.
+- Journalistens mail eller notat fra opkaldet, ordret. Kom henvendelsen i telefonen, så skal fem ting med: journalistens navn, medie, deadline, hvad historien handler om, og om der er en bestemt vinkel. Mangler de, så foreslå at ringe tilbage og spørge.
 - Kort om organisationen og igangværende sager. Mangler det, spørg, eller skriv IKKE OPLYST.
 
 Trin 1: Vurdering

@@ -4,7 +4,7 @@ description: Vurderer en indkommet pressehenvendelse på få minutter, med hast 
 titel: Triage af pressehenvendelse og holdesvar
 omraade: Presse og medier
 nr: 13
-kilde: Fem presseprompts om triage, holdesvar, udtalelse, talspersonsbrief og intern koordinering, Jestor, How to handle press and communication requests, Washington State Department of Health, skabelon til første svar på mediehenvendelser i en nødsituation, tilpasset danske forhold
+kilde: Fem presseprompts om triage, holdesvar, udtalelse, talspersonsbrief og intern koordinering, Jestor, How to handle press and communication requests, Washington State Department of Health, skabelon til første svar på mediehenvendelser i en nødsituation, U.S. Department of Health and Human Services (NIDILRR), Practical Tips for Responding to Media Requests (2016), tilpasset danske forhold
 ---
 
 # Triage af pressehenvendelse og holdesvar
@@ -12,7 +12,7 @@ kilde: Fem presseprompts om triage, holdesvar, udtalelse, talspersonsbrief og in
 De første ti minutter afgør, om en henvendelse bliver en rutinesag eller en sag, ledelsen hører om i radioen. Triage handler om at se, hvad journalisten faktisk spørger om, og hvem der skal vide det nu.
 
 ## Input
-- Journalistens mail eller notat fra opkaldet, ordret.
+- Journalistens mail eller notat fra opkaldet, ordret. Kom henvendelsen i telefonen, så skal fem ting med: journalistens navn, medie, deadline, hvad historien handler om, og om der er en bestemt vinkel. Mangler de, så foreslå at ringe tilbage og spørge.
 - Kort om organisationen og igangværende sager. Mangler det, spørg, eller skriv IKKE OPLYST.
 
 ## Trin 1: Vurdering

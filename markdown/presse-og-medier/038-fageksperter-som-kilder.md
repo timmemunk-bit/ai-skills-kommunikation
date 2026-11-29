@@ -14,13 +14,18 @@ Hvilke eksperter, deres fagområder, hvilke medier og emner der er relevante, og
 ## Del 1: Huskeregler til eksperten
 Lav en side til eksperten med:
 - Svartid. Journalister har deadline samme dag. Svar inden for få timer, også hvis svaret er nej, så de kan finde en anden.
+- Kend reglerne. Hvem må udtale sig, og skal interviews aftales med kommunikationsafdelingen? Fortæl dem, når en journalist henvender sig, og igen når du har talt med en, så de kan følge omtalen og sende journalisten mere materiale.
+- Spørg ind, før du svarer: journalistens navn, medie, deadline, hvad historien handler om, og om der er en bestemt vinkel. Så ved du, hvorfor der bliver spurgt. Spørg, om du må ringe eller skrive tilbage.
 - Du skal ikke svare med det samme. Bed om ti minutter, find dit hovedbudskab, og ring tilbage. Hold så aftalen.
 - Konklusionen først. Start med det, læseren skal tage med. Detaljer kommer, hvis journalisten spørger.
 - Afslut sætningen med punktum. Én pointe pr. svar. Til tv er et brugbart svar ca. 15 sekunder.
 - Hverdagssprog. Forklar fagord, eller lad være med at bruge dem. Ét konkret eksempel slår tre forbehold.
 - Journalisten er ikke fagekspert og skal ikke være det. Spørg ikke "hvor meget ved du om det her?". Forklar, som til en nysgerrig nabo.
+- Hold dig til dit felt, og tag to til tre nøglepointer med. Glider samtalen uden for dit felt, så foreslå andre kilder, også uden for organisationen.
 - Sig, hvad du ikke ved, og hvad du ikke udtaler dig om, fx enkeltpatienter, igangværende sager eller andres forskning, du ikke kender.
 - Gentag ikke negative ord fra spørgsmålet.
+- Venlig, men varsom. Alt, hvad du siger, og alt, hvad du skriver i en mail, kan komme med, også når tonen er uformel. Tal som udgangspunkt til citat. Vil du sige noget som baggrund, der ikke må citeres, så aftal det, før du siger det, ikke bagefter.
+- Pauser er tilladt. Du behøver ikke fylde stilheden, når journalisten tier.
 - Små medier tæller. Lokal-tv, fagblade og podcasts bliver ofte citeret videre.
 - Tal i eget navn eller organisationens? Aftal det, før interviewet starter.
 

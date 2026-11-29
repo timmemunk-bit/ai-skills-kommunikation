@@ -4,7 +4,7 @@ description: Laver en talspersonsmatrix der fastlægger hvem der udtaler sig om 
 titel: Talspersoner og talspersonsmatrix
 omraade: Presse og medier
 nr: 27
-kilde: CRC kriseprompts (nr. 8 talspersonsmatrix, nr. 83 medietræning)
+kilde: CRC kriseprompts (nr. 8 talspersonsmatrix, nr. 83 medietræning), U.S. Department of Health and Human Services (NIDILRR), Practical Tips for Responding to Media Requests (2016)
 ---
 
 # Talspersoner og talspersonsmatrix
@@ -33,7 +33,7 @@ Hvornår løftes en sag fra fagchef til direktør? Fx når der er personskade, n
 Hvem skal trænes, hvor ofte, og i hvad (interview, live-tv, svære spørgsmål, kriseudmelding)? Forslag til et forløb pr. talsperson. Brug skill'en om interviewforberedelse, hvis den findes.
 
 ## Regler for andre medarbejdere
-Hvad gør en medarbejder, der bliver kontaktet af en journalist? Henvis venligt til presseansvarlig med navn og nummer. I offentlige organisationer: respektér medarbejdernes ytringsfrihed som privatpersoner.
+Hvad gør en medarbejder, der bliver kontaktet af en journalist? Henvis venligt til presseansvarlig med navn og nummer. Spørg først om journalistens navn, medie, deadline og hvad historien handler om, sig at presseansvarlig vender tilbage, og send det videre med det samme. Et hurtigt svar, også et nej, gør, at journalisten kommer igen. I offentlige organisationer: respektér medarbejdernes ytringsfrihed som privatpersoner.
 
 Til træning af fageksperter og en ekspertliste til journalister, brug skill'en om fageksperter som kilder, hvis den findes.
 
