@@ -11,6 +11,8 @@ Mange spørgsmål bygger på en antagelse. Svarer man på spørgsmålet, som det
 - Journalistens spørgsmål ordret, medie og deadline.
 - Fakta eller faktaark.
 - Hvem svaret skal stå i navnet på.
+- Godkendte fakta og citater. Kun dem bruges.
+- Organisationens standardtekst om sig selv, hvis svaret er en udtalelse.
 
 ## Trin 1: Læs spørgsmålene
 For hvert spørgsmål:
@@ -31,12 +33,17 @@ Før udkastet: en kort anbefaling.
 - Højst 80 ord pr. svar som udgangspunkt.
 - Indrøm det, der er rigtigt i kritikken, før det, der er forkert.
 - Markér citater CITAT TIL GODKENDELSE og hvem der skal godkende.
+- Opfind ingen tal, datoer, citater eller påstande. Mangler en oplysning, skriv MANGLER og hvem der kan give den.
+- Er det en udtalelse, så slut med to til tre linjer om organisationen ud fra standardteksten.
 
-## Trin 4: Risikotjek
+## Trin 4: Klar til godkendelse
+Under udkastet: en liste over det, der mangler eller skal godkendes, med navn på hvem der godkender. Brug skill'en om faktaindhentning og godkendelse, hvis den findes.
+
+## Trin 5: Risikotjek
 Under udkastet: hvilke sætninger kan tages ud af sammenhæng og blive en rubrik? Hvordan ser svaret ud, hvis kun første sætning bringes? Hvad er det næste spørgsmål, svaret vil udløse?
 
 ## Husk
-- Overhold journalistens deadline, eller sig hvornår svaret kommer.
+- Overhold journalistens deadline, eller send et holdesvar, der siger hvornår svaret kommer.
 - Skriftlige svar kan blive bragt i fuld længde. Skriv derefter.
 - Offentlige myndigheder: svar og interne udkast kan være omfattet af aktindsigt.
 

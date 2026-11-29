@@ -15,11 +15,11 @@ Vurdér hver henvendelse:
 - Hast: deadline i dag, i morgen, senere.
 - Risiko: rutine, følsom, kritisk.
 - Type: faktaspørgsmål, interview, kritisk sag, positiv historie.
-Kritiske og følsomme går straks til kommunikationschefen. Rutine besvares af presseansvarlig.
+Kritiske og følsomme går straks til kommunikationschefen. Rutine besvares af presseansvarlig. Den enkelte henvendelse vurderes med skill'en om triage og holdesvar, hvis den findes.
 
 ## Del 3: Svar
 - Bekræft modtagelsen hurtigt, også hvis svaret tager tid, og sig hvornår svaret kommer.
-- Få styr på fakta hos fagfolkene. Brug skill'en om svar til journalister, hvis den findes.
+- Få styr på fakta hos fagfolkene med skill'en om faktaindhentning og godkendelse, og skriv svaret med skill'en om svar til journalister, hvis de findes.
 - Vælg talsperson efter emnet. Brug skill'en om talspersoner, hvis den findes.
 - Følg op, hvis artiklen indeholder fejl.
 

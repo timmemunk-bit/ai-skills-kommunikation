@@ -23,6 +23,8 @@ Ud fra sagen, faktaark og medie/format:
 - Fælder: ja/nej-spørgsmål, hypotetiske spørgsmål, "kan du garantere", gentagelse af en anklage, spørgsmål om personer, pauser som journalisten lader stå.
 - Det, talspersonen ikke må sige: spekulation om årsag, personoplysninger, løfter uden dækning.
 
+Skal talspersonen have det på én side, så brug `briefingark.md` med højst tre kernebudskaber, svære spørgsmål med faktuelle svar, gør og gør ikke for netop dette emne, og hvad der ikke må siges.
+
 ## Del 2: Pressemøde
 Hertil kommer: køreplan (åbning, udmelding, spørgsmål, afslutning), hvem siger hvad, åbningsudtalelse på højst to minutter (ca. 250 ord), og hvordan man afslutter, hvis det kører af sporet.
 
