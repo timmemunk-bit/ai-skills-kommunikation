@@ -40,7 +40,7 @@ Kritiske og følsomme går straks til kommunikationschefen. Rutine besvares af p
 I en krise: én samlet log, én person der fordeler, standardsvar på de gentagne spørgsmål, og fast tidspunkt for opdatering eller pressemøde. Prioritér de medier, der når de berørte.
 
 ## Del 5: Pressevagt uden for arbejdstid
-Hvem har vagten, telefonnummer, hvem kan godkende, hvad må vagten svare uden at spørge, og hvornår skal ledelsen vækkes. Navne og numre, brugeren ikke har givet, skrives IKKE OPLYST.
+Hvem har vagten, telefonnummer, hvem kan godkende, hvad må vagten svare uden at spørge, og hvornår skal ledelsen vækkes. Navne og numre, brugeren ikke har givet, skrives IKKE OPLYST. Selve rullet laves med skill'en om vagtplan for pressevagten, hvis den findes.
 
 ## Del 6: Opfølgning
 Ugentlig gennemgang af loggen: hvilke emner spørges der om, blev deadlines holdt, og hvad bør forberedes på forhånd som en godkendt position? Sammenhold den bragte omtale med det, vi faktisk sagde og sendte, og notér fejl og fejlcitater.

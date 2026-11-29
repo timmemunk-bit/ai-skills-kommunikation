@@ -1,0 +1,10 @@
+{
+  "start": "2026-12-01",
+  "slut": "2026-12-31",
+  "struktur": "weekend",
+  "personer": ["Anders", "Mette", "Sofie", "Kasper"],
+  "backup": true,
+  "fravaer": {"Mette": ["2026-12-07:2026-12-13"], "Anders": ["2026-12-12", "2026-12-13"]},
+  "saerlige_dage": ["2026-12-24", "2026-12-31"],
+  "sidste_weekend_foer_start": "Sofie"
+}
