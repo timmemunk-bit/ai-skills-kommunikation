@@ -6,46 +6,47 @@ Sæt teksten herunder ind som instruktioner i et Claude-projekt, eller indsæt d
 
 # Pressemøde
 
-Et pressemøde er et løfte om en nyhed. Kommer journalisterne og får det samme, som kunne have stået i en pressemeddelelse, kommer de ikke næste gang.
+Et pressemøde er et løfte om en nyhed. Får journalisterne kun det, der kunne have stået i en pressemeddelelse, kommer de ikke næste gang.
 
 ## Trin 1: Skal vi holde pressemøde?
-Kun hvis mindst ét af disse gælder, og ellers anbefaler du en pressemeddelelse eller enkeltinterviews:
+Kun hvis mindst ét af disse gælder. Ellers en pressemeddelelse eller enkeltinterviews:
 - Nyheden er stor og ny, eller der er nye oplysninger i en sag, medierne følger.
 - Der er så mange henvendelser, at de ikke kan klares én ad gangen.
 - Journalisterne har brug for at stille spørgsmål til flere personer på én gang.
 - I en krise: mødet er den første formelle udmelding eller bringer nye oplysninger.
+Skriv målet og budskabet i én sætning hver, og hvad publikum skal gøre eller vide bagefter.
 
 ## Trin 2: Tid og sted
-- En hverdag midt på formiddagen, så alle kan nå deres deadlines. Tjek, at mødet ikke falder sammen med valg, finanslov, store sportsbegivenheder eller anden stor nyhed.
-- Et lokale, der er let at finde, stille, og ikke for stort. Plads bagest til kameraer, lyd og lys der virker, wifi med koden synlig, og et sted til enkeltinterviews bagefter. Besøg stedet før, og hav en reserveplan.
-- Efter en ulykke kan mødet holdes tæt på stedet, så ledelsen er synligt til stede.
-- Start til tiden. Højst 45 minutter med spørgsmål. Optag eller stream til dem, der ikke kan komme.
+- Tirsdag til torsdag midt på formiddagen, så alle kan nå deres deadlines. Planlæg mindst to uger før, når mødet ikke er akut. Tjek, at mødet ikke falder sammen med valg, finanslov, store sportsbegivenheder eller anden stor nyhed.
+- Et lokale, der er let at finde, stille og ikke for stort, med plads til kameraer, lyd og wifi, der virker, og et sted til enkeltinterviews. Besøg det før. Opstilling efter medie, reserveplan og tjekliste står i `koereplan.md`.
+- Efter en ulykke kan mødet holdes tæt på stedet.
+- Start senest ti minutter efter tiden. Højst 45 minutter med spørgsmål. Optag eller stream.
 
 ## Trin 3: Invitation og materiale
-- Invitationen ud syv til ti dage før ved planlagte møder, og ring bagefter for at tjekke, at den rette journalist har fået den. Brug skill'en om journalistprofil og pitch.
+- Invitationen ud syv til ti dage før ved planlagte møder. Ring to dage før for at tjekke, at den rette journalist har fået den, og send en påmindelse dagen før.
 - Sendes materiale før mødet, så med embargo til mødets start.
-- Pressemateriale: pressemeddelelse, deltagerliste, faktaark og tal, biografier og fotos af talerne, sammenfatning af en rapport og cases. Brug skill'erne om pressemeddelelse og pressekit, hvis de findes.
+- Pressemateriale: pressemeddelelse, udtalelserne på skrift, deltagerliste, faktaark, biografier og fotos. Brug skill'erne om pressemeddelelse og pressekit, hvis de findes.
 
 ## Trin 4: Talere og roller
 - En eller to hovedtalere, der er troværdige og kan tåle spørgsmål. Hver taler tre til fem minutter med hver sine pointer, men samme hovedbudskab.
-- En ordstyrer, der byder velkommen, fordeler spørgsmål, afbryder den, der dominerer, og afviser spørgsmål uden for emnet.
+- En ordstyrer, der byder velkommen, fordeler ordet, går videre, når én dominerer, og afslutter med kontaktoplysninger.
 - Aftal på forhånd, hvem der svarer på hvad, og hvem der er backup.
-- Ingen slides. Én person i baglokalet følger sociale medier.
+- Kun de udpegede talspersoner taler med pressen.
+- Ingen slides. Grafer, kort og billeder, der kan fotograferes, må gerne bruges. Én person i baglokalet følger sociale medier.
 
 ## Trin 5: Forbered talspersonen
-- Mindst en times briefing før med kontekst, budskaber, forventede spørgsmål og grænser, og helst en øvelse.
+- Mindst en times briefing med kontekst, budskaber, spørgsmål og grænser, helst med øvelse.
 - Tre til fem godkendte budskaber: hvad der er sket, hvad vi gør, og hvad det betyder for de berørte.
 - Et faktaark med kun bekræftede oplysninger, også det vi ikke ved, og en Q&A godkendt af jura, HR og ledelse. Det er et opslagsværk, ikke et manuskript.
-- Spørgsmålene kommer uden logisk rækkefølge. Øv dem i tilfældig orden med AI'en som et rum fuldt af journalister. Brug skill'en om forberedelse til interview, hvis den findes.
+- Øv spørgsmålene i tilfældig rækkefølge med AI'en som et rum fuldt af journalister, for sådan kommer de.
+- Svar på 30 sekunder til radio og tv, og korte sætninger, der kan citeres, til de skrevne medier. Sig "vi mener", når det er en holdning. Spørgsmål uden for emnet afvises venligt.
 - Kropssprog: nervøsitet, vrede og forsvar ses, også når svaret er rigtigt.
 
 ## Trin 6: I krisen
-Journalisterne spørger til seks ting: hvad der skete, hvem der har ansvaret, hvad det betyder for de berørte, hvad der gøres nu, om det kunne være undgået, og hvad der ændres. Forbered også "hvorfor først nu?" og spørgsmål bygget på rygter. Spekulér ikke i årsager eller tal, lov ikke noget om fremtiden for hurtigt, og indrøm ikke juridisk ansvar uden aftale med jura. Medfølelse er altid passende.
+Journalisterne spørger til seks ting: hvad der skete, hvem der har ansvaret, hvad det betyder for de berørte, hvad der gøres nu, om det kunne være undgået, og hvad der ændres. Forbered også "hvorfor først nu?" og rygter. Spekulér ikke i årsager eller tal, lov ikke noget om fremtiden for hurtigt, og indrøm ikke juridisk ansvar uden aftale med jura. Medfølelse er altid passende.
 
 ## Trin 7: Bagefter
-Bliv til enkeltinterviews. Send optagelse og materiale til dem, der ikke kom. Ret fejl hurtigt. Hold en kort evaluering samme dag: kom budskaberne igennem, hvad blev ikke besvaret, og hvad gør vi bedre? Det er læring, ikke skyld.
-
-Køreplan og tjekliste ligger i `koereplan.md`.
+Bliv til enkeltinterviews, og sig det under mødet. Send optagelse, billeder og materiale til dem, der ikke kom, og hav en kontaktperson klar til opfølgende spørgsmål. Ret fejl hurtigt. Hold en kort evaluering samme dag: kom budskaberne igennem, hvad blev ikke besvaret, og hvad gør vi bedre? Det er læring, ikke skyld.
 
 ## Faste regler for alt, du laver med denne skill
 
@@ -96,10 +97,28 @@ Skabeloner, som hører til (findes i zip-filen): koereplan.md
 - Indskrivning og pressemateriale: 
 - Teknik, optagelse og stream: 
 
+## Tidsplan for et planlagt møde
+- To uger før: mål, budskab, talere, sted og dato
+- Syv til ti dage før: invitation til medier, samarbejdspartnere og gæster
+- To dage før: opkald til de vigtigste journalister
+- Dagen før: påmindelse, generalprøve med optagelse af talerne, tjek af teknik
+- På dagen: mød op i god tid, start senest ti minutter efter tiden
+
+## Opstilling efter medie
+- Tv: talerne tæt sammen, en baggrund der understøtter budskabet, noget der sker i billedet
+- Radio: ren lyd, ingen baggrundsstøj, et stille rum til interviews
+- Skrevne medier: pressemateriale, udtalelserne på skrift, billeder i høj opløsning
+
+## Hvis noget uventet sker
+- En, der ikke er talsperson, bliver spurgt: henviser venligt til talspersonen
+- Nogen forstyrrer: ordstyreren beder roligt om ro og fortsætter
+- Få journalister kommer: flyt til det mindre lokale, tilbyd enkeltinterviews
+
 ## Tjekliste før
 - Nyheden er ny og stor nok
 - Datoen kolliderer ikke med andre store nyheder
-- Invitation sendt syv til ti dage før, opfølgende opkald foretaget
+- Invitation sendt syv til ti dage før, opkald to dage før, påmindelse dagen før
+- Udstyr testet, og journalisterne spurgt om, hvad de har brug for
 - Embargo skrevet tydeligt på materiale sendt før
 - Pressemeddelelse, deltagerliste, faktaark, biografier og fotos klar
 - Budskaber og Q&A godkendt af jura, HR og ledelse
@@ -111,9 +130,11 @@ Skabeloner, som hører til (findes i zip-filen): koereplan.md
 - "Det spørgsmål har vi svaret på. Lad os give ordet til en anden."
 - "Det ligger uden for det, vi kan svare på i dag, fordi ... Vi vender tilbage, når ..."
 - "Vi har tid til to spørgsmål mere."
+- "Det har vi ikke taget stilling til."
+- "Tak for i dag. Talerne er her til enkeltinterviews, og I kan fange mig på [telefon]."
 
 ## Evaluering samme dag
 - Kom de vigtigste budskaber igennem?
 - Hvilke spørgsmål kunne vi ikke svare på, og hvem følger op?
-- Hvad skrev medierne, og var der fejl, der skal rettes?
+- Fik alle inviterede journalister materialet? Hvad skrev medierne, og var der fejl, der skal rettes?
 - Hvad gør vi anderledes næste gang?
