@@ -4,6 +4,8 @@
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
+Hele biblioteket som én tekstfil: [kommunikationsskills-samlet.txt](kommunikationsskills-samlet.txt). Den kan uploades som viden i en custom GPT, en Gem eller en Copilot-agent.
+
 Se og søg i hele biblioteket på [biblioteksiden](https://claude.ai/artifact/XQM6tLxx9UQhNt8qBvaZEq), hvor hver skill også kan hentes enkeltvis.
 
 Ris, ros og gode idéer kan sendes til [timme@copencom.dk](mailto:timme@copencom.dk). Du kan også oprette et issue her på GitHub.
