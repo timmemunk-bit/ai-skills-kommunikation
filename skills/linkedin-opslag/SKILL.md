@@ -1,6 +1,6 @@
 ---
 name: linkedin-opslag
-description: Skriver LinkedIn-opslag, serier og kommentarer for ledere, eksperter og fagpersoner i deres egen stemme, med en første linje der stopper scrollet, én konkret pointe og et af elleve formater som sådan gjorde jeg det, kontrær holdning, tre dyre fejl, personlig historie med faglig pointe, benchmark og fra forskning til praksis, uden de typiske LinkedIn-klicheer. Brug den, når nogen siger "skriv et LinkedIn-opslag", "lav et opslag til direktøren", "thought leadership", "en serie af opslag", "gør mit opslag bedre", "bedre hook", "skriv ti første linjer", "kontrært opslag", eller indsætter noter, en artikel eller en oplevelse, der skal blive til et opslag.
+description: Skriver LinkedIn-opslag, serier og kommentarer for ledere, eksperter og fagpersoner i deres egen stemme, med en første linje der stopper scrollet, én konkret pointe og et af tolv formater som sådan gjorde jeg det, kontrær holdning, tre dyre fejl, personlig historie med faglig pointe, benchmark, fra forskning til praksis og opslag fra events som Folkemødet, uden de typiske LinkedIn-klicheer. Brug den, når nogen siger "skriv et LinkedIn-opslag", "lav et opslag til direktøren", "thought leadership", "en serie af opslag", "gør mit opslag bedre", "bedre hook", "skriv ti første linjer", "kontrært opslag", eller indsætter noter, en artikel eller en oplevelse, der skal blive til et opslag.
 ---
 
 # LinkedIn-opslag
@@ -15,7 +15,7 @@ Et godt opslag lyder som personen og siger én ting, som andre i branchen ikke a
 Mangler en erfaring eller et tal, så spørg. Opfind dem ikke.
 
 ## Vælg format
-Se `formater.md` for de elleve formater med opbygning og længde. Anbefal det, der passer til materialet, med én linjes begrundelse. Uden et særligt format bruges opbygningen herunder.
+Se `formater.md` for de tolv formater med opbygning og længde. Anbefal det, der passer til materialet, med én linjes begrundelse. Uden et særligt format bruges opbygningen herunder.
 
 ## Opbygning
 1. Første linje: det, der får nogen til at stoppe. Højst ca. 12 ord, og den skal kunne stå alene i forhåndsvisningen.

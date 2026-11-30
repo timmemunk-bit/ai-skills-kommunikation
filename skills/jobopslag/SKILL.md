@@ -27,6 +27,15 @@ Markér:
 - Fagjargon og interne forkortelser.
 - Krav, der ikke er nødvendige for jobbet.
 
+## Tjek for mangfoldighed
+Gå opslaget igennem for fem typer problemer:
+1. Kønnede ord, der kan virke maskuline eller feminine og skræmme nogle væk.
+2. Alder, fx ord der favoriserer yngre, eller unødigt mange års erfaring.
+3. Unødvendige krav til uddannelse, sprog eller fysik.
+4. Kulturel bias og intern jargon, som kun folk på arbejdspladsen forstår.
+5. Manglende goder for forskellige livssituationer, fx familie, deltid og fleksibilitet.
+Lav en rapport med citat fra opslaget og forklaring for hvert fund, et mere inkluderende forslag, hvad der kan tilføjes, og en vurdering fra 1 til 10 med begrundelse. Konkret og uden moraliseren. Ikke alle forslag passer til alle stillinger, så brugeren vælger.
+
 ## Tilpasning til kandidatgrupper
 Lav korte versioner til forskellige grupper, fx erfarne fra bureauer, fra den offentlige sektor, fra journalistikken, nyuddannede. Hvad skal hver gruppe høre for at blive nysgerrig?
 

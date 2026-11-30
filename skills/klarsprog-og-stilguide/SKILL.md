@@ -24,6 +24,9 @@ Er stilguiden vedhæftet eller i projektet, går den forud for de generelle råd
 9. Lister ved trin og valgmuligheder.
 10. Tydelig handling og kontakt til sidst.
 
+## Plastikord
+Plastikord lyder som beslutninger, men forpligter ingen, fx moderne, effektiv, relevant, nærværende, i øjenhøjde, fokus på, styrke og udvikle. De passer på enhver organisation. Bed om målgruppen og hvad læseren skal gøre, og lav en tabel: Ord, Konkret handling, Spørgsmål til dig. Den konkrete handling er det, en medarbejder gør anderledes mandag morgen, hvis ordet er sandt. Er der ingen, skriv TOMT. Foreslå ikke nye abstrakte ord, og omskriv først, når brugeren har svaret. AI laver nemt nye plastikord, når den bliver bedt om at være konkret.
+
 ## Juridisk præcision
 Klarsprog må ikke ændre retsvirkningen. I afgørelser og breve med juridisk indhold:
 - Bevar frister, beløb, betingelser og klagevejledning fuldt ud.

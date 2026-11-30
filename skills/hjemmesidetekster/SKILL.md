@@ -14,7 +14,8 @@ List de ti til femten vigtigste opgaver, besøgende kommer for at løse. Brug br
 - Hovedmenu med fem til syv punkter, navngivet med brugernes ord.
 - Undersider under hvert punkt.
 - Hvor findes de vigtigste opgaver? Højst to klik fra forsiden.
-- Forslag til sider, der kan slås sammen eller slettes.
+- Forslag til sider, der kan slås sammen, deles eller slettes.
+- Tjek menuen: følger den brugernes tankegang eller organisationens afdelinger? Har de vigtigste opgaver genveje? Er der fagord, brugerne ikke kender? Overlapper kategorierne? Er der for mange eller for få niveauer? Begrund hvert forslag med brugernes behov.
 Vis strukturen som en indrykket liste.
 
 ## Del 3: Tekster

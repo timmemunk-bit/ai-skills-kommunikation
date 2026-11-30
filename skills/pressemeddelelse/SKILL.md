@@ -47,6 +47,7 @@ Efter teksten laver du en liste over hvert tal, navn, dato og hver påstand med 
 
 ## Tre test før udsendelse
 - So what-testen: sammenfat meddelelsen i én sætning, en travl nyhedsredaktør ville læse, og sig ærligt, om den sætning er en historie.
+- Afsendertesten: giv en score fra 1 (handler om os) til 10 (handler om læseren), med eksempler fra teksten, og tre bud på rubrik og underrubrik ud fra målgruppens interesser. Mangler en relevant vinkel, så sig det. En ny rubrik redder ikke en nyhed uden relevans.
 - De tre svageste påstande, en skeptisk fagjournalist ville udfordre, og hvilken dokumentation hver kræver.
 - Ingen tillægsord i første afsnit. Mangler citatet, så skriv CITAT og lad pladsen stå.
 Lav gerne de tolv spørgsmål, en journalist mest sandsynligt stiller, det sværeste først, med svar på højst 40 ord.
