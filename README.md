@@ -1,6 +1,6 @@
-# 226 AI-skills til kommunikationsfolk
+# 230 AI-skills til kommunikationsfolk
 
-226 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, præsentationer, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+230 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, præsentationer, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -287,7 +287,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 196 | Tillidsvalgte og fagforeninger | [SKILL.md](skills/tillidsvalgte-og-fagforeninger/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/196-tillidsvalgte-og-fagforeninger.txt) |
 | 197 | Dagsorden og referat | [SKILL.md](skills/dagsorden-og-referat/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/197-dagsorden-og-referat.txt) |
 
-### Præsentationer (4)
+### Præsentationer (8)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -295,6 +295,10 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 224 | Fra rapport og notat til præsentation | [SKILL.md](skills/fra-materiale-til-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/224-fra-materiale-til-praesentation.txt) |
 | 225 | Gennemgang af en præsentation | [SKILL.md](skills/gennemgang-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/225-gennemgang-af-praesentation.txt) |
 | 226 | Beslutningsoplæg som slides | [SKILL.md](skills/beslutningsoplaeg-som-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/226-beslutningsoplaeg-som-slides.txt) |
+| 227 | Storyline og ghost deck | [SKILL.md](skills/storyline-og-ghost-deck/SKILL.md) | [.txt](til-andre-ai/praesentationer/227-storyline-og-ghost-deck.txt) |
+| 228 | Slide-manuskript med effektmål | [SKILL.md](skills/slide-manuskript-med-effektmaal/SKILL.md) | [.txt](til-andre-ai/praesentationer/228-slide-manuskript-med-effektmaal.txt) |
+| 229 | Design og bygning af slides | [SKILL.md](skills/design-af-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/229-design-af-slides.txt) |
+| 230 | Præsentation i kundens skabelon | [SKILL.md](skills/praesentation-i-kundens-skabelon/SKILL.md) | [.txt](til-andre-ai/praesentationer/230-praesentation-i-kundens-skabelon.txt) |
 
 ### Rekruttering (12)
 
@@ -339,7 +343,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 
 ## Kilder og licens
 
-Metoderne bygger på Copenhagen Review of Communications promptbiblioteker om kommunikation og krisekommunikation, på GCS Assist fra den britiske regeringskommunikation (Apache 2.0) og på inspiration fra Gudeas Complete Claude Guide for Comms. Al tekst er skrevet til biblioteket.
+Metoderne bygger på Copenhagen Review of Communications promptbiblioteker om kommunikation og krisekommunikation, på GCS Assist fra den britiske regeringskommunikation (Apache 2.0) og på inspiration fra Gudeas Complete Claude Guide for Comms. Præsentationsskills bygger desuden på Komplet Claude-håndbog til kommunikationskonsulentvirksomheden. Al tekst er skrevet til biblioteket.
 
 Udgivet under CC BY 4.0, se [LICENS.md](LICENS.md). De dele, der er tilpasset fra GCS Assist, er også under Apache 2.0, se [APACHE-2.0.txt](APACHE-2.0.txt).
 
