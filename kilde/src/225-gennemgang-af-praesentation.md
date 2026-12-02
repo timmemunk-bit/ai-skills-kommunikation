@@ -45,7 +45,7 @@ Er det uklart, laver du den fulde. Har du selv været med til at skrive decket, 
 - Er kontrasten mellem tekst og baggrund høj nok? Tekst på billeder er ofte et problem.
 - Bærer farve alene en betydning (rød og grøn), som farveblinde ikke kan se?
 - Har billeder og grafer alternativ tekst, og har hver slide en unik titel, så en skærmlæser kan finde rundt?
-Nævn, at PowerPoint har en indbygget tilgængelighedskontrol, som bør køres.
+Nævn PowerPoints tilgængelighedskontrol. Den fulde tjekliste før afsendelse står i `qa-tjekliste.md`, også rester som kommentarer, skjulte slides og andre kunders navne.
 
 ## Niveau 5: Konsistens
 Skrifttyper, farver, skabelon, ens skrivemåde af tal, datoer og navne, og rettigheder til billeder.

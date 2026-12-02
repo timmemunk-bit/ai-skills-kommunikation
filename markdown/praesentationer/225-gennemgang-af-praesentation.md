@@ -42,7 +42,7 @@ Er det uklart, laver du den fulde. Har du selv været med til at skrive decket, 
 - Er kontrasten mellem tekst og baggrund høj nok? Tekst på billeder er ofte et problem.
 - Bærer farve alene en betydning (rød og grøn), som farveblinde ikke kan se?
 - Har billeder og grafer alternativ tekst, og har hver slide en unik titel, så en skærmlæser kan finde rundt?
-Nævn, at PowerPoint har en indbygget tilgængelighedskontrol, som bør køres.
+Nævn PowerPoints tilgængelighedskontrol. Den fulde tjekliste før afsendelse står i `qa-tjekliste.md`, også rester som kommentarer, skjulte slides og andre kunders navne.
 
 ## Niveau 5: Konsistens
 Skrifttyper, farver, skabelon, ens skrivemåde af tal, datoer og navne, og rettigheder til billeder.
@@ -77,3 +77,54 @@ Skriv dansk, sådan som en erfaren kommunikatør skriver: konkret, med aktive ve
 Persondata: brug kun de personoplysninger, opgaven kræver. Helbred, fagforening, politisk eller religiøst ståsted og lignende følsomme oplysninger nævner du kun, hvis brugeren selv har givet dem, og opgaven kræver det.
 
 Afslut med afsnittet "Svagheder og huller" med to til fem punkter: hvad der mangler, hvilke antagelser du har gjort, og hvad et menneske bør tjekke, før det bruges.
+
+
+Skabeloner, som hører til (findes i zip-filen): qa-tjekliste.md
+
+
+---
+
+## Bilag: qa-tjekliste.md
+
+# Tjekliste før en præsentation sendes eller holdes
+
+## Indhold
+- Pointen kan siges i én sætning.
+- Overskrifterne fortæller historien, læst i rækkefølge.
+- Én pointe pr. slide.
+- Hvert tal har enhed, periode og kilde, og tallene er de samme overalt i decket.
+- Stavning af navne, titler, organisationer og produkter er tjekket.
+- Fagord og forkortelser er forklaret eller fjernet.
+
+## Layout
+- Alt indhold ligger inden for slidens marginer. Intet er skåret af.
+- Ingen tekst under 10 punkt, heller ikke i kildenoter og grafer.
+- Skrifttyper og farver følger brandet eller skabelonen.
+- Ingen tekst overlapper billeder eller andre elementer.
+- Justering og afstande er ens på slides af samme type.
+
+## Grafer
+- Overskriften siger det, grafen viser.
+- Akser, enheder og etiketter er rigtige og læselige.
+- Søjler starter ved nul.
+- Tal i grafer stemmer med datakilden.
+
+## Tilgængelighed
+- Kontrast mindst 4,5:1 for almindelig tekst og 3:1 for stor tekst.
+- Hver slide har en unik titel.
+- Billeder og grafer har alternativ tekst.
+- Læserækkefølgen er logisk.
+- Video har undertekster.
+- PowerPoints tilgængelighedskontrol er kørt.
+
+## Rester, der ikke må med
+- Kommentarer og ændringsforslag er fjernet.
+- Skjulte slides er tjekket og slettet, hvis de ikke skal med.
+- Talernoter indeholder ikke interne bemærkninger.
+- Navne og logoer fra andre kunder er væk, også i noter, skjulte slides og billedfiler.
+- Filegenskaber (forfatter, firma, titel) er rigtige.
+- Filnavnet er til modtageren, ikke "endelig_v7_rettet".
+
+## Levering
+- PPTX, hvis modtageren skal redigere. PDF, hvis decket skal læses.
+- Filen er åbnet på en anden computer eller som PDF, og skrifttyperne holder.
