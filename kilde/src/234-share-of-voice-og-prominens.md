@@ -3,7 +3,7 @@ name: share-of-voice-og-prominens
 description: Analyserer hvor meget og hvor godt organisationen er dækket i medierne over en periode, med volumen pr. medie og medietype, dækningsbølger og hvad der udløste dem, share of voice mod de nærmeste konkurrenter, prominens fra rubrik til bisætning, en autoritetsvægtet effekt og om dækningen er spredt eller låst i én niche, ud fra data fra medieovervågning. Brug den, når nogen siger "share of voice", "hvor meget fylder vi i medierne", "sammenlign os med konkurrenterne", "dækningsbølger", "prominens", "authority weighted impact", "kvalitet frem for kvantitet i medieomtalen", "dækningsspredning", "er vi låst i fagmedierne".
 titel: Share of voice, prominens og spredning
 omraade: Mediemåling
-nr: 231
+nr: 234
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1 volumen og synlighed, niveau 2 prominens og dækningsspredning)
 ---
 

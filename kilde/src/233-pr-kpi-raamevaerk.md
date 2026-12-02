@@ -3,7 +3,7 @@ name: pr-kpi-raamevaerk
 description: Vælger og definerer et sæt PR- og medie-KPI'er for organisationen, fra basale mål som volumen, share of voice, tone og budskabsgennemslag til sammensatte 2026-mål som autoritetsvægtet effekt, dækningsspredning, følelsesvægtet tone, narrativ hastighed og AI-synlighed, med åbne formler, datakilder og forbehold. Brug den, når nogen siger "hvilke KPI'er skal vi måle PR på", "medie-KPI'er", "PR-måling 2026", "share of voice og sentiment", "hvordan måler vi medieomtale", "lav et målesystem for presse". Til effektmåling af kommunikation og kampagner generelt, brug effektmåling.
 titel: PR-KPI'er og måleramme
 omraade: Mediemåling
-nr: 230
+nr: 233
 kilde: Prompt-bibliotek om strategisk medieovervågning og datadrevet PR-analyse (niveau 1 og 2), AMEC
 ---
 

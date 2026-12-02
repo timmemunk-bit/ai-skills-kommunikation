@@ -3,7 +3,7 @@ name: omdoemmerisici-i-medierne
 description: Finder omdømmerisici i mediebilledet ved at analysere historier der har skadet eller kunne skade organisationen, latente temaer som regulering, konkurrence, ansatte, priser og miljø der kan eskalere, og evaluerer hvordan organisationen reagerede i tidligere sager. Brug den, når nogen siger "hvilke risici ser vi i medierne", "latente sager", "omdømmerisiko", "hvad kan blive den næste negative historie", "evaluer vores håndtering af sagen om", "risikoanalyse ud fra medieomtalen".
 titel: Omdømmerisici i mediebilledet
 omraade: Mediemåling
-nr: 236
+nr: 239
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1: kriser og risici)
 ---
 

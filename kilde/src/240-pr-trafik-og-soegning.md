@@ -3,7 +3,7 @@ name: pr-trafik-og-soegning
 description: Analyserer om medieomtale skaber målbar effekt uden for medierne, med henvisningstrafik fra artikler, adfærd på hjemmesiden som tid og scroll, konverteringer som henvendelser og tilmeldinger, ændringer i brandsøgninger og om organisationen optræder i AI-genererede svar, ud fra data fra webanalyse, Search Console og egne tests. Brug den, når nogen siger "giver PR trafik", "henvisningstrafik fra artikler", "påvirker omtalen søgninger", "earned search impact", "konvertering fra PR", "optræder vi i AI-svar", "PR og pipeline".
 titel: PR-effekt på trafik, søgning og AI-svar
 omraade: Mediemåling
-nr: 237
+nr: 240
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 2: henvisningstrafik og adfærd, earned search impact, share of search influence)
 ---
 

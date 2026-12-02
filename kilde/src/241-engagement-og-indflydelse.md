@@ -3,7 +3,7 @@ name: engagement-og-indflydelse
 description: Analyserer engagement på sociale medier efter hvem der engagerer sig og ikke kun hvor mange, med vægtning af fagfolk, beslutningstagere og eksperter, hvor ofte indhold starter rigtige debatter, og om uafhængige eksperter og tredjeparter citerer organisationen og dens data. Brug den, når nogen siger "hvem engagerer sig i vores indhold", "influence weighted engagement", "starter vores opslag debat", "conversation rate", "citerer eksperter vores data", "tredjepartsvalidering", "engagement fra beslutningstagere".
 titel: Engagement, indflydelse og tredjepartsvalidering
 omraade: Mediemåling
-nr: 238
+nr: 241
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 2: indflydelsesvægtet engagement, troværdighed og tillidsindikatorer)
 ---
 

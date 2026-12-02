@@ -3,7 +3,7 @@ name: smart-brevity-krisebesked
 description: Skriver løbende kriseopdateringer i Smart Brevity til medarbejdere, ledelse, kunder og hjemmeside, med status i overskriften, Det ved vi, Det ved vi ikke, Det gør vi, Din handling og Næste opdatering, så hver opdatering kan læses på 30 sekunder og sammenlignes med den forrige. Brug den, når nogen siger "kort kriseopdatering", "statusopdatering i krisen", "opdater medarbejderne om sagen", "situationsrapport", "sitrep", "løbende opdatering til ledelsen", "update nr. 3".
 titel: Smart Brevity: kriseopdatering
 omraade: Smart Brevity
-nr: 228
+nr: 231
 kilde: Smart Brevity (Axios), GCS Assist (Krebs-metoden), CRC kriseprompts (intern kaskade)
 ---
 

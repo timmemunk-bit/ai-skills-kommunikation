@@ -3,7 +3,7 @@ name: smart-brevity-husstil
 description: Hjælper en organisation med at indføre Smart Brevity som husstil, med retningslinjer tilpasset egne genrer, danske axiomer, før og efter-eksempler fra organisationens egne tekster, en workshop for medarbejdere og ledere, skabeloner og måling af om teksterne bliver læst. Brug den, når nogen siger "indfør Smart Brevity hos os", "workshop i Smart Brevity", "skriveguide i Axios-stil", "vi vil skrive kortere i hele organisationen", "træn lederne i at skrive kort", "skabeloner til Smart Brevity".
 titel: Smart Brevity som husstil
 omraade: Smart Brevity
-nr: 229
+nr: 232
 kilde: Smart Brevity (Axios: indførelse i organisationer), CRC's Smart Brevity-skill (principper og måling)
 ---
 

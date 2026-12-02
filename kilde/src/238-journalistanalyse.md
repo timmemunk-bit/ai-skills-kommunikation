@@ -3,7 +3,7 @@ name: journalistanalyse
 description: Analyserer hvilke journalister og redaktioner der dækker organisationen mest, deres vinkler og dagsorden, toneangivende journalister uden dialog, og forholdet mellem historier der kom fra eget udspil og historier journalisterne selv tog initiativ til, som mål for den proaktive presseindsats. Brug den, når nogen siger "hvilke journalister dækker os", "journalistanalyse", "proaktiv eller reaktiv presse", "hvor mange historier kom fra os selv", "hvem skal vi have relation til", "analyse af vores presseindsats".
 titel: Journalister og proaktiv presseindsats
 omraade: Mediemåling
-nr: 235
+nr: 238
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1: journalister og relationer)
 ---
 

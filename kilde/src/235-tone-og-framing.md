@@ -3,7 +3,7 @@ name: tone-og-framing
 description: Analyserer tonen og framingen i mediedækningen af en organisation, fra positiv, neutral og negativ til følelsesmæssig intensitet vægtet efter mediets autoritet, forskelle mellem erhvervsmedier og nyhedsmedier, og de sproglige rammer, metaforer og begreber journalisterne bruger. Brug den, når nogen siger "sentimentanalyse", "hvordan omtales vi", "tonen i dækningen", "framing-analyse", "hvilke metaforer bruges om os", "er omtalen negativ", "emotion-weighted sentiment".
 titel: Tone, følelser og framing
 omraade: Mediemåling
-nr: 232
+nr: 235
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1: tone og framing, niveau 2: følelsesvægtet tone)
 ---
 

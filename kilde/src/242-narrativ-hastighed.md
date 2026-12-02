@@ -3,7 +3,7 @@ name: narrativ-hastighed
 description: Måler hvor hurtigt og hvor langt en historie rejser, fra første omtale til andre medier og sociale platforme, med tid mellem spring, kæden af medier der samler den op, og hvor ofte organisationens egne formuleringer og metaforer genbruges af andre. Brug den, når nogen siger "hvor hurtigt spredte historien sig", "narrative velocity", "hvordan rejste nyheden", "hvem samlede historien op", "blev vores formuleringer genbrugt", "spredning på tværs af platforme".
 titel: Narrativ hastighed og spredning
 omraade: Mediemåling
-nr: 239
+nr: 242
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 2: narrative velocity)
 ---
 

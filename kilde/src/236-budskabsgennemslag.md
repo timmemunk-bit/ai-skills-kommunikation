@@ -3,7 +3,7 @@ name: budskabsgennemslag
 description: Måler om organisationens kernebudskaber kommer igennem i medierne, også når ordene er andre, med budskabsmatch på meningen og ikke kun ordene, budskabstæthed pr. artikel, eksempler på hvor det lykkedes og ikke lykkedes, hvilke talspersoner der citeres om hvad, og forskelle mellem fagmedier og dagblade. Brug den, når nogen siger "kom vores budskaber igennem", "budskabspenetration", "message penetration", "måler vi vores kernebudskaber", "hvem citeres af vores talspersoner", "semantisk budskabsmatch".
 titel: Budskabsgennemslag og talspersoner
 omraade: Mediemåling
-nr: 233
+nr: 236
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1: budskabspenetration, niveau 2: semantisk budskabsmatch og budskabstæthed)
 ---
 

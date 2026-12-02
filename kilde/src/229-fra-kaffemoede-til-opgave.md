@@ -3,7 +3,7 @@ name: fra-kaffemoede-til-opgave
 description: Hjælper en kommunikatør, der søger job, med at få freelance- og konsulentopgaver gennem kaffemøder og netværk, ved at lytte efter signaler på et behov, nævne sin kapacitet uden at sælge, følge op med en konkret idé til deres udfordring, og afgrænse en lille første opgave med pris, leverance og tidsramme, så indtægt, erfaring og netværk holdes i gang mens jobsøgningen fortsætter. Brug den, når nogen siger "kan jeg få opgaver mens jeg søger job", "freelance mens jeg søger", "konsulentopgave fra kaffemøde", "hvordan siger jeg at jeg tager opgaver", "opfølgning med et tilbud", "lille første opgave".
 titel: Fra kaffemøde til konsulentopgave
 omraade: Rekruttering
-nr: 226
+nr: 229
 kilde: Kaffemødet når du søger job, The Missing Manual (del 7)
 ---
 

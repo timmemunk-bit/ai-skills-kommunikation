@@ -3,7 +3,7 @@ name: temaer-og-dagsorden
 description: Kortlægger hvilke temaer og emner organisationen forbindes med i medierne, hvordan de har udviklet sig, hvilke emner den gerne vil eje men ikke dækkes på, og hvor stor en del af fortællingen om et emne den har, også kaldet narrative share eller topic ownership. Brug den, når nogen siger "hvilke emner forbindes vi med", "temaanalyse af dækningen", "emner vi vil eje", "topic ownership", "narrative share", "hvordan har vores dækning udviklet sig", "hvor er hullerne i vores omtale".
 titel: Temaer, dagsorden og ejerskab af emner
 omraade: Mediemåling
-nr: 234
+nr: 237
 kilde: Prompt-bibliotek om strategisk medieovervågning (niveau 1: temaer og tendenser, niveau 2: narrative share)
 ---
 

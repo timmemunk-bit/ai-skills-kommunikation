@@ -3,7 +3,7 @@ name: analysebrief-til-maaling
 description: Bygger en præcis brief, før AI bruges til medieanalyse, PR-måling eller evaluering, så resultatet kan styres og gentages, med beslutningen analysen skal understøtte, hvordan det færdige produkt ser ud, hvilke data der er med og ikke med, definitioner af vage ord som top-historier, gennemslag og høj effekt, krav om begrundelser og forbehold, og en genbrugelig skabelon til månedens eller kvartalets analyse. Brug den, når nogen siger "hvordan prompter jeg til medieanalyse", "skabelon til månedsrapporten med AI", "brief til analysen", "AI giver forskellige svar hver måned", "promptbibliotek til måling", "hvordan får vi styr på AI i evalueringen".
 titel: Analysebrief til AI i måling
 omraade: Mediemåling
-nr: 240
+nr: 243
 kilde: Antony Cousins, Guide to prompting for PR and Comms Measurement (LinkedIn, 2026), PR Academy om grænser for sprogmodeller i måling
 ---
 

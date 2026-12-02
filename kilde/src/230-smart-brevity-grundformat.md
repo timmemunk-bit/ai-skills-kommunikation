@@ -3,7 +3,7 @@ name: smart-brevity-grundformat
 description: Skriver og omskriver tekster i Smart Brevity-formatet fra Axios, med stærk overskrift, én åbningssætning, fede axiom-overskrifter som Hvorfor det betyder noget og I tal, korte afsnit og mindst halvdelen af ordene slettet, og har skabeloner til ti genrer, nyhed, nyhedsbrev, ledelsesopdatering, projektstatus, forandringsbesked, Slack og Teams, mail og pitch, LinkedIn, beslutningsoplæg på én side og tale. Brug den, når nogen siger "Smart Brevity", "skriv som Axios", "skær det ind til benet", "gør det kortere og skarpere", "skimmelig tekst", "omskriv til Smart Brevity", "all hands-mail kort", "one-pager til direktionen", "statusopdatering på projektet", "kort besked i Teams", "mail der bliver læst", "nyhedsbrev i Axios-stil".
 titel: Smart Brevity: format og genrer
 omraade: Smart Brevity
-nr: 227
+nr: 230
 kilde: Smart Brevity (Axios), byggende på CRC's egen Smart Brevity-skill
 ---
 

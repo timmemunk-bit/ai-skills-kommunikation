@@ -3,7 +3,7 @@ name: forberedelse-til-jobsamtalen
 description: Forbereder en kommunikatør til jobsamtalen, med research af organisationen, en intro på to minutter, svar på de klassiske dræberspørgsmål som hvorfor dig, hvorfor forlader du dit job, overkvalificeret og løn, ærlige svar om styrker og svagheder, eksempler hvor kandidaten selv traf beslutningen, forberedelse af casen, spørgsmål til arbejdsgiveren, kropssprog og en prøvesamtale med feedback. Brug den, når nogen siger "jeg skal til jobsamtale", "forbered mig til samtalen", "hvad skal jeg svare på mine svagheder", "øv jobsamtale", "hvad siger jeg om løn", "spørgsmål jeg kan stille arbejdsgiveren", "jeg skal til samtale som kommunikationschef".
 titel: Forberedelse til jobsamtalen
 omraade: Rekruttering
-nr: 223
+nr: 224
 kilde: Kforum, Jobsamtalens 27 dræberspørgsmål, guiden om at ansætte en K-chef, The Muse og Robert Half om styrker og svagheder, HBR (Schwartzberg 2023)
 ---
 

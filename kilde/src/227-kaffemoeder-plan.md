@@ -3,7 +3,7 @@ name: kaffemoeder-plan
 description: Lægger en plan for kaffemøder og netværk, når en kommunikatør søger job, med tracker over kontakter, status og løfter, tre bølger fra varmt netværk til andengradskontakter og kolde henvendelser, vurdering af hvem der er værd at mødes med, korte personlige beskeder til hver type kontakt med tid og sted, én høflig opfølgning, og logistik med sted, bekræftelse dagen før og ankomst. Brug den, når nogen siger "jeg søger job", "plan for kaffemøder", "skriv til mit netværk", "besked om kaffemøde", "hvem skal jeg kontakte", "netværk i jobsøgningen", "kold henvendelse på LinkedIn", "tracker til jobsøgning".
 titel: Plan for kaffemøder når du søger job
 omraade: Rekruttering
-nr: 224
+nr: 227
 kilde: Kaffemødet når du søger job, The Missing Manual (del 1 til 4)
 ---
 
