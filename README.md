@@ -1,6 +1,6 @@
-# 239 AI-skills til kommunikationsfolk
+# 240 AI-skills til kommunikationsfolk
 
-239 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, præsentationer, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+240 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, præsentationer, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -279,79 +279,80 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 184 | Retningslinjer for sociale medier | [zip](zip/sociale-medier-politik.zip) · [SKILL.md](skills/sociale-medier-politik/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/184-sociale-medier-politik.txt) |
 | 185 | Årsrapport og forord | [zip](zip/aarsrapport.zip) · [SKILL.md](skills/aarsrapport/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/185-aarsrapport.txt) |
 | 186 | Interne historier og portrætter | [zip](zip/interne-historier.zip) · [SKILL.md](skills/interne-historier/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/186-interne-historier.txt) |
-| 188 | Ambassadørprogram | [zip](zip/ambassadoerprogram.zip) · [SKILL.md](skills/ambassadoerprogram/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/188-ambassadoerprogram.txt) |
-| 189 | Strategi for intern kommunikation | [zip](zip/intern-kommunikationsstrategi.zip) · [SKILL.md](skills/intern-kommunikationsstrategi/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/189-intern-kommunikationsstrategi.txt) |
-| 190 | Onboarding og velkomst af nye medarbejdere | [zip](zip/onboarding-kommunikation.zip) · [SKILL.md](skills/onboarding-kommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/190-onboarding-kommunikation.txt) |
-| 191 | Ledermail og ledelsesbrev | [zip](zip/ledermail.zip) · [SKILL.md](skills/ledermail/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/191-ledermail.txt) |
-| 192 | Aktindsigt i kommunikationsarbejdet | [zip](zip/aktindsigt.zip) · [SKILL.md](skills/aktindsigt/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/192-aktindsigt.txt) |
-| 193 | Undervisningsforløb i kommunikation | [zip](zip/undervisningsforloeb.zip) · [SKILL.md](skills/undervisningsforloeb/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/193-undervisningsforloeb.txt) |
-| 194 | Intern orientering om medieomtale | [zip](zip/intern-orientering-om-medieomtale.zip) · [SKILL.md](skills/intern-orientering-om-medieomtale/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/194-intern-orientering-om-medieomtale.txt) |
-| 195 | Kommunikation til og fra bestyrelsen | [zip](zip/bestyrelseskommunikation.zip) · [SKILL.md](skills/bestyrelseskommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/195-bestyrelseskommunikation.txt) |
-| 196 | Tillidsvalgte og fagforeninger | [zip](zip/tillidsvalgte-og-fagforeninger.zip) · [SKILL.md](skills/tillidsvalgte-og-fagforeninger/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/196-tillidsvalgte-og-fagforeninger.txt) |
-| 197 | Dagsorden og referat | [zip](zip/dagsorden-og-referat.zip) · [SKILL.md](skills/dagsorden-og-referat/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/197-dagsorden-og-referat.txt) |
+| 187 | Ambassadørprogram | [zip](zip/ambassadoerprogram.zip) · [SKILL.md](skills/ambassadoerprogram/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/187-ambassadoerprogram.txt) |
+| 188 | Strategi for intern kommunikation | [zip](zip/intern-kommunikationsstrategi.zip) · [SKILL.md](skills/intern-kommunikationsstrategi/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/188-intern-kommunikationsstrategi.txt) |
+| 189 | Onboarding og velkomst af nye medarbejdere | [zip](zip/onboarding-kommunikation.zip) · [SKILL.md](skills/onboarding-kommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/189-onboarding-kommunikation.txt) |
+| 190 | Ledermail og ledelsesbrev | [zip](zip/ledermail.zip) · [SKILL.md](skills/ledermail/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/190-ledermail.txt) |
+| 191 | Aktindsigt i kommunikationsarbejdet | [zip](zip/aktindsigt.zip) · [SKILL.md](skills/aktindsigt/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/191-aktindsigt.txt) |
+| 192 | Undervisningsforløb i kommunikation | [zip](zip/undervisningsforloeb.zip) · [SKILL.md](skills/undervisningsforloeb/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/192-undervisningsforloeb.txt) |
+| 193 | Intern orientering om medieomtale | [zip](zip/intern-orientering-om-medieomtale.zip) · [SKILL.md](skills/intern-orientering-om-medieomtale/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/193-intern-orientering-om-medieomtale.txt) |
+| 194 | Kommunikation til og fra bestyrelsen | [zip](zip/bestyrelseskommunikation.zip) · [SKILL.md](skills/bestyrelseskommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/194-bestyrelseskommunikation.txt) |
+| 195 | Tillidsvalgte og fagforeninger | [zip](zip/tillidsvalgte-og-fagforeninger.zip) · [SKILL.md](skills/tillidsvalgte-og-fagforeninger/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/195-tillidsvalgte-og-fagforeninger.txt) |
+| 196 | Dagsorden og referat | [zip](zip/dagsorden-og-referat.zip) · [SKILL.md](skills/dagsorden-og-referat/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/196-dagsorden-og-referat.txt) |
 
 ### Præsentationer (17)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 187 | Præsentation og oplæg | [zip](zip/praesentation.zip) · [SKILL.md](skills/praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/187-praesentation.txt) |
-| 224 | Fra rapport og notat til præsentation | [zip](zip/fra-materiale-til-praesentation.zip) · [SKILL.md](skills/fra-materiale-til-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/224-fra-materiale-til-praesentation.txt) |
-| 225 | Gennemgang af en præsentation | [zip](zip/gennemgang-af-praesentation.zip) · [SKILL.md](skills/gennemgang-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/225-gennemgang-af-praesentation.txt) |
-| 226 | Beslutningsoplæg som slides | [zip](zip/beslutningsoplaeg-som-slides.zip) · [SKILL.md](skills/beslutningsoplaeg-som-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/226-beslutningsoplaeg-som-slides.txt) |
-| 227 | Storyline og ghost deck | [zip](zip/storyline-og-ghost-deck.zip) · [SKILL.md](skills/storyline-og-ghost-deck/SKILL.md) | [.txt](til-andre-ai/praesentationer/227-storyline-og-ghost-deck.txt) |
-| 228 | Slide-manuskript med effektmål | [zip](zip/slide-manuskript-med-effektmaal.zip) · [SKILL.md](skills/slide-manuskript-med-effektmaal/SKILL.md) | [.txt](til-andre-ai/praesentationer/228-slide-manuskript-med-effektmaal.txt) |
-| 229 | Design og bygning af slides | [zip](zip/design-af-slides.zip) · [SKILL.md](skills/design-af-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/229-design-af-slides.txt) |
-| 230 | Præsentation i kundens skabelon | [zip](zip/praesentation-i-kundens-skabelon.zip) · [SKILL.md](skills/praesentation-i-kundens-skabelon/SKILL.md) | [.txt](til-andre-ai/praesentationer/230-praesentation-i-kundens-skabelon.txt) |
-| 231 | Præsentationsforløb fra brief til deck | [zip](zip/praesentationsforloeb.zip) · [SKILL.md](skills/praesentationsforloeb/SKILL.md) | [.txt](til-andre-ai/praesentationer/231-praesentationsforloeb.txt) |
-| 232 | Visuel retning for en præsentation | [zip](zip/visuel-retning-for-praesentation.zip) · [SKILL.md](skills/visuel-retning-for-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/232-visuel-retning-for-praesentation.txt) |
-| 233 | Skabelon og slidemaster | [zip](zip/skabelon-og-slidemaster.zip) · [SKILL.md](skills/skabelon-og-slidemaster/SKILL.md) | [.txt](til-andre-ai/praesentationer/233-skabelon-og-slidemaster.txt) |
-| 234 | Designguide og brandtjek for slides | [zip](zip/designguide-og-brandtjek-for-slides.zip) · [SKILL.md](skills/designguide-og-brandtjek-for-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/234-designguide-og-brandtjek-for-slides.txt) |
-| 235 | Tekst på slides | [zip](zip/slidetekst.zip) · [SKILL.md](skills/slidetekst/SKILL.md) | [.txt](til-andre-ai/praesentationer/235-slidetekst.txt) |
-| 236 | Pitch og tilbudspræsentation | [zip](zip/pitch-og-tilbudspraesentation.zip) · [SKILL.md](skills/pitch-og-tilbudspraesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/236-pitch-og-tilbudspraesentation.txt) |
-| 237 | Nordisk redaktionelt design | [zip](zip/nordisk-redaktionelt-design.zip) · [SKILL.md](skills/nordisk-redaktionelt-design/SKILL.md) | [.txt](til-andre-ai/praesentationer/237-nordisk-redaktionelt-design.txt) |
-| 238 | Grafer i præsentationer | [zip](zip/grafer-i-praesentationer.zip) · [SKILL.md](skills/grafer-i-praesentationer/SKILL.md) | [.txt](til-andre-ai/praesentationer/238-grafer-i-praesentationer.txt) |
-| 239 | Redesign af en præsentation | [zip](zip/redesign-af-praesentation.zip) · [SKILL.md](skills/redesign-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/239-redesign-af-praesentation.txt) |
+| 197 | Præsentation og oplæg | [zip](zip/praesentation.zip) · [SKILL.md](skills/praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/197-praesentation.txt) |
+| 198 | Fra rapport og notat til præsentation | [zip](zip/fra-materiale-til-praesentation.zip) · [SKILL.md](skills/fra-materiale-til-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/198-fra-materiale-til-praesentation.txt) |
+| 199 | Gennemgang af en præsentation | [zip](zip/gennemgang-af-praesentation.zip) · [SKILL.md](skills/gennemgang-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/199-gennemgang-af-praesentation.txt) |
+| 200 | Beslutningsoplæg som slides | [zip](zip/beslutningsoplaeg-som-slides.zip) · [SKILL.md](skills/beslutningsoplaeg-som-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/200-beslutningsoplaeg-som-slides.txt) |
+| 201 | Storyline og ghost deck | [zip](zip/storyline-og-ghost-deck.zip) · [SKILL.md](skills/storyline-og-ghost-deck/SKILL.md) | [.txt](til-andre-ai/praesentationer/201-storyline-og-ghost-deck.txt) |
+| 202 | Slide-manuskript med effektmål | [zip](zip/slide-manuskript-med-effektmaal.zip) · [SKILL.md](skills/slide-manuskript-med-effektmaal/SKILL.md) | [.txt](til-andre-ai/praesentationer/202-slide-manuskript-med-effektmaal.txt) |
+| 203 | Design og bygning af slides | [zip](zip/design-af-slides.zip) · [SKILL.md](skills/design-af-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/203-design-af-slides.txt) |
+| 204 | Præsentation i kundens skabelon | [zip](zip/praesentation-i-kundens-skabelon.zip) · [SKILL.md](skills/praesentation-i-kundens-skabelon/SKILL.md) | [.txt](til-andre-ai/praesentationer/204-praesentation-i-kundens-skabelon.txt) |
+| 205 | Præsentationsforløb fra brief til deck | [zip](zip/praesentationsforloeb.zip) · [SKILL.md](skills/praesentationsforloeb/SKILL.md) | [.txt](til-andre-ai/praesentationer/205-praesentationsforloeb.txt) |
+| 206 | Visuel retning for en præsentation | [zip](zip/visuel-retning-for-praesentation.zip) · [SKILL.md](skills/visuel-retning-for-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/206-visuel-retning-for-praesentation.txt) |
+| 207 | Skabelon og slidemaster | [zip](zip/skabelon-og-slidemaster.zip) · [SKILL.md](skills/skabelon-og-slidemaster/SKILL.md) | [.txt](til-andre-ai/praesentationer/207-skabelon-og-slidemaster.txt) |
+| 208 | Designguide og brandtjek for slides | [zip](zip/designguide-og-brandtjek-for-slides.zip) · [SKILL.md](skills/designguide-og-brandtjek-for-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/208-designguide-og-brandtjek-for-slides.txt) |
+| 209 | Tekst på slides | [zip](zip/slidetekst.zip) · [SKILL.md](skills/slidetekst/SKILL.md) | [.txt](til-andre-ai/praesentationer/209-slidetekst.txt) |
+| 210 | Pitch og tilbudspræsentation | [zip](zip/pitch-og-tilbudspraesentation.zip) · [SKILL.md](skills/pitch-og-tilbudspraesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/210-pitch-og-tilbudspraesentation.txt) |
+| 211 | Nordisk redaktionelt design | [zip](zip/nordisk-redaktionelt-design.zip) · [SKILL.md](skills/nordisk-redaktionelt-design/SKILL.md) | [.txt](til-andre-ai/praesentationer/211-nordisk-redaktionelt-design.txt) |
+| 212 | Grafer i præsentationer | [zip](zip/grafer-i-praesentationer.zip) · [SKILL.md](skills/grafer-i-praesentationer/SKILL.md) | [.txt](til-andre-ai/praesentationer/212-grafer-i-praesentationer.txt) |
+| 213 | Redesign af en præsentation | [zip](zip/redesign-af-praesentation.zip) · [SKILL.md](skills/redesign-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/213-redesign-af-praesentation.txt) |
 
-### Rekruttering (12)
+### Rekruttering (13)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 198 | Jobopslag og rekruttering | [zip](zip/jobopslag.zip) · [SKILL.md](skills/jobopslag/SKILL.md) | [.txt](til-andre-ai/rekruttering/198-jobopslag.txt) |
-| 199 | Employer branding og arbejdsgiverløfte | [zip](zip/employer-branding.zip) · [SKILL.md](skills/employer-branding/SKILL.md) | [.txt](til-andre-ai/rekruttering/199-employer-branding.txt) |
-| 200 | Mandat og kravprofil for en kommunikationschef | [zip](zip/mandat-og-kravprofil.zip) · [SKILL.md](skills/mandat-og-kravprofil/SKILL.md) | [.txt](til-andre-ai/rekruttering/200-mandat-og-kravprofil.txt) |
-| 201 | Kandidatbrief | [zip](zip/kandidatbrief.zip) · [SKILL.md](skills/kandidatbrief/SKILL.md) | [.txt](til-andre-ai/rekruttering/201-kandidatbrief.txt) |
-| 202 | Rekrutteringsproces for kommunikationsledere | [zip](zip/rekrutteringsproces.zip) · [SKILL.md](skills/rekrutteringsproces/SKILL.md) | [.txt](til-andre-ai/rekruttering/202-rekrutteringsproces.txt) |
-| 203 | Samtaleguide og vurdering af kandidater | [zip](zip/samtaleguide-og-vurdering.zip) · [SKILL.md](skills/samtaleguide-og-vurdering/SKILL.md) | [.txt](til-andre-ai/rekruttering/203-samtaleguide-og-vurdering.txt) |
-| 204 | Afslag og tilbagemelding til kandidater | [zip](zip/afslag-og-tilbagemelding.zip) · [SKILL.md](skills/afslag-og-tilbagemelding/SKILL.md) | [.txt](til-andre-ai/rekruttering/204-afslag-og-tilbagemelding.txt) |
-| 205 | De første 100 dage og måned ni | [zip](zip/de-foerste-100-dage.zip) · [SKILL.md](skills/de-foerste-100-dage/SKILL.md) | [.txt](til-andre-ai/rekruttering/205-de-foerste-100-dage.txt) |
-| 206 | Forberedelse til jobsamtalen | [zip](zip/forberedelse-til-jobsamtalen.zip) · [SKILL.md](skills/forberedelse-til-jobsamtalen/SKILL.md) | [.txt](til-andre-ai/rekruttering/206-forberedelse-til-jobsamtalen.txt) |
-| 207 | Plan for kaffemøder når du søger job | [zip](zip/kaffemoeder-plan.zip) · [SKILL.md](skills/kaffemoeder-plan/SKILL.md) | [.txt](til-andre-ai/rekruttering/207-kaffemoeder-plan.txt) |
-| 208 | Kaffemødet og opfølgningen | [zip](zip/kaffemoedet-og-opfoelgning.zip) · [SKILL.md](skills/kaffemoedet-og-opfoelgning/SKILL.md) | [.txt](til-andre-ai/rekruttering/208-kaffemoedet-og-opfoelgning.txt) |
-| 209 | Fra kaffemøde til konsulentopgave | [zip](zip/fra-kaffemoede-til-opgave.zip) · [SKILL.md](skills/fra-kaffemoede-til-opgave/SKILL.md) | [.txt](til-andre-ai/rekruttering/209-fra-kaffemoede-til-opgave.txt) |
+| 214 | Jobopslag og rekruttering | [zip](zip/jobopslag.zip) · [SKILL.md](skills/jobopslag/SKILL.md) | [.txt](til-andre-ai/rekruttering/214-jobopslag.txt) |
+| 215 | Employer branding og arbejdsgiverløfte | [zip](zip/employer-branding.zip) · [SKILL.md](skills/employer-branding/SKILL.md) | [.txt](til-andre-ai/rekruttering/215-employer-branding.txt) |
+| 216 | Mandat og kravprofil for en kommunikationschef | [zip](zip/mandat-og-kravprofil.zip) · [SKILL.md](skills/mandat-og-kravprofil/SKILL.md) | [.txt](til-andre-ai/rekruttering/216-mandat-og-kravprofil.txt) |
+| 217 | Kandidatbrief | [zip](zip/kandidatbrief.zip) · [SKILL.md](skills/kandidatbrief/SKILL.md) | [.txt](til-andre-ai/rekruttering/217-kandidatbrief.txt) |
+| 218 | Rekrutteringsproces for kommunikationsledere | [zip](zip/rekrutteringsproces.zip) · [SKILL.md](skills/rekrutteringsproces/SKILL.md) | [.txt](til-andre-ai/rekruttering/218-rekrutteringsproces.txt) |
+| 219 | Samtaleguide og vurdering af kandidater | [zip](zip/samtaleguide-og-vurdering.zip) · [SKILL.md](skills/samtaleguide-og-vurdering/SKILL.md) | [.txt](til-andre-ai/rekruttering/219-samtaleguide-og-vurdering.txt) |
+| 220 | Afslag og tilbagemelding til kandidater | [zip](zip/afslag-og-tilbagemelding.zip) · [SKILL.md](skills/afslag-og-tilbagemelding/SKILL.md) | [.txt](til-andre-ai/rekruttering/220-afslag-og-tilbagemelding.txt) |
+| 221 | De første 100 dage og måned ni | [zip](zip/de-foerste-100-dage.zip) · [SKILL.md](skills/de-foerste-100-dage/SKILL.md) | [.txt](til-andre-ai/rekruttering/221-de-foerste-100-dage.txt) |
+| 222 | Tilpas CV'et til jobopslaget | [zip](zip/cv-til-jobopslaget.zip) · [SKILL.md](skills/cv-til-jobopslaget/SKILL.md) | [.txt](til-andre-ai/rekruttering/222-cv-til-jobopslaget.txt) |
+| 223 | Forberedelse til jobsamtalen | [zip](zip/forberedelse-til-jobsamtalen.zip) · [SKILL.md](skills/forberedelse-til-jobsamtalen/SKILL.md) | [.txt](til-andre-ai/rekruttering/223-forberedelse-til-jobsamtalen.txt) |
+| 224 | Plan for kaffemøder når du søger job | [zip](zip/kaffemoeder-plan.zip) · [SKILL.md](skills/kaffemoeder-plan/SKILL.md) | [.txt](til-andre-ai/rekruttering/224-kaffemoeder-plan.txt) |
+| 225 | Kaffemødet og opfølgningen | [zip](zip/kaffemoedet-og-opfoelgning.zip) · [SKILL.md](skills/kaffemoedet-og-opfoelgning/SKILL.md) | [.txt](til-andre-ai/rekruttering/225-kaffemoedet-og-opfoelgning.txt) |
+| 226 | Fra kaffemøde til konsulentopgave | [zip](zip/fra-kaffemoede-til-opgave.zip) · [SKILL.md](skills/fra-kaffemoede-til-opgave/SKILL.md) | [.txt](til-andre-ai/rekruttering/226-fra-kaffemoede-til-opgave.txt) |
 
 ### Smart Brevity (3)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 210 | Smart Brevity: format og genrer | [zip](zip/smart-brevity-grundformat.zip) · [SKILL.md](skills/smart-brevity-grundformat/SKILL.md) | [.txt](til-andre-ai/smart-brevity/210-smart-brevity-grundformat.txt) |
-| 211 | Smart Brevity: kriseopdatering | [zip](zip/smart-brevity-krisebesked.zip) · [SKILL.md](skills/smart-brevity-krisebesked/SKILL.md) | [.txt](til-andre-ai/smart-brevity/211-smart-brevity-krisebesked.txt) |
-| 212 | Smart Brevity som husstil | [zip](zip/smart-brevity-husstil.zip) · [SKILL.md](skills/smart-brevity-husstil/SKILL.md) | [.txt](til-andre-ai/smart-brevity/212-smart-brevity-husstil.txt) |
+| 227 | Smart Brevity: format og genrer | [zip](zip/smart-brevity-grundformat.zip) · [SKILL.md](skills/smart-brevity-grundformat/SKILL.md) | [.txt](til-andre-ai/smart-brevity/227-smart-brevity-grundformat.txt) |
+| 228 | Smart Brevity: kriseopdatering | [zip](zip/smart-brevity-krisebesked.zip) · [SKILL.md](skills/smart-brevity-krisebesked/SKILL.md) | [.txt](til-andre-ai/smart-brevity/228-smart-brevity-krisebesked.txt) |
+| 229 | Smart Brevity som husstil | [zip](zip/smart-brevity-husstil.zip) · [SKILL.md](skills/smart-brevity-husstil/SKILL.md) | [.txt](til-andre-ai/smart-brevity/229-smart-brevity-husstil.txt) |
 
 ### Mediemåling (11)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
-| 213 | PR-KPI'er og måleramme | [zip](zip/pr-kpi-raamevaerk.zip) · [SKILL.md](skills/pr-kpi-raamevaerk/SKILL.md) | [.txt](til-andre-ai/mediemaaling/213-pr-kpi-raamevaerk.txt) |
-| 214 | Share of voice, prominens og spredning | [zip](zip/share-of-voice-og-prominens.zip) · [SKILL.md](skills/share-of-voice-og-prominens/SKILL.md) | [.txt](til-andre-ai/mediemaaling/214-share-of-voice-og-prominens.txt) |
-| 215 | Tone, følelser og framing | [zip](zip/tone-og-framing.zip) · [SKILL.md](skills/tone-og-framing/SKILL.md) | [.txt](til-andre-ai/mediemaaling/215-tone-og-framing.txt) |
-| 216 | Budskabsgennemslag og talspersoner | [zip](zip/budskabsgennemslag.zip) · [SKILL.md](skills/budskabsgennemslag/SKILL.md) | [.txt](til-andre-ai/mediemaaling/216-budskabsgennemslag.txt) |
-| 217 | Temaer, dagsorden og ejerskab af emner | [zip](zip/temaer-og-dagsorden.zip) · [SKILL.md](skills/temaer-og-dagsorden/SKILL.md) | [.txt](til-andre-ai/mediemaaling/217-temaer-og-dagsorden.txt) |
-| 218 | Journalister og proaktiv presseindsats | [zip](zip/journalistanalyse.zip) · [SKILL.md](skills/journalistanalyse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/218-journalistanalyse.txt) |
-| 219 | Omdømmerisici i mediebilledet | [zip](zip/omdoemmerisici-i-medierne.zip) · [SKILL.md](skills/omdoemmerisici-i-medierne/SKILL.md) | [.txt](til-andre-ai/mediemaaling/219-omdoemmerisici-i-medierne.txt) |
-| 220 | PR-effekt på trafik, søgning og AI-svar | [zip](zip/pr-trafik-og-soegning.zip) · [SKILL.md](skills/pr-trafik-og-soegning/SKILL.md) | [.txt](til-andre-ai/mediemaaling/220-pr-trafik-og-soegning.txt) |
-| 221 | Engagement, indflydelse og tredjepartsvalidering | [zip](zip/engagement-og-indflydelse.zip) · [SKILL.md](skills/engagement-og-indflydelse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/221-engagement-og-indflydelse.txt) |
-| 222 | Narrativ hastighed og spredning | [zip](zip/narrativ-hastighed.zip) · [SKILL.md](skills/narrativ-hastighed/SKILL.md) | [.txt](til-andre-ai/mediemaaling/222-narrativ-hastighed.txt) |
-| 223 | Analysebrief til AI i måling | [zip](zip/analysebrief-til-maaling.zip) · [SKILL.md](skills/analysebrief-til-maaling/SKILL.md) | [.txt](til-andre-ai/mediemaaling/223-analysebrief-til-maaling.txt) |
+| 230 | PR-KPI'er og måleramme | [zip](zip/pr-kpi-raamevaerk.zip) · [SKILL.md](skills/pr-kpi-raamevaerk/SKILL.md) | [.txt](til-andre-ai/mediemaaling/230-pr-kpi-raamevaerk.txt) |
+| 231 | Share of voice, prominens og spredning | [zip](zip/share-of-voice-og-prominens.zip) · [SKILL.md](skills/share-of-voice-og-prominens/SKILL.md) | [.txt](til-andre-ai/mediemaaling/231-share-of-voice-og-prominens.txt) |
+| 232 | Tone, følelser og framing | [zip](zip/tone-og-framing.zip) · [SKILL.md](skills/tone-og-framing/SKILL.md) | [.txt](til-andre-ai/mediemaaling/232-tone-og-framing.txt) |
+| 233 | Budskabsgennemslag og talspersoner | [zip](zip/budskabsgennemslag.zip) · [SKILL.md](skills/budskabsgennemslag/SKILL.md) | [.txt](til-andre-ai/mediemaaling/233-budskabsgennemslag.txt) |
+| 234 | Temaer, dagsorden og ejerskab af emner | [zip](zip/temaer-og-dagsorden.zip) · [SKILL.md](skills/temaer-og-dagsorden/SKILL.md) | [.txt](til-andre-ai/mediemaaling/234-temaer-og-dagsorden.txt) |
+| 235 | Journalister og proaktiv presseindsats | [zip](zip/journalistanalyse.zip) · [SKILL.md](skills/journalistanalyse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/235-journalistanalyse.txt) |
+| 236 | Omdømmerisici i mediebilledet | [zip](zip/omdoemmerisici-i-medierne.zip) · [SKILL.md](skills/omdoemmerisici-i-medierne/SKILL.md) | [.txt](til-andre-ai/mediemaaling/236-omdoemmerisici-i-medierne.txt) |
+| 237 | PR-effekt på trafik, søgning og AI-svar | [zip](zip/pr-trafik-og-soegning.zip) · [SKILL.md](skills/pr-trafik-og-soegning/SKILL.md) | [.txt](til-andre-ai/mediemaaling/237-pr-trafik-og-soegning.txt) |
+| 238 | Engagement, indflydelse og tredjepartsvalidering | [zip](zip/engagement-og-indflydelse.zip) · [SKILL.md](skills/engagement-og-indflydelse/SKILL.md) | [.txt](til-andre-ai/mediemaaling/238-engagement-og-indflydelse.txt) |
+| 239 | Narrativ hastighed og spredning | [zip](zip/narrativ-hastighed.zip) · [SKILL.md](skills/narrativ-hastighed/SKILL.md) | [.txt](til-andre-ai/mediemaaling/239-narrativ-hastighed.txt) |
+| 240 | Analysebrief til AI i måling | [zip](zip/analysebrief-til-maaling.zip) · [SKILL.md](skills/analysebrief-til-maaling/SKILL.md) | [.txt](til-andre-ai/mediemaaling/240-analysebrief-til-maaling.txt) |
 
 ## Kilder og licens
 

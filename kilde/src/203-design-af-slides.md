@@ -1,0 +1,58 @@
+---
+name: design-af-slides
+description: Giver designregler og kvalitetstjek, når et godkendt slide-manuskript skal bygges som PowerPoint, Keynote eller Google Slides, med farvedisciplin og én accentfarve, sikre skrifttyper og størrelser, venstrestillet tekst, faste marginer, redigerbare grafer, talernoter i notefeltet, forbud mod de typiske AI-designmønstre og en visuel kontrol af hver slide før aflevering. Bruges af den, der bygger filen selv, af Copilot i PowerPoint og af AI, der genererer filen med kode. Brug den, når nogen siger "byg PowerPoint-filen", "lav slides i 16:9", "designregler til decket", "få det til at se professionelt ud", "PowerPoint ser AI-genereret ud", "tjek layoutet før jeg sender".
+titel: Design og bygning af slides
+omraade: Præsentationer
+nr: 203
+kilde: Claude-håndbogen til kommunikationskonsulentvirksomheden (prompt 3 og skill 1), tilpasset
+---
+
+# Design og bygning af slides
+
+Godt slidedesign er mest et spørgsmål om at lade være. De fleste decks, der ser AI-genererede ud, har de samme kendetegn: en farvet streg under hver titel, farvede kanter på kort, rammer om tekstbokse og samme layout på hver slide. Byg først, når manuskriptet er godkendt.
+
+## Input
+Det godkendte manuskript, format (16:9 er standard), organisationens eller kundens skabelon, farver og skrifttyper, og om decket præsenteres live eller sendes som læsedeck. Har kunden en skabelon, brug skill'en praesentation-i-kundens-skabelon i stedet.
+
+## Farver
+- En neutral grundfarve fylder 60 til 70 procent af det visuelle.
+- Én til to støttefarver.
+- Højst én skarp accentfarve, som kun bruges til hovedpointen eller det vigtigste datapunkt.
+- Lys baggrund på indholdsslides. En mørk baggrund kan bruges på forside, skilleslides og afslutning.
+
+## Typografi
+- Sikre standardskrifttyper som Calibri eller Arial, medmindre organisationen har andre, der er installeret hos modtageren. Ellers flytter linjeskiftene sig.
+- Overskrifter 32 til 40 punkt, ved lange overskrifter ned til 28. Brødtekst 14 til 16 punkt i læsedecks og mindst 18 punkt til store sale. Kildenoter 10 til 11 punkt.
+- Brødtekst og punkter venstrestilles. Kun titler på forside og skilleslides centreres.
+
+## Layout
+- Fast margen på mindst 0,5 tommer (ca. 1,3 cm) hele vejen rundt.
+- Struktur skabes med luft, typografi og diskrete baggrundsflader.
+- To slides i træk må ikke have samme layout.
+- Ingen dekorative streger under titler, farvede sidekanter på kort eller tunge rammer om tekst.
+
+## Grafer og noter
+- Grafer bygges som ægte, redigerbare diagrammer i programmet, ikke som billeder.
+- Direkte dataetiketter, ingen tunge gitterlinjer, én fremhævet dataserie i accentfarven.
+- Talernoter lægges i notefeltet, aldrig som tekst på sliden.
+- Kilde og periode står på sliden ved hvert tal.
+
+## Kontrol før aflevering
+Se hver slide som billede, ikke kun i redigeringsvisning, og tjek for:
+- Tekst, der løber over kanten eller overlapper.
+- Kontrast mellem tekst og baggrund på mindst 4,5:1.
+- Skæv justering og uens afstande.
+- Unikke slidetitler og alternativ tekst på billeder og grafer.
+Kør PowerPoints tilgængelighedskontrol. Ret alt, før filen sendes. Til den indholdsmæssige gennemgang kan skill'en gennemgang-af-praesentation bruges.
+
+## Bygges filen med kode
+Genererer en AI filen med kode, fx med en pptx-skill, følges de tekniske værn i `pptx-teknik.md`.
+
+## Output
+Når du giver designråd: en designspecifikation med farver (hex-koder fra brugeren eller IKKE OPLYST), skrifttyper, størrelser og layout pr. slidetype. Når du bygger filen: filen og en kort kontrolrapport med det, du har tjekket, og det, brugeren selv bør se efter.
+
+## Regler
+- Du opfinder ikke organisationens farver eller logo. Mangler designmanualen, bruger du neutrale farver og siger det.
+- Du bruger kun billeder, organisationen har rettigheder til.
+
+<!-- FAELLES -->

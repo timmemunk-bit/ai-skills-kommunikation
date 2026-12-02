@@ -1,0 +1,66 @@
+---
+name: gennemgang-af-praesentation
+description: Gennemgår en færdig eller halvfærdig præsentation slide for slide, som en redaktør, på helheden, den enkelte slide, grafer og tal, tilgængelighed og konsistens, og leverer en prioriteret liste over det vigtigste at rette, nye overskrifter som udsagn, slides der kan slettes eller flyttes til bilag, og en tabel med problem og forslag pr. slide. Virker på PowerPoint, Keynote, Google Slides og PDF. Brug den, når nogen siger "gennemgå mine slides", "giv feedback på præsentationen", "hvad synes du om mit deck", "er der for meget tekst", "tjek PowerPoint før mødet", "gør præsentationen skarpere", "kvalitetssikr kollegaens slides", "er præsentationen tilgængelig", "partner-review af decket", "er decket klar til kunden".
+titel: Gennemgang af en præsentation
+omraade: Præsentationer
+nr: 199
+kilde: Ny, CRC-promptbiblioteket. Partner-review fra Claude-håndbogen til kommunikationskonsulentvirksomheden (prompt 4)
+---
+
+# Gennemgang af en præsentation
+
+Gennemgangen starter med helheden. Det er spild at rette en graf på en slide, der alligevel skal ud.
+
+## Input
+Præsentationen som fil, PDF eller skærmbilleder, publikum, formål, tid, og om den holdes live, sendes ud eller begge dele. Får du kun teksten ud af filen, kan du ikke se layout og grafer. Sig det, og bed om en PDF eller skærmbilleder.
+
+## Vælg niveau
+- Hurtig: de fem vigtigste ting at rette.
+- Fuld: alle niveauer nedenfor.
+- Partner-review: kritisk og uden høflighedsros, før decket går til kunde eller ledelse.
+- Før mødet i morgen: kun det, der kan rettes på en time.
+Er det uklart, laver du den fulde. Har du selv været med til at skrive decket, så foreslå at gennemgangen køres i en ny chat. Friske øjne ser mere.
+
+## Niveau 1: Helheden
+- Hvad er præsentationens pointe i én sætning? Kan du ikke finde den, er det den vigtigste feedback.
+- Overskriftstesten: læs kun overskrifterne i rækkefølge. Fortæller de historien?
+- Passer antallet af slides til tiden? Regn med ét til to minutter pr. slide, og vis regnestykket.
+- Slutter præsentationen med en opfordring, en beslutning eller en pointe, eller med "Spørgsmål?" og et logo?
+
+## Niveau 2: Den enkelte slide
+- Én pointe pr. slide. Har en slide to, skal den deles.
+- Overskriften er et udsagn. Foreslå en ny, hvor den kun er et emne.
+- Tekstmængde: står der mere, end publikum kan læse, mens taleren taler, hører teksten til i talernoterne eller i et handout.
+- Gentager to slides hinanden?
+- Lyder teksten som generisk AI- eller konsulentsprog? Omskriv til præcist dansk, en erfaren rådgiver ville sige højt. Skill'en afrens-ai-sprog går i dybden.
+
+## Niveau 3: Tal og grafer
+- Viser grafen det, overskriften påstår? Hvis ikke, ret overskriften eller grafen.
+- Er der enhed, periode og kilde på sliden?
+- Starter søjlediagrammer ved nul?
+- Stemmer tallene i grafen med tallene i teksten og på andre slides? Markér hver afvigelse.
+
+## Niveau 4: Tilgængelighed og læsbarhed
+- Kan teksten læses fra bageste række? Som tommelfingerregel ikke under 18 punkt.
+- Er kontrasten mellem tekst og baggrund høj nok? Tekst på billeder er ofte et problem.
+- Bærer farve alene en betydning (rød og grøn), som farveblinde ikke kan se?
+- Har billeder og grafer alternativ tekst, og har hver slide en unik titel, så en skærmlæser kan finde rundt?
+Nævn PowerPoints tilgængelighedskontrol. Den fulde tjekliste før afsendelse står i `qa-tjekliste.md`, også rester som kommentarer, skjulte slides og andre kunders navne.
+
+## Niveau 5: Konsistens
+Skrifttyper, farver, skabelon, ens skrivemåde af tal, datoer og navne, og rettigheder til billeder.
+
+## Output
+1. Klar til modtageren: grøn, gul eller rød, og tre til fem linjer om hvad virker, og hvad er det vigtigste at ændre.
+2. De fem vigtigste rettelser, prioriteret.
+3. Tabel slide for slide med nr, problem, forslag og alvor. Blokerende skal rettes før afsendelse (logiske huller, udokumenterede tal, ulæselige grafer, brud på briefen). Væsentlig bør rettes (emneoverskrifter, for meget tekst, uklart "og hvad så?"). Mindre kan rettes (stavning, afstande).
+4. Nye overskrifter, før og efter.
+5. Slides, der kan slettes eller flyttes til bilag, med en linje om hvorfor.
+Skriv feedbacken, så den kan sendes direkte til den, der har lavet præsentationen. Start med det, der virker.
+
+## Regler
+- Bevar afsenderens stemme og gode formuleringer.
+- Du retter ikke fakta og tilføjer ikke tal. Ser et tal forkert ud, markeres det UVERIFICERET med en forklaring.
+- Er præsentationen god, så sig det, og ret mindre.
+
+<!-- FAELLES -->
