@@ -140,9 +140,10 @@ def main():
     groups = {}
     for k in katalog:
         groups.setdefault(k["omraade"], []).append(f"{k['nr']} {k['titel']}")
-    order = ["Fundament", "Presse og medier", "Krise", "Skrivning og indhold", "LinkedIn", "Strategi og analyse", "Public affairs", "Budget", "Intern og ledelse", "Rekruttering", "Smart Brevity", "Mediemåling"]
+    order = ["Fundament", "Presse og medier", "Krise", "Skrivning og indhold", "LinkedIn", "Strategi og analyse", "Public affairs", "Budget", "Intern og ledelse", "Præsentationer", "Rekruttering", "Smart Brevity", "Mediemåling"]
     oversigt = "\n\n".join(f"{g} ({len(groups[g])}): " + ", ".join(groups[g]) for g in order if g in groups)
-    readme = (ROOT / "README.md").read_text(encoding="utf-8").replace("<!-- OVERSIGT -->", oversigt).replace("<!-- ANTAL -->", str(len(katalog)))
+    tpl = ROOT / "README.md" if (ROOT / "README.md").exists() else ROOT / "README-skabelon.md"
+    readme = tpl.read_text(encoding="utf-8").replace("<!-- OVERSIGT -->", oversigt).replace("<!-- ANTAL -->", str(len(katalog)))
     (DIST / "README.md").write_text(readme, encoding="utf-8")
     with zipfile.ZipFile(DIST / "kommunikationsskills-alle.zip", "w", zipfile.ZIP_DEFLATED) as z:
         z.write(DIST / "README.md", "kommunikationsskills/README.md")

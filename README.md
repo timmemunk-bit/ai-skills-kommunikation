@@ -1,6 +1,6 @@
-# 223 AI-skills til kommunikationsfolk
+# 226 AI-skills til kommunikationsfolk
 
-223 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
+226 færdige arbejdsmetoder på dansk til presse, krise, skrivning, strategi, intern kommunikation, præsentationer, Smart Brevity og mediemåling. De virker i Claude som skills og i ChatGPT, Microsoft 365 Copilot og Gemini som instruktioner.
 
 Gratis og åbent. Del det videre. Vores mission er at gøre dig bedre til dit arbejde. Sharing is caring.
 
@@ -259,7 +259,7 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 172 | Dokumentér AI-gevinster i budgettet | [SKILL.md](skills/ai-gevinster-i-budgettet/SKILL.md) | [.txt](til-andre-ai/budget/172-ai-gevinster-i-budgettet.txt) |
 | 173 | Budgetopfølgning og afvigelser | [SKILL.md](skills/budgetopfoelgning/SKILL.md) | [.txt](til-andre-ai/budget/173-budgetopfoelgning.txt) |
 
-### Intern og ledelse (24)
+### Intern og ledelse (23)
 
 | Nr | Skill | Claude | Andre AI |
 |---|---|---|---|
@@ -276,7 +276,6 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 184 | Retningslinjer for sociale medier | [SKILL.md](skills/sociale-medier-politik/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/184-sociale-medier-politik.txt) |
 | 185 | Årsrapport og forord | [SKILL.md](skills/aarsrapport/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/185-aarsrapport.txt) |
 | 186 | Interne historier og portrætter | [SKILL.md](skills/interne-historier/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/186-interne-historier.txt) |
-| 187 | Præsentation og oplæg | [SKILL.md](skills/praesentation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/187-praesentation.txt) |
 | 188 | Ambassadørprogram | [SKILL.md](skills/ambassadoerprogram/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/188-ambassadoerprogram.txt) |
 | 189 | Strategi for intern kommunikation | [SKILL.md](skills/intern-kommunikationsstrategi/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/189-intern-kommunikationsstrategi.txt) |
 | 190 | Onboarding og velkomst af nye medarbejdere | [SKILL.md](skills/onboarding-kommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/190-onboarding-kommunikation.txt) |
@@ -287,6 +286,15 @@ Start med nr. 1, opsætning af projekt. Den laver faktaarket og godkendelseskort
 | 195 | Kommunikation til og fra bestyrelsen | [SKILL.md](skills/bestyrelseskommunikation/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/195-bestyrelseskommunikation.txt) |
 | 196 | Tillidsvalgte og fagforeninger | [SKILL.md](skills/tillidsvalgte-og-fagforeninger/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/196-tillidsvalgte-og-fagforeninger.txt) |
 | 197 | Dagsorden og referat | [SKILL.md](skills/dagsorden-og-referat/SKILL.md) | [.txt](til-andre-ai/intern-og-ledelse/197-dagsorden-og-referat.txt) |
+
+### Præsentationer (4)
+
+| Nr | Skill | Claude | Andre AI |
+|---|---|---|---|
+| 187 | Præsentation og oplæg | [SKILL.md](skills/praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/187-praesentation.txt) |
+| 224 | Fra rapport og notat til præsentation | [SKILL.md](skills/fra-materiale-til-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/224-fra-materiale-til-praesentation.txt) |
+| 225 | Gennemgang af en præsentation | [SKILL.md](skills/gennemgang-af-praesentation/SKILL.md) | [.txt](til-andre-ai/praesentationer/225-gennemgang-af-praesentation.txt) |
+| 226 | Beslutningsoplæg som slides | [SKILL.md](skills/beslutningsoplaeg-som-slides/SKILL.md) | [.txt](til-andre-ai/praesentationer/226-beslutningsoplaeg-som-slides.txt) |
 
 ### Rekruttering (12)
 

@@ -2,7 +2,7 @@
 name: praesentation
 description: Bygger præsentationer og oplæg, der fanger publikum, fra pointe og dramaturgi til slide-for-slide-manuskript med overskrift, indhold, visuel idé og talernoter, og tilpasser til tid, publikum og format. Brug den, når nogen siger "lav en præsentation om", "slides til mit oplæg", "keynote", "dramaturgi til præsentationen", "manuskript til slides", "gør min præsentation bedre", "oplæg til konferencen", "pitch deck-indhold".
 titel: Præsentation og oplæg
-omraade: Intern og ledelse
+omraade: Præsentationer
 nr: 187
 kilde: GCS Assist (præsentation der engagerer, læringsoptimeret præsentation)
 ---
