@@ -4,7 +4,8 @@
 Kør build.py først. Derefter:
   python3 publicer.py
 
-dist/katalog.json -> ../skills/, ../markdown/, ../til-andre-ai/,
+dist/katalog.json -> ../skills/, ../zip/, ../markdown/, ../til-andre-ai/,
+                     ../kommunikationsskills-alle.zip,
                      ../oversigt.csv, ../kommunikationsskills-samlet.txt
                      og oversigten i ../README.md
 """
@@ -30,10 +31,12 @@ def main():
     kat = sorted(json.loads((DIST / "katalog.json").read_text(encoding="utf-8")), key=lambda k: k["nr"])
     n = len(kat)
 
-    for d in ("skills", "markdown", "til-andre-ai"):
+    for d in ("skills", "zip", "markdown", "til-andre-ai"):
         if (REPO / d).exists():
             shutil.rmtree(REPO / d)
     shutil.copytree(DIST / "skills", REPO / "skills")
+    shutil.copytree(DIST / "zip", REPO / "zip")
+    shutil.copy(DIST / "kommunikationsskills-alle.zip", REPO / "kommunikationsskills-alle.zip")
 
     for k in kat:
         area = SLUG[k["omraade"]]
@@ -72,7 +75,7 @@ def main():
         if g not in groups:
             continue
         rows = "\n".join(
-            f"| {k['nr']} | {k['titel']} | [SKILL.md](skills/{k['name']}/SKILL.md) | "
+            f"| {k['nr']} | {k['titel']} | [zip](zip/{k['name']}.zip) · [SKILL.md](skills/{k['name']}/SKILL.md) | "
             f"[.txt](til-andre-ai/{SLUG[g]}/{k['nr']:03d}-{k['name']}.txt) |" for k in groups[g])
         tabs.append(f"### {g} ({len(groups[g])})\n\n| Nr | Skill | Claude | Andre AI |\n|---|---|---|---|\n{rows}\n")
     readme = (REPO / "README.md").read_text(encoding="utf-8")
